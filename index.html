@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>田中 雅虎 ｜ ゲームプログラマー</title>
-    <link rel="stylesheet" href="./styles.css?v=20261219" />
+    <link rel="stylesheet" href="./styles.css?v=20261219-alpha" />
   </head>
   <body>
     <nav class="global-nav" aria-label="サイト内ナビゲーション">
@@ -74,6 +74,18 @@
               <h3>三年次</h3>
             </div>
             <div class="work-year-grid">
+              <button class="work-card work-card-button summer-card" type="button" data-work-open="summer">
+                <img src="./assets/work-summer/title.jpg" loading="lazy" alt="夕暮れの海を背に、列車の座席に座る紀香" />
+                <div>
+                  <span class="summer-status">制作中</span>
+                  <h3>サマー・リコレクション</h3>
+                  <span class="work-card-genre">3DウォーキングADV</span>
+                  <span class="work-card-summary">数年ぶりに再会した幼馴染の紀香と、あの夏にやり残したことを拾い集める。田舎の村を歩きながら、自分の言葉で紀香と話せるゲームです。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>3人チーム</span><span>C++</span><span>DirectX 11</span>
+                  </div>
+                </div>
+              </button>
               <button class="work-card work-card-button" type="button" data-work-open="dolly">
                 <img src="./assets/work-dolly/dolly-cover.png?v=20260917" alt="Dolly Frameのキービジュアル" />
                 <div>
@@ -81,7 +93,7 @@
                   <h3>Dolly Frame</h3>
                   <span class="work-card-genre">2Dパズルアクション</span>
                   <span class="work-award nominee">GAME PRIZE OF JAPAN<br />アマチュア部門　一次ノミネート</span>
-                  <span class="work-card-summary">ファインダーで切り取った景色を配置し、道を作って進む2Dパズルアクション。</span>
+                  <span class="work-card-summary">撮った写真を足場に変えて、道のない場所を渡るパズルアクション。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>チーム制作</span>
                     <span>DirectX</span>
@@ -93,7 +105,7 @@
                 <div>
                   <p>Work 02</p>
                   <h3>Kaktos Engine</h3>
-                  <span class="work-card-summary">C++で制作中のノベルゲーム向けエディタ。</span>
+                  <span class="work-card-summary">台詞の編集、分岐の確認、試遊を一つのツールで行えるノベルゲーム制作環境。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>個人制作</span>
                     <span>制作中</span>
@@ -108,7 +120,7 @@
                   <h3>約束は暁の海で</h3>
                   <span class="work-card-genre">3DホラーADV</span>
                   <span class="work-award bronze">3Dゲーム学内コンテスト　銅賞</span>
-                  <span class="work-card-summary">水族館を舞台にした3DホラーADV。</span>
+                  <span class="work-card-summary">水族館を舞台にしたホラーADV。大水槽を泳ぐ440匹の魚の動きと描画を最適化しました。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>個人課題</span>
                     <span>DirectX</span>
@@ -132,6 +144,7 @@
                   <h3>ポンコツ魔女は生きてたい！</h3>
                   <span class="work-card-genre">2Dシューティング</span>
                   <span class="work-award merit">Switch2Dゲーム学内コンテスト　意欲賞</span>
+                  <span class="work-card-summary">弾や斬撃、爆発を使って戦う2Dシューティング。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>個人制作</span>
                     <span>DirectX</span>
@@ -144,7 +157,7 @@
                   <p>Work 02</p>
                   <h3>GAMMA</h3>
                   <span class="work-card-genre">3Dパズルアクション</span>
-                  <span class="work-card-summary">二年次のチーム制作作品。</span>
+                  <span class="work-card-summary">立体のステージと壁に映る影の中を行き来して、先へ進む道を探すパズルアクション。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>チーム制作</span>
                     <span>DirectX</span>
@@ -165,7 +178,7 @@
                   <p>Work 01</p>
                   <h3>Sky of Steel</h3>
                   <span class="work-card-genre">2Dシューティングゲーム</span>
-                  <span class="work-card-summary">入学後初めての個人制作。</span>
+                  <span class="work-card-summary">移動速度と武器が異なる3機から、自分の戦い方に合う機体を選ぶシューティング。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>個人制作</span>
                     <span>Unity</span>
@@ -178,7 +191,7 @@
                   <p>Work 02</p>
                   <h3>赤っ恥のサンタクロース</h3>
                   <span class="work-card-genre">3D探索収集ゲーム</span>
-                  <span class="work-card-summary">Unity/C#で制作した個人制作課題。</span>
+                  <span class="work-card-summary">クリアに必要な板を集めながら、隠れたプレゼントも探せる3D探索ゲーム。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>個人制作</span>
                     <span>Unity</span>
@@ -198,7 +211,7 @@
                 <div>
                   <h3>Let me outside</h3>
                   <span class="work-card-genre">ホラーノベル</span>
-                  <span class="work-card-summary">画面の中の少女を外に出すか。あなたの選択が、彼女の結末を左右します。</span>
+                  <span class="work-card-summary">「私を、ここから出してください。」画面の中の少女の願いにどう答えるかで、結末が変わります。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>ティラノビルダー</span>
                     <span>700ダウンロード突破</span>
@@ -210,7 +223,7 @@
                 <div>
                   <h3>What's Your Answer?</h3>
                   <span class="work-card-genre">トークシミュレーション</span>
-                  <span class="work-card-summary">宇宙の生配信で、ゲストを怒らせずにトークを盛り上げるゲーム。</span>
+                  <span class="work-card-summary">宇宙の生配信で司会を担当。ゲストの機嫌を読みながら、番組が盛り上がる返答を選びます。</span>
                   <div class="work-tags" aria-label="作品タグ">
                     <span>チーム制作</span>
                     <span>Unity</span>
@@ -240,9 +253,9 @@
             </div>
             <p class="role">HAL東京　ゲーム四年制学科　ゲーム制作コース</p>
                   <p class="about-me-text">
-                    ゲーム制作では、実装を通してアイデアを形にすることを大切にしています。
-                    また、進行管理や情報共有も意識し、メンバーが作業しやすい環境づくりに取り組んできました。
-                    読みやすく、改善しやすいコードを目指しながら、技術面とチーム開発の両方で貢献できるゲームプログラマーを目指しています。
+                    ゲーム制作では、プレイヤーにどんな体験を届けたいかを考え、操作や演出に落とし込んでいます。
+                    チーム制作では進行管理も担当し、メンバーが作業の進み具合や変更点を把握できるよう、情報共有の仕組みを整えてきました。
+                    ほかの人が読みやすく、後から手を加えやすいコードを書き、チーム全体の開発を支えられるゲームプログラマーを目指しています。
                   </p>
             <div class="credentials">
               <section>
@@ -369,31 +382,31 @@
                 <span class="point-dot"></span>
                 <time>Childhood</time>
                 <strong>ゲーム体験の原点</strong>
-                <p>3DSやWiiを通じて、ゲームの面白さに触れる。<br />友人や家族と遊ぶ時間の中で、ゲームが人とのつながりを生むものだと感じ更に惹かれるようになる。</p>
+                <p>3DSやWiiで、家族や友人と一緒に遊ぶ楽しさを知りました。<br />ゲームをきっかけに会話が生まれ、人と仲良くなれることも、ゲームに夢中になった理由の一つです。</p>
               </li>
               <li>
                 <span class="point-dot"></span>
                 <time>Junior High</time>
-                <strong>チーム経験とゲームに対する考え</strong>
-                <p>野球のクラブチームに所属し、副キャプテンを務める。<br />日々の練習やチーム活動を通して、継続力、責任感、周囲と協力して目標に向かう姿勢を身につける。<br />過酷な練習環境の中で、ゲームはただ遊ぶものではなく、日々の疲れを癒し、自分を支えてくれる娯楽として大きな存在になっていく。</p>
+                <strong>野球に打ち込んだ日々と、支えになったゲーム</strong>
+                <p>野球のクラブチームで副キャプテンを務めました。練習を重ねる中で、自分の役割に責任を持ち、仲間と協力して目標に向かうことを学びました。<br />厳しい練習を終えて家でゲームをする時間が、気持ちを切り替える大切なひとときでした。</p>
               </li>
               <li>
                 <span class="point-dot"></span>
                 <time>High School</time>
                 <strong>制作への興味と効率化の意識</strong>
-                <p>PCを購入したことで、より多くのゲームに触れるようになる。<br />特にフリーゲームに強く惹かれ、自分でも制作を始めたことをきっかけに、ゲーム制作を将来の進路として意識する。<br />また、3年間生徒会に所属し、会計・副会長を担当。ExcelやWordを用いた資料作成、データ管理、マクロによる作業効率化を経験し、仕組みで作業を改善する意識を学ぶ。</p>
+                <p>PCを購入してフリーゲームに夢中になり、自分でもゲームを作り始めました。この頃からゲーム制作を将来の仕事として意識するようになりました。<br />3年間所属した生徒会では、会計と副会長を務めました。ExcelやWordでの資料作成やデータ管理に加え、繰り返し行う作業をマクロで自動化しました。</p>
               </li>
               <li>
                 <span class="point-dot"></span>
                 <time>HAL Tokyo</time>
                 <strong>ゲーム制作を専門的に学ぶ</strong>
-                <p>HAL東京で本格的にゲーム制作を学び、プログラミング、チーム制作、企画、実装の経験を積む。<br />授業制作やチーム制作を通して、個人の実装力だけでなく、チーム内で情報を共有しながら開発を進める重要性を学ぶ。</p>
+                <p>HAL東京でプログラミングを学び、企画から実装まで一通り経験しました。<br />チームでゲームを作る中で、仕様の変更や作業の進み具合をメンバー同士で共有する大切さを実感しました。</p>
               </li>
               <li>
                 <span class="point-dot"></span>
                 <time>Now</time>
                 <strong>読みやすく、改善しやすい実装へ</strong>
-                <p>インターンシップやチーム制作で得た経験を活かし、日々制作に取り組んでいる。<br />コードの可読性、処理の最適化、チームで扱いやすい設計を意識し、より良い実装を目指して学習と改善を続けている。</p>
+                <p>インターンシップやチーム制作での経験を生かし、ほかのメンバーが読んで変更しやすいコードを書くよう心がけています。描画負荷が高い場面では、残したい表現と処理の軽さを両立できる方法を探っています。</p>
               </li>
             </ol>
           </div>
@@ -445,6 +458,170 @@
         </div>
       </section>
     </main>
+
+    <div class="work-modal" id="summer-modal" aria-hidden="true">
+      <div class="work-modal-backdrop" data-work-close></div>
+      <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="summer-title">
+        <header class="reader-head">
+          <h3 id="summer-title">サマー・リコレクション</h3>
+          <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">動きと表情</button>
+          <button aria-pressed="false" data-page="design">AI会話</button>
+          <button aria-pressed="false" data-page="editor">制作ツール</button>
+          <button aria-pressed="false" data-page="code">コード</button>
+        </div>
+        <div class="overview" data-view="overview">
+          <div class="work-viewer">
+            <video class="work-slide is-active" src="./assets/work-summer/title.mp4" poster="./assets/work-summer/title.jpg"
+              width="1760" height="992" controls playsinline preload="none" aria-label="サマー・リコレクションのタイトル画面から村の踏切まで（約58秒）">
+              <a href="./assets/work-summer/title.mp4">タイトル映像を開く</a>
+            </video>
+            <div class="summer-story">
+              <h4>あの夏にやり残したことを、ふたりで。</h4>
+              <p>上京して数年。久しぶりに実家へ帰った主人公は、懐かしい村の景色を眺めながら歩くうち、幼馴染の紀香と再会します。</p>
+              <p>同じ年頃の子がほとんどいなかった村で、紀香はたった一人の遊び相手でした。毎日のように一緒に過ごしたのに、いつしか連絡も途絶えていたふたり。再び並んで歩きながら、あの夏にやり残したことを一つずつ拾い集めていきます。</p>
+            </div>
+          </div>
+          <div class="work-detail">
+            <span class="summer-status">制作中</span>
+            <h4>3DウォーキングADV</h4>
+            <p>行き先を決めずに村を歩いたり、気になる景色の前で立ち止まって紀香に話しかけたり。作業の合間にも気軽に戻ってこられる、懐かしく穏やかな夏のひとときを目指しています。</p>
+            <dl>
+              <div><dt>制作期間</dt><dd>2026年11月〜2027年5月（完成予定）</dd></div>
+              <div><dt>制作人数</dt><dd>3人</dd></div>
+              <div><dt>担当</dt><dd>キャラクター全般、アニメーション、AI会話全般、シナリオ執筆、アニメーションエディタとBlenderアドオンの開発</dd></div>
+              <div><dt>制作環境</dt><dd>C++ ／ DirectX 11</dd></div>
+              <div><dt>進捗</dt><dd>ゲームの基本部分が完成に近づいています。Steamでの販売を目指しています。</dd></div>
+              <div><dt>参考作品</dt><dd>ノスタルジックトレイン、Chill with you、Neuro-sama</dd></div>
+              <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/EsteLLe497/Shu-pre" target="_blank" rel="noopener noreferrer">github.com/EsteLLe497/Shu-pre</a></dd></div>
+            </dl>
+          </div>
+          <div class="work-pr-block">
+            <section><h4>紀香と、自分の言葉で話す</h4>
+              <p>プレイヤーが入力した言葉に対して、ローカルで動くAIが紀香の返答をその場で生成します。Ollamaで台詞を生成し、AivisSpeechで音声にして、字幕と声の両方で会話を楽しめるようにしています。</p>
+            </section>
+            <section><h4>一緒に景色を眺める時間を描く</h4>
+              <p>アニメーションを深く学びたいと思ったのが、制作のきっかけです。写実的な風景の中をセルルックの紀香と歩く作品だからこそ、会話の合間にふと目が合う瞬間や、返事を考える表情を大切にしています。</p>
+            </section>
+          </div>
+        </div>
+        <article class="case-study" data-view="design" hidden>
+          <h4>話題に合わせて、紀香の記憶を選ぶ</h4>
+          <p>幼馴染としての距離感を保つために、紀香の性格や主人公との思い出をJSONにまとめました。すべてを毎回AIに渡すと、設定だけで多くのトークンを使います。そこで、ふたりの関係など会話の前提は毎回渡し、細かな設定は話題に応じて選ぶようにしました。</p>
+          <figure class="system-flow">
+            <figcaption>返答の生成に使う情報</figcaption>
+            <div><strong>プレイヤーの発言</strong>話題に合う設定と直前のやり取りを取り出します。</div>
+            <div class="flow-pair">
+              <div><strong>人物設定</strong>入力に含まれるキーワードが一致するたびに優先度を200点加算。上位から順に、容量に収まる設定を採用します。</div>
+              <div><strong>直前の会話</strong>最大4往復、合計1,600バイトまで。質問と返答を一組で残します。</div>
+            </div>
+            <div><strong>基本設定と今回の発言を加えて、Ollamaで台詞を生成</strong>AivisSpeechで音声に変換し、紀香の声で返します。</div>
+          </figure>
+          <h4>決まった台詞は、文章生成を省いて返す</h4>
+          <p>自由会話では、台詞が決まるまで音声の生成に移れません。決まった台詞を返すイベントでは、表情や仕草と一緒に台詞を指定し、AIによる文章生成を省きました。音声ファイルがある場合はそのまま再生し、ない場合だけ音声を合成します。</p>
+          <small>HeroineProfile.cpp ／ DialogueProtocol.cpp ／ source/ai/events</small>
+        </article>
+        <article class="case-study" data-view="editor" hidden>
+          <h4>自作アニメーションエディタ α版</h4>
+          <p>紀香が笑い始めるタイミングや、口元の動きは、数値だけでは決めにくい部分です。そこで、台詞と表情を同じタイムラインに並べ、実際の動きを見ながら調整できるエディタを作りました。</p>
+          <div class="editor-demo">
+            <video id="summer-editor-video" controls playsinline preload="none" width="1920" height="1080"
+              poster="./assets/work-summer/editor-alpha.jpg" src="./assets/work-summer/editor-alpha.mp4"
+              aria-label="自作アニメーションエディタα版の操作映像（字幕付き・音声なし）">
+              <a href="./assets/work-summer/editor-alpha.mp4">操作映像を開く</a>
+            </video>
+            <div class="editor-cues">
+              <small>場面を選んで再生　約41秒・音声なし</small>
+              <button type="button" data-cue="0"><time datetime="PT0S">0:00</time>表情の編集とリップシンク</button>
+              <button type="button" data-cue="16"><time datetime="PT16S">0:16</time>髪や衣装の範囲指定</button>
+              <button type="button" data-cue="28"><time datetime="PT28S">0:28</time>モーションのリターゲット</button>
+            </div>
+          </div>
+          <div class="scene-reason">
+            <section><h5>口の動きは自動で作り、気になる箇所だけ直す</h5><p>音量から口の開き具合を、周波数の特徴から「あ・い・う・え・お」の口の形を推定します。推定結果は残したまま、台詞とずれた箇所だけをタイムライン上で修正できます。</p></section>
+            <section><h5>骨格が異なるモデルに動きを移す</h5><p>元のモデルと紀香のボーンを対応付け、基準姿勢からの回転の差を使って動きを移します。両方の骨格を並べて再生し、向きが合わない関節は対応付けを手動で直せるようにしました。</p></section>
+          </div>
+          <figure class="system-flow">
+            <figcaption>モデルの書き出しから表情の調整まで</figcaption>
+            <div><strong>Blender ｜ 自作アドオン</strong>表情ごとの変形を記録するシェイプキーの名前を取得し、キーを保持したままメッシュと骨格をFBXに書き出します。</div>
+            <div><strong>自作エディタ ｜ 表情の選択</strong>シェイプキーを名前で指定し、変形の強さを変えながらプレビューで確認します。</div>
+            <div><strong>タイムライン ｜ 動きの調整</strong>キーフレームの位置や補間曲線を編集し、同じ区間を再生して動きの違いを見比べます。</div>
+          </figure>
+          <small>export_to_preview.py ／ PartEditor.cpp ／ CurveEditor</small>
+        </article>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity">
+            <h4>風を受けた髪と、座ったときのスカート</h4>
+            <p>紀香のモデルはVRoid Studioで制作し、基本のモーションにはMixamoを使いました。風の吹く屋外や列車の座席では、髪や服の動きにもその場の様子が表れるようにしています。</p>
+            <div class="scene-reason">
+              <section><h5>毛先が少し遅れて揺れるように</h5><p>毛束全体が同時に動くと、髪が固く見えます。そこで根元から毛先までの位置を0〜1で表し、毛先ほど揺れを大きく、動き出しを遅くしました。</p></section>
+              <section><h5>座る動きに合わせて裾を補正</h5><p>立った姿勢から座った姿勢へ移るにつれて、着座用のシェイプキーの重みを増やします。専用のキーがないモデルでは、スカートの上下のボーンを別々に回転させて形を整えます。</p></section>
+            </div>
+            <button type="button" class="read-source">毛先の揺れを計算するコードを見る →</button>
+            <details class="implementation">
+              <summary>毛束の位置に応じた揺れの遅れと振幅｜C++</summary>
+              <p>毛束内の位置 tip に比例して波の位相を遅らせます。周期の異なる波を重ね、風の強弱が単調に繰り返されるのを抑えています。</p>
+              <p class="source-file">HeroineHairWind.cpp（抜粋）</p>
+              <pre><code>const float tip = static_cast&lt;float&gt;(j) / std::max(1u, strand.count - 1);
+const double wave = strandPhase - XM_2PI * settings.tipDelay * tip;
+const float gust = static_cast&lt;float&gt;(0.70 * std::sin(wave) + 0.30 * std::sin(wave * 0.61 + 1.7));
+const float rootBend = strand.count &lt; 3 ? 0.15f : 0.46f;
+const float tipBend = strand.count &lt; 3 ? 0.23f : 0.39f;
+const float bend = amplitude * (rootBend + tipBend * settings.tipMotion * tip)
+    * (0.68f + 0.31f * settings.gust * gust);</code></pre>
+            </details>
+            <h4>紀香が答えを考えている時間も、会話の一部に</h4>
+            <p>AIが返答を生成する間、紀香が無表情のままだと、話しかけた言葉が届いたのか分かりません。そこで、返答を待つ間は少し困ったような表情を浮かべ、台詞が決まったらその感情に合わせて表情を変えるようにしました。</p>
+            <figure class="system-flow">
+              <figcaption>自由会話中の表情制御</figcaption>
+              <div><strong>プレイヤーが話しかける</strong>返答の生成中もゲームの描画とアニメーションを更新</div>
+              <div class="flow-pair">
+                <div><strong>① 考えている間</strong>困り顔の強さを35%に設定</div>
+                <div><strong>② 返答が決まったら</strong>台詞に合わせた表情へ徐々に移行</div>
+              </div>
+              <div><strong>会話が終わると自然な表情へ</strong>表情ごとの重みを少しずつ調整し、切り替わりを滑らかにします。</div>
+            </figure>
+            <button type="button" class="read-source">表情を補間するコードを見る →</button>
+            <details class="implementation">
+              <summary>会話の状態に応じた表情の補間｜C++</summary>
+              <p>表情ごとに目標の強さを決め、現在の値との差を毎フレーム少しずつ縮めます。補間の割合を経過時間から求め、フレームレートによって表情の変わる速さに差が出にくいようにしています。</p>
+              <p class="source-file">HeroineExpression.cpp · HeroineExpression::update（抜粋）</p>
+              <pre><code>const float blend = 1.0f - std::exp(-8.0f * std::min(dt, 0.1f));
+const auto selected = target();
+const float strength = m_preview ? m_previewStrength : m_phase == Phase::thinking ? 0.35f : 1.0f;
+m_weights.clear();
+for (size_t i = 1; i &lt; emotionCount; ++i)
+{
+    const float desired = i == static_cast&lt;size_t&gt;(selected) ? strength : 0;
+    m_blend[i] += (desired - m_blend[i]) * blend;
+    if (m_blend[i] &lt; 0.0001f) m_blend[i] = 0;
+    // 以下省略
+}</code></pre>
+            </details>
+            <h4>目だけで追う動きと、顔を向ける動きを分ける</h4>
+            <p>プレイヤーが少し動くたびに顔ごと振り向くと、紀香の動きが機械的に見えてしまいます。小さな角度の変化は目だけで追い、視線だけでは追いきれない分を頭の回転で補います。</p>
+            <div class="scene-reason">
+              <section><h5>顔が動く途中も視線を合わせる</h5><p>たとえば右に20度の位置に相手がいて、頭がまだ右に8度しか回っていないとき、目が補う角度は残りの12度です。頭が相手の方を向くにつれて、目の回転は小さくなります。</p></section>
+              <section><h5>斜めを見るときの目の動き</h5><p>上下と左右の限界まで同時に目を動かすと、斜めを向いたときに視線が極端に偏ります。目が動く範囲を楕円形に制限して、斜め方向の動きも抑えています。</p></section>
+            </div>
+            <button type="button" class="read-source">頭の向きから視線を求めるコードを見る →</button>
+            <details class="implementation">
+              <summary>頭の回転に合わせた視線の補正｜C++</summary>
+              <p>視線の目標角度から、現在の頭の回転角を引きます。補間の前後で角度を制限し、目の動きが可動範囲に収まるようにしています。</p>
+              <p class="source-file">HeroineLookAt.cpp · HeroineLookAt::update（抜粋）</p>
+              <pre><code>float eyeYaw = desiredYaw - m_headYaw, eyePitch = desiredPitch - m_headPitch;
+limitEyes(eyeYaw, eyePitch, eyeYawLimit, eyePitchLimit);
+m_eyeYaw = smooth(m_eyeYaw, eyeYaw, settings.eyeResponse, dt);
+m_eyePitch = smooth(m_eyePitch, eyePitch, settings.eyeResponse, dt);
+limitEyes(m_eyeYaw, m_eyePitch, eyeYawLimit, eyePitchLimit);</code></pre>
+            </details>
+          </div>
+        </div>
+      </section>
+    </div>
 
     <div class="work-modal" id="dolly-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-work-close></div>
@@ -501,7 +678,7 @@
             <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/EsteLLe497/DollyFrame_jam" target="_blank" rel="noopener noreferrer">github.com/EsteLLe497/DollyFrame_jam</a></dd></div>
           </dl>
           <p>
-            ファインダーで切り取った景色をステージに配置し、地形を変えながら進む2Dパズルアクションです。10人のチームで制作し、リーダー・PMとして進行管理を行いながら、プレイヤー操作や当たり判定、各マップの描画演出を実装しました。
+            カメラで撮った被写体を足場として配置し、道を作る2Dパズルアクションです。10人のチームでリーダー兼PMを務め、進行管理に加えて、プレイヤーの操作、足場の当たり判定、ステージごとの光や霧の演出を担当しました。
           </p>
         </div>
           <div class="work-pr-block">
@@ -515,16 +692,16 @@
             <section>
               <h4>実装内容</h4>
               <ul>
-                <li>透過画像を基にした当たり判定の生成</li>
-                <li>プレイヤー操作と撮影可能対象の表示</li>
-                <li>各マップのポストプロセス・ライティング、地下マップの暗闇シェーディング</li>
-                <li>森の霧だけを画面の1/8の画素数で描画し、拡大して背景に合成</li>
+                <li>撮影した画像の輪郭から足場の当たり判定を生成</li>
+                <li>プレイヤーの移動・撮影操作と、撮影できる対象を示すエフェクト</li>
+                <li>ステージごとのライティングと画面効果、地下の暗闇を表現するシェーダー</li>
+                <li>霧だけを低解像度で描画し、拡大して背景に合成</li>
               </ul>
             </section>
           </div>
         </div>
         <article data-view="design" class="case-study" hidden>
-          <h4>森の奥行きを残して、霧の描画を軽くする</h4>
+          <h4>森の奥行きを保ちながら、霧の描画負荷を抑える</h4>
           <div class="scene-pair fog-comparison">
             <figure class="scene-shot">
               <button type="button" aria-label="霧なしの開発画面を拡大">
@@ -539,7 +716,8 @@
               <figcaption>霧あり</figcaption>
             </figure>
           </div>
-          <p>森の奥に踏み込んだ感覚を出すために霧を加えると、FPSが低下しました。画像を加算合成する方法も試しました。最終的に、輪郭の細かさが目立ちにくい霧だけを小さな描画先に分けました。</p>
+          <p>森に奥行きを出すため、遠くの木々がかすむように霧を重ねました。霧を画面と同じ解像度で描くとフレームレートが下がったため、どこまで描画を簡略化できるかを検討しました。</p>
+          <p>足場の輪郭は、ジャンプの着地点を見極める手がかりです。一方、霧は濃淡が緩やかに変化するため、拡大しても粗さが目立ちません。そこで、足場やキャラクターは元の解像度で描き、霧だけを低解像度で描いてから画面全体に拡大しました。</p>
           <figure class="system-flow">
             <figcaption>描画の流れ　／　森と霧を別々に描く</figcaption>
             <div><strong>GameScene::drawForestVolumetricFog()</strong>森の場面で霧の色や濃さを指定</div>
@@ -547,13 +725,13 @@
               <div><strong>背景とキャラクター</strong>元の解像度で輪郭を保つ</div>
               <div><strong>霧のシェーダー</strong>幅 1/4 × 高さ 1/2 ＝ 画素数 1/8</div>
             </div>
-            <div><strong>バイリニア補間 → アルファ合成</strong>周囲の画素を補間しながら霧を画面いっぱいに拡大し、森に重ねます。</div>
+            <div><strong>バイリニア補間 → アルファ合成</strong>霧を画面サイズまで滑らかに拡大し、透明度に応じて背景と合成します。</div>
           </figure>
-          <p>霧の計算対象をフル解像度の12.5%に抑えた結果、開発時の確認ではFPSが霧を加える前と同程度まで戻りました。</p>
+          <p>霧を描く画素数は、画面と同じ解像度で描く場合の8分の1になりました。開発時の動作確認では、フレームレートが霧を加える前と同程度まで回復しました。</p>
           <small>game_scene_volumetric_fog.cpp · forest_fog.cpp ／ kFogBufferWidth・kFogBufferHeight</small>
-          <h4>保存演出の途中でも、写真をつかめるようにする</h4>
-          <p>撮影直後、写真が保存欄へ飛んでいる間はドラッグできませんでした。次の操作ができる時刻を、演出の長さが決めていました。</p>
-          <p>撮影を確定した時点で保存先を決め、操作用の写真と演出用の状態を分けました。</p>
+          <h4>撮影した瞬間から、写真を動かせるようにする</h4>
+          <p>撮影した写真が保存欄へ飛んでいく演出を入れたところ、写真が到着するまでドラッグできず、足場を置くたびに待ち時間が生じました。</p>
+          <p>原因は、演出が終わった時点で写真を保存していたことです。そこで、撮影と同時に写真を保存し、保存欄までのアニメーションは別に管理するようにしました。</p>
           <figure class="system-flow">
             <figcaption>アーキテクチャ　／　写真の保存と演出</figcaption>
             <div><strong>GameScene::StoreCapturedPhoto()</strong>写真と保存先を確定</div>
@@ -561,14 +739,14 @@
               <div><strong>savedCaptures</strong>すぐに選択・配置できる</div>
               <div><strong>pendingStore</strong>保存欄への移動を表示</div>
             </div>
-            <div><strong>CommitPendingCapturedPhoto()</strong>即時保存した写真は commitOnComplete が false。演出終了時には演出用の状態だけを消し、写真を書き戻しません。</div>
+            <div><strong>CommitPendingCapturedPhoto()</strong>撮影時に保存済みなら、commitOnComplete は false です。演出が終わったらアニメーションの状態だけを破棄します。</div>
           </figure>
-          <p>撮影直後に写真を移動しても、演出の終了を待たずに次の配置へ進めます。</p>
+          <p>これで、写真の行き先を伝える演出を残したまま、撮影から配置までを続けて操作できます。演出中に写真を移動しても、終了時に元の位置へ戻ることはありません。</p>
           <small>game_scene_gameplay_state_domain.cpp · StoreCapturedPhoto / CommitPendingCapturedPhoto</small>
         </article>
         <div data-view="tech" hidden>
           <div class="work-ingenuity">
-            <h4>透明な余白を足場にしない</h4>
+            <h4>星のくぼみまで、見た目に合わせて足場を作る</h4>
             <div class="scene-pair">
               <figure class="scene-shot">
                 <video controls playsinline preload="none" poster="./assets/work-dolly/dolly-collision.jpg" aria-label="星を撮影して配置し、当たり判定の輪郭を確認するデモ">
@@ -576,7 +754,7 @@
                   <a href="./assets/work-dolly/dolly-collision.mp4">動画を開く</a>
                 </video>
                 <figcaption>星を撮影して足場にする（約8秒）</figcaption>
-                <small>4秒付近で、黄色い線が星の先端やくぼみに沿っている様子を確認できます。</small>
+                <small>約4秒後、配置した星に黄色い線が重なります。星の先端とくぼみに沿った線が、実際の当たり判定です。</small>
               </figure>
               <div class="scene-diagram">
               <svg viewBox="0 0 360 70" role="img" aria-label="星形の画像をアルファ値で二値化し、隣が空の辺をつないで外周を取り出す模式図">
@@ -594,13 +772,13 @@
                 </g>
               </svg>
               <div class="diagram-labels"><span>元画像</span><span>α値で判定</span><span>外周を抽出</span></div>
-              <p>上下左右の隣が空の辺だけをつなぎ、面積が最大の輪郭を採用します。頂点を画像の幅・高さで割って保存し、配置時の大きさに合わせてBox2Dの静的な当たり判定に変換します。</p>
-              <small>この方式では、離れた小島や内側の穴は判定に含めません。</small>
+              <p>画像の透明度（α値）を基に、足場になる画素と空白を区別します。空白に接する辺をつないで輪郭を作り、面積が最も大きいものを選びます。頂点の座標は画像の幅と高さで正規化し、配置時のサイズに合わせてBox2Dの当たり判定を生成します。</p>
+              <small>外周を一つだけ使うため、離れた部分や内側の穴の形は再現できません。</small>
               </div>
             </div>
             <div class="scene-reason">
-              <section><h5>採用した理由</h5><p>矩形のまま判定すると、絵のない場所にも着地できてしまいます。見える段差からジャンプの距離を読めるよう、画像の輪郭を使います。</p></section>
-              <section><h5>遊びへのねらい</h5><p>写真を置く位置を少しずらせば、次の足場に届くか。見た目を頼りに予想し、配置を試せることが狙いです。</p></section>
+              <section><h5>透明な余白に着地してしまう問題</h5><p>画像全体を長方形の足場として扱うと、星の先端の間にある空白にも立ててしまいます。そこで、画像の外周に沿って足場を作りました。</p></section>
+              <section><h5>着地点を見た目から判断できるように</h5><p>星のどこに着地できるかが分かれば、次の足場までの距離を見ながら写真を置く位置を調整できます。</p></section>
             </div>
             <button type="button" class="read-source">実装コードと解説を読む →</button>
               <details class="implementation">
@@ -622,10 +800,10 @@ if (area &gt; bestArea)
 }</code></pre>
                 <p>頂点の並びが逆だと符号付き面積の正負も逆になります。絶対値で比べれば向きに左右されません。間引きの幅を広げるほど頂点数は減りますが、細かな段差は失われます。</p>
               </details>
-            <h5>撮影対象の見分けやすさと描画負荷</h5>
+            <h5>暗い地下でも撮影できる対象を見つけやすくする</h5>
             <ul>
-              <li>撮影できる対象にエフェクトを付け、暗い地下でも次にカメラを向ける場所を判断できるようにしました。</li>
-              <li>地下マップの大きなテクスチャを分割し、エフェクトは必要なときに生成して寿命を管理。表示が終わった後もオブジェクトが増え続けるのを防ぎました。</li>
+              <li>地下では、撮影できる対象に光のエフェクトを加えました。周囲が暗くても、次にどこへカメラを向ければよいかを判断できます。</li>
+              <li>地下マップの大きなテクスチャは分割して扱います。光のエフェクトは必要なときに生成し、表示を終えたものから破棄することで、オブジェクトの数が増え続けないようにしました。</li>
             </ul>
           </div>
         </div>
@@ -673,14 +851,14 @@ if (area &gt; bestArea)
             <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/EsteLLe497/KaktosEngine" target="_blank" rel="noopener noreferrer">github.com/EsteLLe497/KaktosEngine</a></dd></div>
           </dl>
           <p>
-            C++とWin32 APIで、ノベルゲームの編集と実行を支えるエディタとランタイムを制作しています。ティラノビルダーやNolaを参考に、台詞を直し、分岐先を確認し、そのまま再生できる作業の流れを設計しました。
+            C++とWin32 APIで、ノベルゲームの編集ツールと実行環境を開発しています。ティラノビルダーやNolaを参考に、台詞を直したら、その場で選択肢の分岐をたどって試せるようにしました。
           </p>
         </div>
 
         </div>
         <article data-view="design" class="case-study" hidden>
-          <h4>書き留めた設定を、作品のデータとして使う</h4>
-          <p>Nolaのメモ機能をヒントに、執筆中に書いた設定をエディタから直接参照できるようにしました。難しかったのは、複数の設定を保存し、次に開いたときも画像と説明を正しい項目に戻すことでした。</p>
+          <h4>執筆中のメモと世界観の資料を、作品と一緒に保存する</h4>
+          <p>Nolaのメモ機能を参考に、執筆中に設定資料を参照できるようにしました。課題は、プロジェクトを開き直したときに、それぞれの設定に紐づく画像と説明文を正しく復元することでした。</p>
           <figure class="system-flow">
             <figcaption>データの流れ　／　メモと世界観の保存・復元</figcaption>
             <div><strong>作品設計画面</strong>自由記述と項目別の設定を分けて管理</div>
@@ -690,11 +868,11 @@ if (area &gt; bestArea)
             </div>
             <div><strong>プロジェクトファイル → 編集画面</strong>読み込み時にキーを分解し、同じ番号のタイトル・画像・説明をひとつの設定に戻します。</div>
           </figure>
-          <p>画像の参照先はプロジェクトからの相対パスに変換します。フォルダ内の配置を保てば、別の場所に作品を移しても設定と画像の対応を維持できます。</p>
+          <p>画像の場所はプロジェクトを基準にした相対パスで記録します。フォルダの中身をまとめて移動すれば、移動先でも同じ設定画面から画像を参照できます。</p>
           <small>NovelRuntime.cpp · StoryWorldEntry / MakeProjectRelativeAssetPath / EscapeSaveValue</small>
-          <h4>画像を表示したあと、終了時に起きたアクセス違反</h4>
-          <p>画面を閉じるときに、GDI+ の終了後まで残った画像の破棄でアクセス違反が発生しました。</p>
-          <p>画面から画像を消しても、キャッシュに参照が残れば画像の寿命は続きます。終了処理で、参照を持つ場所を順に解放しました。</p>
+          <h4>終了時のアクセス違反を、画像の解放順を見直して解消</h4>
+          <p>画像を表示した後にエディタを閉じると、アクセス違反が発生しました。画面上から画像を消してもキャッシュには参照が残り、描画に使うGDI+を終了した後に画像を破棄していたためです。</p>
+          <p>終了処理を見直し、画面とキャッシュが参照する画像やフォントをすべて解放してから、GDI+を終了するようにしました。</p>
           <figure class="system-flow">
             <figcaption>アーキテクチャ　／　終了時の解放順</figcaption>
             <div><strong>NovelRuntime::Shutdown()</strong>GDI+ を使うリソースを先に破棄</div>
@@ -704,30 +882,29 @@ if (area &gt; bestArea)
             </div>
             <div><strong>imageCache_ → fontCache_ → GdiplusShutdown()</strong>画像の共有キャッシュとフォントを解放してから GDI+ を終了します。</div>
           </figure>
-          <p>当時の終了試験では画像描画後に16回、エディタとランチャーで計8回、すべて終了コード0を確認しました。</p>
+          <p>修正後は、画像描画後の終了テストを16回、エディタとランチャーの終了テストを計8回行いました。全24回で正常終了（終了コード0）を確認しました。</p>
           <small>NovelRuntime.cpp · Shutdown（解放順の要点）</small>
         </article>
         <div data-view="tech" hidden>
           <div class="work-ingenuity">
-            <h4>台詞を送るたびに背景を拡縮しない</h4>
+            <h4>台詞だけが変わる場面では、拡縮済みの背景を再利用する</h4>
             <div class="scene-pair">
               <figure class="scene-shot">
                 <button type="button" aria-label="シナリオを組み立てるエディタ画面を拡大">
                   <img src="./assets/work-kaktos/kaktos-editor.png" alt="シナリオを組み立てるエディタ画面" loading="lazy" />
                 </button>
                 <figcaption>シナリオを組み立てるエディタ画面</figcaption>
-                <small>仮置き｜同じ背景で台詞を送るプレビューに差し替え予定</small>
               </figure>
               <div class="scene-diagram">
               <div class="decision">画像IDと描画サイズで検索<br/>元画像の参照も同じか？</div>
               <div class="branches"><span>一致<br/><b>保存済みの画像を描画</b></span><span>未登録・参照が違う<br/><b>拡縮して保存・描画</b></span></div>
-              <p>同じIDでも素材を差し替えたら、古い画像を使い回せません。元画像の参照まで照合し、一致したときだけ高品質な拡縮処理を省きます。</p>
-              <small>拡縮済み画像の保存は最大12件。画像サイズによってメモリ使用量は変わります。</small>
+              <p>画像IDと表示サイズが同じでも、素材を差し替えた後に古い背景が表示されるおそれがあります。そこで、元の画像が同じかどうかも確認します。</p>
+              <small>拡縮済みの画像は最大12件まで保持します。必要なメモリ量は画像の大きさによって変わります。</small>
               </div>
             </div>
             <div class="scene-reason">
-              <section><h5>採用した理由</h5><p>同じ背景で台詞だけが変わる場面では、背景を描き直すたびに同じ拡縮処理が発生します。拡縮後の画像を保存し、再利用できるかを判定します。</p></section>
-              <section><h5>読み心地へのねらい</h5><p>次の一言を読みたい瞬間に、背景の処理で間が空くのを避けたい。保存済みの背景を再利用して、読み手が決めた会話のテンポを守ります。</p></section>
+              <section><h5>背景の再計算を減らす</h5><p>同じ背景で会話が続く間、台詞を送るたびに画像を拡大・縮小する必要はありません。初回に表示サイズに合わせた画像を作り、キャッシュに保存します。</p></section>
+              <section><h5>読むペースを妨げないために</h5><p>台詞を続けて送ったときも、背景の拡縮処理で次の一言の表示が遅れないようにしました。</p></section>
             </div>
             <button type="button" class="read-source">実装コードと解説を読む →</button>
               <details class="implementation">
@@ -743,7 +920,7 @@ if (found != scaledImageCache_.end() &amp;&amp; found-&gt;second.source.get() ==
                 <p>キーが一致しても、元画像のオブジェクトが別なら再生成します。同じオブジェクトの画素だけを書き換えた場合は検出できません。再生成時は高品質バイキュービック補間を使い、保存数が12件に達していれば1件を取り除きます。</p>
               </details>
             <h4>編集・分岐表示・再生で同じデータを使う</h4>
-            <p>選択肢を変更したとき、編集画面と実行結果の食い違いを避けるため、シナリオをコマンド単位で構造化しました。</p>
+            <p>選択肢を編集したときに、フロー図の分岐とゲーム内の動きが食い違わないように、シナリオをコマンド単位で管理しています。</p>
             <ul>
               <li>インスペクタでは変数や選択肢、キャラクター表示の設定を編集します。</li>
               <li>フローグラフでは同じコマンドから分岐先をたどり、プレビューではその内容を実行します。</li>
@@ -806,7 +983,7 @@ if (found != scaledImageCache_.end() &amp;&amp; found-&gt;second.source.get() ==
                 <span>Story Tool</span>
               </button>
             </div>
-            <span class="work-media-caption">ゲーム画面と、制作効率を上げるために開発したシナリオツールです。</span>
+            <span class="work-media-caption">ゲーム画面と、分岐や台詞を編集するために自作したシナリオツールです。</span>
           </div>
         </div>
         <div class="work-detail">
@@ -817,14 +994,19 @@ if (found != scaledImageCache_.end() &amp;&amp; found-&gt;second.source.get() ==
             <div><dt>制作人数</dt><dd>1人</dd></div>
             <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/EsteLLe497/Aquallium_Game" target="_blank" rel="noopener noreferrer">github.com/EsteLLe497/Aquallium_Game</a></dd></div>
           </dl>
-          <p>水族館を舞台に、探索と会話を通して真相を追う3DホラーADVです。三年次の個人課題としてDirectX 11とHLSLで制作しました。四国水族館のレイアウトを参考に、海の中を歩いているような感覚を目指して水中の光と通路を設計しました。シナリオを安全に編集するための制作支援ツールも自作しています。</p>
+          <p>四国水族館のレイアウトを参考に、海の中を歩いているような感覚を目指した3Dホラーアドベンチャーです。</p>
+          <h4>440匹の魚群を支える描画最適化</h4>
+          <p>大水槽の奥まで魚の群れが泳ぐ光景を作るため、近くの魚だけを調べる3D空間グリッドと、複数の魚をまとめて描くGPUインスタンシングを組み合わせました。</p>
+          <button type="button" class="read-source" data-fish-tech>魚群の最適化を図で見る →</button>
         </div>
           <div class="work-pr-block">
             <section>
-              <h4>DirectX 11 / HLSL による水中描画</h4>
+              <h4>DirectX 11 / HLSL による描画と最適化</h4>
               <ul>
-                <li>水中トンネルでは背景の屈折、RGB別の光の減衰、散乱光を合成。曲面ガラスの色補正は背景参照を3回から1回に削減。</li>
-                <li>魚・クラゲ・水槽・海岸の描画パスを分け、水槽前でのフレーム時間を平滑化し、描画解像度を100%から55%までの7段階で調整。</li>
+                <li>水中トンネルでは光の屈折、吸収、散乱を組み合わせて奥行きを表現。曲面ガラスの描画では、背景色の読み取りを1画素あたり3回から1回に削減。</li>
+                <li>視錐台カリングで画面外の魚を描画対象から外し、遠くの小魚は軽量なモデルに切り替える距離別LODを実装。</li>
+                <li>水中に差し込む光の筋をボリュームライトで表現。前フレームの描画結果を現在の視点に再投影し、ちらつきを軽減。</li>
+                <li>フレーム時間を平滑化し、描画解像度を100〜55%の7段階で調整。</li>
                 <li>探索用の移動・ダッシュ・選択操作、ミニマップ、セーブ／ロード、会話イベントを実装。</li>
                 <li>停電、魚の衝突、追跡などのイベントを状態遷移として管理し、演出・音・会話を同期。</li>
               </ul>
@@ -833,15 +1015,15 @@ if (found != scaledImageCache_.end() &amp;&amp; found-&gt;second.source.get() ==
               <h4>Story Flow Editor</h4>
               <ul>
                 <li>Dialogue、Event、Flag、Condition、Transitionのノードを編集し、分岐をフローチャートで可視化。</li>
-                <li>話者・表情・イベント・テキストをツール上で編集し、ゲームのレンダーターゲットをそのままシーンプレビューとして表示。</li>
-                <li>ノードIDの重複、遷移先の欠落、参照スクリプトの不在を検証し、シナリオの記述ミスを早期に検出。</li>
+                <li>台詞や話者の表情を編集しながら、ゲームと同じ描画結果をツール上でプレビュー。</li>
+                <li>ノードIDの重複や、分岐先・参照先のスクリプトの指定ミスを検出。</li>
               </ul>
             </section>
           </div>
         </div>
         <article data-view="design" class="case-study" hidden>
-          <h4>大水槽の前で、歩きながら画質が揺れるのを抑える</h4>
-          <p>大水槽が視界を埋める場面では、解像度を70%まで下げても目標の100 FPSに必要な1フレーム10 msに収まりませんでした。そこで重い場面用に62%と55%を追加し、余裕のある通路では高い解像度を保てるようにしました。</p>
+          <h4>大水槽の前でも滑らかに移動できるようにする</h4>
+          <p>大水槽が視界いっぱいに広がる場所では、描画解像度を70%まで下げても、1フレームの処理に10ミリ秒以上かかり、目標の100 FPSに届きませんでした。そこで、負荷が高い場面でだけ使う62%と55%の設定を追加しました。</p>
           <figure class="system-flow">
             <figcaption>適応解像度　／　目標100 FPSの場合</figcaption>
             <div><strong>フレーム時間を指数平滑化</strong>一時的な変化に反応しすぎないよう、約0.8秒ごとに判定</div>
@@ -851,11 +1033,11 @@ if (found != scaledImageCache_.end() &amp;&amp; found-&gt;second.source.get() ==
             </div>
             <div><strong>100 → 90 → 82 → 76 → 70 → 62 → 55%</strong>7.2〜10.5 msの間は現在の解像度を維持します。</div>
           </figure>
-          <p>90%から100%へ戻すと、描く画素は約1.23倍に増えます。画質を戻す条件を厳しくして、戻した直後にまた解像度が下がるのを防ぎます。曲面ガラスも屈折後の背景を一度だけ読み取り、縁の色を近似して、画素ごとの読み取りを3回から1回に減らしました。</p>
-          <small>AdaptiveResolution.h · Update / AquariumRenderer.cpp ／ 「工夫・実装」に判定コードとガラスの図解を掲載</small>
-          <h4>歩き続けても始まらない無限通路</h4>
-          <p>水中アーチを進んでも通路が伸びず、一度後退しないと演出が始まらないことがありました。</p>
-          <p>開始直後は延長距離がまだゼロです。距離が増える前から専用の移動処理に入れるよう、演出の状態も判定に使います。</p>
+          <p>解像度を90%から100%に戻すだけでも、描画する画素数は約1.23倍になります。負荷が少し下がっただけで解像度を戻すと、再び処理が追いつかなくなります。そこで、解像度を上げるときは、下げるときよりも処理時間に余裕があることを条件にしました。</p>
+          <small>AdaptiveResolution.h · Update / AquariumRenderer.cpp</small>
+          <h4>前へ進むだけで、通路が伸び始めるようにする</h4>
+          <p>水中アーチでは、前へ進んでも奥のロビーにたどり着けない不気味さを演出するため、歩いた分だけ通路を伸ばしています。実装当初は、一度後ろに下がらないと通路が伸び始めないことがありました。</p>
+          <p>通路を伸ばし始める瞬間は、延長距離がまだゼロです。距離だけでは演出の開始を判別できないため、無限通路の区間に入ったかどうかも移動処理の切り替え条件に加えました。</p>
           <figure class="system-flow">
             <figcaption>アーキテクチャ　／　移動と描画の連携</figcaption>
             <div><strong>ArchChase::UsesExtendedPath()</strong>どちらか一方が成立すれば専用経路へ</div>
@@ -865,18 +1047,57 @@ if (found != scaledImageCache_.end() &amp;&amp; found-&gt;second.source.get() ==
             </div>
             <div><strong>AquariumScene → PlayerManager::UpdateExtendedArch()</strong>移動に合わせて ArchChase が延長距離を更新し、AquariumRenderer が通路とロビーの表示に反映します。</div>
           </figure>
-          <p>確認の基準は、前進を続けたまま通路が自然に伸び、奥のロビーの位置が急に飛ばないことです。修正後は一歩目から専用の移動処理に入り、後退せずに演出を開始できます。</p>
+          <p>修正後は、プレイヤーが前に歩き続けるだけで通路が伸び始めます。奥のロビーの位置が急に変わって見えないよう、移動と描画の両方に同じ延長距離を使っています。</p>
           <small>ArchChase.h / ArchChase.cpp · AquariumScene.cpp · AquariumRenderer.cpp</small>
         </article>
         <div data-view="tech" hidden>
           <div class="work-ingenuity">
+            <h4>大水槽を泳ぐ440匹の魚を、どう処理するか</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="大水槽のゲーム画面を拡大">
+                  <img src="./assets/work-akatuki/akatuki-aquarium.png" alt="魚が泳ぐ大水槽を見渡すゲーム画面" loading="lazy" />
+                </button>
+                <figcaption>受付の大水槽では、小魚144匹ずつの3群と中型魚8匹を配置</figcaption>
+              </figure>
+              <div class="scene-diagram">
+                <div class="decision">魚群の更新から描画まで</div>
+                <div class="scene-row"><span>近くの魚を探す</span><b>周囲の3 × 3 × 3セル</b></div>
+                <div class="scene-row"><span>画面外の魚を除く</span><b>視錐台カリング</b></div>
+                <div class="scene-row"><span>遠くの小魚を簡略化</span><b>距離別LOD</b></div>
+                <div class="scene-row"><span>モデル別に一括描画</span><b>GPUインスタンシング</b></div>
+              </div>
+            </div>
+            <div class="scene-reason">
+              <section><h5>CPU側で近くの魚を効率よく探す</h5><p>魚同士がぶつからず、向きをそろえて泳ぐようにBoidsを使いました。440匹がそれぞれほかの439匹を調べると、1回の更新で193,160回の比較が必要です。そこで水槽を立体的な格子に区切り、自分がいるセルと隣接するセルだけを調べます。</p></section>
+              <section><h5>魚の数を保ちながら描画の負荷を抑える</h5><p>大水槽では、カメラから8mを超えた小魚を軽量なモデルに切り替えます。さらに、魚ごとの位置や向き、色をGPUに渡し、同じモデルを使う魚をまとめて描画します。魚が増えても、1匹ごとに描画命令を出す必要がありません。</p></section>
+            </div>
+            <button type="button" class="read-source">近傍探索と描画のコードを見る →</button>
+            <details class="implementation">
+              <summary>魚群の近傍探索とインスタンシング｜C++</summary>
+              <p>魚が1か所に集中すると、セルを分けても探索の負荷が偏ります。そこで、全体が256匹を超える場合は1セルにつき最大12匹に候補を絞ります。毎回同じ個体ばかりを参照しないよう、探索の開始位置は魚ごとに変えています。</p>
+              <p class="source-file">FishRenderer.cpp · セル内の探索候補（抜粋）</p>
+              <pre><code>const auto&amp; cell = found-&gt;second;
+const std::size_t candidateCount = agents_.size() &lt;= 256u
+    ? cell.size() : std::min(cell.size(), std::size_t{12});
+const std::size_t start = (index * 2654435761u) % cell.size();</code></pre>
+              <p>遠くの小魚だけを軽量モデル用のリストに振り分けます。距離の二乗で比較するため、魚ごとに平方根を求める必要がありません。</p>
+              <p class="source-file">FishRenderer.cpp · モデルの選択と描画命令（抜粋）</p>
+              <pre><code>const float detailDistance = heroTankHabitat ? 8.0f : 22.0f;
+const bool useLowDetail =
+    agent.species == 0u &amp;&amp; cameraDistanceSquared &gt; detailDistance * detailDistance;
+auto&amp; destination = useLowDetail
+    ? visibleLowDetailInstances_
+    : visibleInstances_;</code></pre>
+              <pre><code>context-&gt;DrawIndexedInstanced(indexCount, instanceCount, 0, 0, 0);</code></pre>
+            </details>
             <h4>水中トンネルの奥ほど、赤い光が届きにくくなる</h4>
             <div class="scene-pair">
               <figure class="scene-shot">
                 <button type="button" aria-label="水中トンネルの画面を拡大">
                   <img src="./assets/work-akatuki/akatuki-tunnel.png" alt="水中トンネルの探索画面" loading="lazy" />
                 </button>
-                <figcaption>手前のアーチと奥の水の色を見比べてください。</figcaption>
+                <figcaption>手前のアーチと比べると、奥へ行くほど輪郭が青くかすんで見えます。</figcaption>
               </figure>
               <div class="scene-diagram">
                 <div class="decision">水を通った後に残る光の割合</div>
@@ -888,7 +1109,7 @@ if (found != scaledImageCache_.end() &amp;&amp; found-&gt;second.source.get() ==
                 <small>計算例　入口側の吸収係数で水中距離を4と仮定。背景光の透過率だけを示し、散乱光は含みません。</small>
               </div>
             </div>
-            <p>水深と視線の角度から光が水を通る距離を近似し、RGB別に透過率を計算しました。赤を強く吸収させ、青い散乱光を加えることで、遠くの輪郭が水の中に溶け込むようにしています。奥の正体を確かめるには、もう一歩近づく必要がある。その距離感を狙いました。</p>
+            <p>遠くに何かがいることは分かっても、近づくまで正体は分からない。そんな距離感を、水の色と光の届き方で表現しました。水深と視線の角度から光が水中を進む距離を求め、赤・緑・青ごとに透過率を計算します。赤い光を強く減衰させ、青い散乱光を加えることで、遠くの輪郭が水に溶け込むようにしました。</p>
             <button type="button" class="read-source">透過率と散乱光の合成を見る →</button>
             <details class="implementation">
               <summary>水中の減衰と散乱光の合成｜HLSL</summary>
@@ -919,7 +1140,7 @@ finalColor =
     float3(0.004, 0.032, 0.140) * fresnel +
     float3(0.075, 0.310, 0.720) * suspendedParticles;</code></pre>
             </details>
-            <h4>曲面ガラスの色ずれを、背景の読み取り1回で近似</h4>
+            <h4>曲面ガラスの縁に色を残し、背景の読み取りを3回から1回に削減</h4>
             <div class="scene-pair">
               <div class="scene-diagram">
                 <div class="decision">以前の処理　RGBごとに背景を参照</div>
@@ -932,8 +1153,8 @@ finalColor =
                 <div class="scene-row">視線角とずれ幅で赤・青を補正<b>1回</b></div>
               </div>
             </div>
-            <p>曲面を斜めに見たときの色の変化を残しつつ、ガラスが画面を大きく覆う場面の負荷を抑えるため、屈折後の背景を一度だけ読み取ります。異なる位置の像を色別にずらす効果は再現できませんが、ガラスの縁に色味を残せます。</p>
-            <small>比較対象はガラスの背景色を取得する処理だけです。フレーム全体の速度比ではありません。</small>
+            <p>以前は赤・緑・青で参照位置をずらして背景を3回読み取っていました。水槽が画面を大きく占めるほど、この処理が必要な画素も増えます。そこで、屈折後の背景を一度だけ読み取り、見る角度に応じて赤と青の強さを補正しました。色ごとに像の位置がずれる様子までは再現できませんが、斜めから見たときのガラスの縁の色味は残せます。</p>
+            <small>図の回数は、ガラスを通して見える背景色を1画素分取得するための読み取り回数です。</small>
             <button type="button" class="read-source">屈折と色補正のコードを見る →</button>
             <details class="implementation">
               <summary>ガラスの屈折と色ずれの近似｜HLSL</summary>
@@ -959,7 +1180,7 @@ const float3 refractedColor = refractedSample *
     (1.0 + float3(0.032, 0.0, -0.032) * dispersion);</code></pre>
             </details>
             <h4>水槽の光の網目を3層の波で描く</h4>
-            <p>水槽に映る光の筋には、動く波形から明るい帯を作る手法を使いました。層ごとに位相の進み方を変え、座標を回転・拡大して重ねると、同じ模様が一方向に流れて見えるのを抑えられます。光線の集まりを直接追跡せずに、水の動きを表現する近似です。</p>
+            <p>水槽に映る網目状の光（コースティクス）を、3層の波を重ねて表現しました。1層だけでは同じ模様が一方向に流れて見えるため、層ごとに波の向きや大きさ、動く速さを変えています。光線を一本ずつ追跡せずに、光の筋が重なったり離れたりする様子を描けます。</p>
             <button type="button" class="read-source">コースティクスの生成処理を見る →</button>
             <details class="implementation">
               <summary>コースティクスの生成｜HLSL</summary>
@@ -990,25 +1211,24 @@ const float3 refractedColor = refractedSample *
     return pattern / 3.0;
 }</code></pre>
             </details>
-            <h4>水槽前で画質が揺れ続けるのを防ぐ</h4>
+            <h4>カメラを動かしても、解像度が頻繁に切り替わらないようにする</h4>
             <div class="scene-pair">
               <figure class="scene-shot">
                 <button type="button" aria-label="大水槽の奥を魚が横切る探索画面を拡大">
                   <img src="./assets/work-akatuki/akatuki-aquarium.png" alt="大水槽の奥を魚が横切る探索画面" loading="lazy" />
                 </button>
                 <figcaption>大水槽の奥を魚が横切る探索画面</figcaption>
-                <small>仮置き｜描画倍率とフレーム時間を表示した比較映像を追加予定</small>
               </figure>
               <div class="scene-diagram">
               <div class="decision">平滑化したフレーム時間を目標時間と比較</div>
               <div class="thresholds"><span>72%未満<br/><b>1段上げる</b></span><span>72〜105%<br/><b>維持</b></span><span>105%超<br/><b>1段下げる</b></span></div>
-              <p>解像度を上げると描画する画素が増えます。そこで、負荷が少し下がってもすぐには戻さず、十分な余裕ができるまで待ちます。判定の間隔は約0.8秒です。</p>
-              <small>例　目標100 fpsなら1フレームは10 ms。9 msでは維持、11 msでは下限に達するまで1段ずつ下げます。</small>
+              <p>一時的な負荷の変動に反応しすぎないよう、直近のフレーム時間を平滑化し、約0.8秒ごとに解像度を見直します。</p>
+              <small>100 FPSを目標にした場合、1フレームの目安は10ミリ秒です。平均が9ミリ秒なら解像度を維持し、11ミリ秒なら下限に達するまで判定ごとに1段階ずつ下げます。</small>
               </div>
             </div>
             <div class="scene-reason">
-              <section><h5>採用した理由</h5><p>水槽が視界を占めると描画負荷が増えます。わずかな負荷の変化で解像度が行き来しないよう、画質を戻すときに大きめの余裕を求めます。</p></section>
-              <section><h5>表現へのねらい</h5><p>カメラを振ったとき、遠くの魚影と暗がりの動きに集中してほしい。鮮明さの回復に時間がかかる代わりに、短い間隔で画質が変わるのを抑えます。</p></section>
+              <section><h5>解像度を戻す条件を厳しくした理由</h5><p>大水槽の前で視点を動かすと、画面を占めるガラスの面積が変わります。負荷が上下するたびに解像度が切り替わらないよう、上げるときと下げるときで異なる基準を設けました。</p></section>
+              <section><h5>暗がりの動きに集中できるように</h5><p>解像度が戻るまでに少し時間がかかる代わりに、遠くの魚影が急にぼやけたり鮮明になったりする変化を抑えました。</p></section>
             </div>
             <button type="button" class="read-source">実装コードと解説を読む →</button>
               <details class="implementation">
@@ -1030,7 +1250,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
             <h5>照明を探索の手がかりにする</h5>
             <ul>
               <li>ポイントライトとスポットライトを合計8灯まで扱えるようにし、ImGui上で位置・色・強度・照射角を調整できるようにしました。</li>
-              <li>懐中電灯を向けた範囲に応じて壁の手形を見せることで、プレイヤー自身が暗がりを照らす操作を恐怖演出に組み込みました。</li>
+              <li>懐中電灯の光が当たった場所だけ、壁の手形が見えるようにしました。プレイヤー自身が暗がりを調べる動作が、手形を発見するきっかけになります。</li>
             </ul>
           </div>
         </div>
@@ -1071,7 +1291,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
         </div>
         <div class="work-detail">
           <p class="outside-quote">「私を、ここから出してください。」</p>
-          <p>画面の中の少女の願いを聞き入れるか。あなたの選択で結末が変わる、2つのルートを持つ短編ホラーノベルです。</p>
+          <p>画面の中の少女を外に出すかどうかで、物語が二つのルートに分かれる短編ホラーノベルです。</p>
           <dl>
             <div><dt>制作環境</dt><dd>ティラノビルダー ／ ティラノスクリプト</dd></div>
             <div><dt>プレイ時間</dt><dd>約1〜2分</dd></div>
@@ -1090,7 +1310,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               </figure>
               <section>
                 <h5>ゲーム画面の大きさを突然変える</h5>
-                <p>ティラノスクリプトでゲーム画面のサイズを変えました。普段は動かない画面の枠まで変化することで、少女の言葉がプレイヤーのいる側に届いたような違和感を狙いました。</p>
+                <p>少女の言葉に不気味さを持たせるため、ティラノスクリプトでゲームのウィンドウサイズを突然変える演出を入れました。画面の枠そのものが動くことで、少女がプレイヤーのPCにまで干渉しているように見せています。</p>
               </section>
             </div>
             <div class="scene-pair">
@@ -1100,7 +1320,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               </figure>
               <section>
                 <h5>プレイヤーのPC情報を作中に表示する</h5>
-                <p>プレイしているPCのユーザー名や画面サイズ、現在時刻を作中に表示します。自分の環境と一致する文字を見つけたとき、少女が話しかけている相手は自分だと気づく仕掛けです。</p>
+                <p>作中に表示されるのは、プレイヤーが使っているPCのユーザー名や画面サイズ、現在時刻です。見覚えのある名前や時刻を目にした瞬間に、少女が自分のことを知っているかのような怖さを感じてもらうための演出です。</p>
               </section>
             </div>
           </div>
@@ -1142,7 +1362,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
           </div>
         </div>
         <div class="work-detail">
-          <p>宇宙の生配信で司会を務めるのは、あなた。ゲストの機嫌を読みながら、番組が盛り上がる返答を選びます。</p>
+          <p>宇宙の生配信で司会者のMr.ドゥーンを演じます。ゲストを怒らせずに視聴者を楽しませるには、どう切り返すか。相手の反応を読みながら返答を選ぶゲームです。</p>
           <dl>
             <div><dt>制作環境</dt><dd>Unity ／ チーム制作</dd></div>
             <div><dt>参加イベント</dt><dd>Unity1Week お題「しろ」</dd></div>
@@ -1161,7 +1381,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               </figure>
               <section>
                 <h5>会話の順番と分岐を編集する</h5>
-                <p>ゲストにどう切り返すかで、その後の会話が変わります。会話の進行はシングルトンの Talk Game Manager に集約し、ライターがUnity上で台詞の順番と選択肢ごとの分岐を編集できるようにしました。</p>
+                <p>返答を一つ変えるだけでも、その後に続く台詞や分岐先を見直す必要があります。そこで会話の進行をシングルトンの Talk Game Manager に集約し、ライターがUnity上で台詞の順序と分岐先をまとめて編集できるようにしました。</p>
                 <button type="button" data-slide-jump="4">Unityの会話編集画面を拡大</button>
               </section>
             </div>
@@ -1172,7 +1392,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               </figure>
               <section>
                 <h5>会話の流れを変えずに採点を調整する</h5>
-                <p>達成条件とボーナスはリザルト専用のクラスで管理します。台詞や分岐をそのままに、どの条件で得点を伸ばせるかを調整できます。</p>
+                <p>視聴者数にボーナス倍率を掛けてスコアを計算します。ボーナスの達成条件や倍率はリザルト専用のクラスで管理し、会話の分岐に手を加えずに得点のバランスを調整できるようにしました。</p>
                 <p class="score-example">視聴者数 285 × ボーナス 1 ＝ 285点</p>
                 <button type="button" data-slide-jump="5">Unityのリザルト設定を拡大</button>
               </section>
@@ -1225,14 +1445,14 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
             <div><dt>Repository</dt><dd><span class="work-repo-soon">なし</span></dd></div>
           </dl>
           <p>
-            Unityのビジュアルスクリプトで制作した初の個人作品です。機体ごとに移動性能と攻撃方法を変え、同じステージに異なる戦い方で挑めるようにしました。
+            Unityのビジュアルスクリプトを使い、機体ごとに移動速度と攻撃方法を変えました。同じ敵の配置でも、選んだ機体によって攻略の仕方が変わります。
           </p>
         </div>
 
         </div>
         <div data-view="tech" hidden>
           <div class="work-ingenuity">
-            <h4>出撃前の選択で、戦い方を変える</h4>
+            <h4>機体の個性を、攻略方法の違いにつなげる</h4>
             <div class="scene-pair">
               <figure class="scene-shot">
                 <button type="button" aria-label="機体選択画面でフェニックスの特性を確認を拡大">
@@ -1248,12 +1468,9 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               </div>
             </div>
             <div class="scene-reason">
-              <section><h5>採用した理由</h5><p>同じ敵配置でも、移動と攻撃のどちらを重視するかで立ち回りが変わります。機体ごとの得意分野を選択画面で伝えます。</p></section>
-              <section><h5>遊びへのねらい</h5><p>高速機なら攻撃をかわす位置取り、低速機なら弾幕を張る位置。失敗した後に別の機体で再挑戦する理由を作ります。</p></section>
+              <section><h5>出撃前に伝えたい違い</h5><p>機体選択画面には、武器と移動性能を並べて表示しました。たとえばオウル・シールドは広く弾幕を張れる一方、移動が遅く、素早く位置を変えるのが苦手です。</p></section>
+              <section><h5>同じステージでも別の攻略を試せる</h5><p>スカイホークなら速さを生かして敵の攻撃をかわし、オウル・シールドなら敵が近づく前に弾幕を張る。苦戦した場面でも、機体を替えて違う戦い方を試せます。</p></section>
             </div>
-            <ul>
-              <li>機体選択画面では武器と移動性能を一緒に説明。オウル・シールドには、弾幕を張れる代わりに移動が遅いという弱点も明記しました。</li>
-            </ul>
           </div>
         </div>
       </section>
@@ -1301,14 +1518,14 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
             <div><dt>Repository</dt><dd><span class="work-repo-soon">なし</span></dd></div>
           </dl>
           <p>
-            UnityとC#で制作した3D探索ゲームです。板を5枚集めるクリア条件と、プレゼントを10個探す任意の目標を別々に管理しました。
+            雪の降るステージを探索する3Dゲームです。板を5枚集めるとクリアできます。さらに、ステージに隠した10個のプレゼントを探すこともできます。
           </p>
         </div>
 
         </div>
         <div data-view="tech" hidden>
           <div class="work-ingenuity">
-            <h4>クリアを目指す人にも、探し尽くしたい人にも</h4>
+            <h4>クリアに必要な収集と、寄り道の楽しみを分ける</h4>
             <div class="scene-pair">
               <figure class="scene-shot">
                 <button type="button" aria-label="左上の板とプレゼントの回収数に注目を拡大">
@@ -1323,12 +1540,12 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               </div>
             </div>
             <div class="scene-reason">
-              <section><h5>採用した理由</h5><p>すべての収集物を必須にすると、見つけにくい一つで進行が止まります。クリアに必要な板と、追加の挑戦になるプレゼントを分けました。</p></section>
-              <section><h5>遊びへのねらい</h5><p>板を探す途中にプレゼントが見えたら、寄り道するか先に進むかを自分で決められます。</p></section>
+              <section><h5>板だけをクリア条件にした理由</h5><p>すべてのプレゼントを必須にすると、最後の1個が見つからないだけで先に進めなくなります。そこで、板を5枚集めればクリアできるようにしました。</p></section>
+              <section><h5>探索のペースはプレイヤーが決める</h5><p>板を探す途中でプレゼントを見つけたら、すぐに取りに行くか、そのまま先に進むかを選べます。隅々まで探したい人には、10個すべてを集める目標が残ります。</p></section>
             </div>
             <ul>
-              <li>画面左上に板とプレゼントの回収数を別々に表示し、クリアまでの残り枚数と寄り道の成果を同時に確認できるようにしました。</li>
-              <li>雪のパーティクルを加え、移動中も雪が降り続ける冬の屋外を表現しました。</li>
+              <li>板とプレゼントの回収数は別々に管理し、画面左上に並べて表示しました。クリアまでに必要な板の枚数と、見つけたプレゼントの数をひと目で確認できます。</li>
+              <li>移動中も雪が降り続ける様子をパーティクルで表現しました。</li>
             </ul>
           </div>
         </div>
@@ -1381,7 +1598,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
                 <span>仕様メモ 02</span>
               </button>
             </div>
-            <span class="work-media-caption">簡易的な仕様や工数管理を行い、制作をより効率的に進めました。</span>
+            <span class="work-media-caption">1か月の制作期間に収まるよう、実装する機能と作業量を整理した仕様メモです。</span>
           </div>
         </div>
         <div class="work-detail">
@@ -1393,15 +1610,15 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
             <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/EsteLLe497/PonkotsuWitch" target="_blank" rel="noopener noreferrer">github.com/EsteLLe497/PonkotsuWitch</a></dd></div>
           </dl>
           <p>
-            元はSwitchゲームコンテスト用にOpenGLで作成した作品で、後にPCでもプレイできるようにDirectXに移植しました。
+            Switch向けにOpenGLで制作し、後にPCでも遊べるよう、描画処理をDirectXに移植しました。
           </p>
         </div>
 
         </div>
         <article data-view="design" class="case-study" hidden>
-          <h4>攻撃の重さを、止まる時間で伝える</h4>
-          <p>弾・斬撃・爆発の命中処理から、ヒットストップと画面の揺れの調整までを担当しました。攻撃の重さは、命中した瞬間に動きが止まる長さで表現しています。</p>
-          <p>攻撃側から渡す値を0〜1200に制限し、120で割った整数部分に3を加えて停止フレーム数を決めます。</p>
+          <h4>攻撃の威力に合わせてヒットストップの長さを変える</h4>
+          <p>弾が当たったときは3フレーム、爆発が当たったときは11フレーム。命中時にゲームの動きを一瞬止めるヒットストップの長さを変え、攻撃ごとの重さを表現しました。</p>
+          <p>停止時間はダメージから計算します。ダメージを0〜1200の範囲に収め、120で割って小数点以下を切り捨ててから、基本の3フレームを加えます。</p>
           <figure class="system-flow">
             <figcaption>アーキテクチャ　／　命中時の更新処理</figcaption>
             <div><strong>AddHitImpact(damage)</strong>弾 100 → 3フレーム ／ 斬撃 300 → 5フレーム ／ 爆発 1000 → 11フレーム</div>
@@ -1409,21 +1626,20 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               <div><strong>hitStopFrame</strong>残り時間と新しい停止時間の長い方を採用</div>
               <div><strong>StartScreenShake</strong>停止時間より6フレーム長く揺らす</div>
             </div>
-            <div><strong>UpdateGame()</strong>停止中は残りフレームを減らし、画面の揺れを更新してから通常のゲーム更新を抜けます。</div>
+            <div><strong>UpdateGame()</strong>停止中は残りフレーム数を減らし、画面の揺れだけを更新します。通常のゲーム処理は再開まで進めません。</div>
           </figure>
-          <p>短い攻撃が重なっても、先に始まった長いヒットストップを途中で短くしない構成です。</p>
+          <p>たとえば、爆発による停止が8フレーム残っているときに弾が当たっても、残り時間は3フレームに短縮されません。複数の攻撃が重なっても、威力の大きい攻撃の手応えが残ります。</p>
           <small>projectile.cpp / slash.cpp / explosion.cpp → game.cpp · AddHitImpact / UpdateGame</small>
         </article>
         <div data-view="tech" hidden>
           <div class="work-ingenuity">
-            <h4>魔法陣と弾が重なる場面をどう読むか</h4>
+            <h4>魔法陣に重なる弾を見分けやすくする</h4>
             <div class="scene-pair">
               <figure class="scene-shot">
                 <button type="button" aria-label="魔法陣の輪郭と赤い弾が重なるプレイ画面を拡大">
                   <img src="./assets/work-ponkotsu/ponkotsu-2.png" alt="魔法陣の輪郭と赤い弾が重なるプレイ画面" loading="lazy" />
                 </button>
                 <figcaption>魔法陣の輪郭と赤い弾が重なるプレイ画面</figcaption>
-                <small>仮置き｜調整前後の同じ攻撃を比較する映像を追加予定</small>
               </figure>
               <div class="scene-diagram">
               <div class="decision">画面の見方（配色の模式図）</div>
@@ -1432,13 +1648,9 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               </div>
             </div>
             <div class="scene-reason">
-              <section><h5>採用した理由</h5><p>派手な魔法陣と小さな弾が同時に出る場面です。暗い森を背景に、水色の輪と赤い弾がどこで交差するかを見比べられます。</p></section>
-              <section><h5>遊びへのねらい</h5><p>次の移動先を考えるには、迫ってくる弾をすぐに見つけられることが大切です。友人や先生にも操作してもらい、プレイ感を確かめました。</p></section>
+              <section><h5>範囲と位置を色と形で区別する</h5><p>魔法陣の範囲は水色の輪で、飛んでくる弾は赤い点で示しました。輪郭と弾が重なったときも、弾の位置を追いやすくするためです。</p></section>
+              <section><h5>次にどこへ避けるかを判断する</h5><p>弾を避けながら移動するには、目の前の一発と周囲の弾の両方を見渡す必要があります。友人や教員にも試遊を依頼し、実際に操作したときの感触を確かめました。</p></section>
             </div>
-            <ul>
-              <li>Switch向けにOpenGLで制作した作品を、PCでも遊べるようDirectXへ移植しました。</li>
-              <li>制作期間は1か月。仕様と工数を事前に整理し、友人や教員に試遊を依頼しました。制作時の資料は「作品概要」から確認できます。</li>
-            </ul>
           </div>
         </div>
       </section>
@@ -1498,7 +1710,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
           </div>
         </div>
         <div class="work-detail">
-          <p>二年次のチーム制作作品。</p>
+          <p>二年次　チーム制作作品</p>
           <dl>
             <div><dt>制作期間</dt><dd>4か月</dd></div>
             <div><dt>制作環境</dt><dd>DirectX11</dd></div>
@@ -1506,30 +1718,30 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
             <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/retsu-hal/HEW-gamma" target="_blank" rel="noopener noreferrer">github.com/retsu-hal/HEW-gamma</a></dd></div>
           </dl>
           <p>
-            リーダー兼PMとして制作進行を管理し、XAudioによる音声再生とAssimpによる3Dモデル・モーションの読み込みを担当しました。影への出入りを耳でも感じ取れるように、BGMの切り替えにクロスフェードを取り入れました。
+            3Dのステージと、壁に映った影の中の2D空間を行き来するパズルアクションです。影に入った感覚を音でも伝えるため、空間の切り替えに合わせて2曲のBGMが徐々に入れ替わるようにしました。
           </p>
         </div>
           <div class="work-pr-block">
             <section>
               <h4>担当範囲</h4>
               <ul>
-                <li>リーダー兼PMとして、進行管理・タスク調整・課題整理を担当</li>
-                <li>プログラム面ではサウンドシステムと3Dモデル・モーション読み込み機能を実装</li>
+                <li>リーダー兼PMとして、進捗の管理、タスクの割り振り、課題の整理を担当</li>
+                <li>プログラマーとして、サウンドとキャラクターのアニメーションを担当</li>
               </ul>
             </section>
             <section>
               <h4>実装内容</h4>
               <ul>
-                <li>XAudioを使用したBGM・SE再生の管理機能を実装</li>
-                <li>Assimpを使用し、3Dモデルとモーションデータを読み込む仕組みを実装</li>
-                <li>ガントチャート、タスク管理表をGASで作成し、より計画的な作業を可能に</li>
+                <li>XAudioでBGMと効果音を再生し、空間の切り替えに合わせて音量を制御</li>
+                <li>Assimpで3Dモデルとモーションを読み込み、再生時刻に応じて各関節の姿勢を計算</li>
+                <li>Google Apps Script（GAS）でガントチャートとタスク管理表を作成</li>
               </ul>
             </section>
           </div>
         </div>
         <article data-view="design" class="case-study" hidden>
-          <h4>Assimpで読み込んだモーションを、キャラクターの動きに変える</h4>
-          <p>3Dモデルとアニメーションの読み込みを担当しました。モーションの各キーには特定の時刻の姿勢が記録されています。キーとキーの間の姿勢は、再生時刻に合わせて計算します。</p>
+          <h4>キーフレームの間を補間し、関節の動きをつなぐ</h4>
+          <p>Assimpで読み込んだモーションには、関節の位置や向きがキーフレームごとに記録されています。再生時刻が二つのキーの間にあるときは、前後の値からその瞬間の姿勢を求めます。</p>
           <figure class="system-flow">
             <figcaption>アニメーションの流れ　／　Assimp と DirectXMath</figcaption>
             <div><strong>ModelUpdateAnimation()</strong>経過時間をアニメーションの時間単位に変換し、ノード名で対応する動きを検索</div>
@@ -1539,12 +1751,11 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
             </div>
             <div><strong>ノードの変換 × 親の変換</strong>親から子へ順に変換を渡し、各ボーンの姿勢を求めます。</div>
           </figure>
-          <p>たとえば肩を回すと、肘や手首にも肩の回転が伝わります。その上に各関節の動きを重ねることで、腕全体がつながって動きます。</p>
+          <p>肩が回転すれば、肘や手首の位置も変わります。そこで、肩から肘、手首の順に親の変換を引き継ぎ、各関節の動きを腕全体の動きに反映しました。</p>
           <small>model.cpp · ModelUpdateAnimation / FindNodeAnim / InterpolateRotation</small>
-          <h4>影の内外で、2曲の音量を入れ替える</h4>
-          <p>影の中に入った感覚を耳でも味わえるように、切り替えエフェクトの長さと次の切り替えまでの間隔に合わせて、2曲が入れ替わる時間を2秒に設定しました。</p>
-          <p>3D空間と影の中の2D空間を行き来する操作に、音の切り替えを連動させます。</p>
-          <p>初期化時に通常曲と影の曲をループ再生し、影の曲は音量ゼロで待機。現在と前回のモードが異なるときだけ音量変更を指示します。</p>
+          <h4>影に出入りした瞬間だけ、BGMの切り替えを始める</h4>
+          <p>影に入るときは通常の曲を徐々に小さくし、影の中の曲を大きくします。切り替えにかける時間は、画面のエフェクトの長さと、次に影を出入りできるまでの間隔に合わせて2秒にしました。</p>
+          <p>ゲーム開始時に2曲ともループ再生し、影の中の曲は音量をゼロにしておきます。毎フレーム、現在のモードと直前のモードを比較し、変化したときだけ音量の調整を開始します。</p>
           <figure class="system-flow">
             <figcaption>アーキテクチャ　／　音声の切り替え</figcaption>
             <div><strong>PlayerModeSwitchManager_GetMode()</strong>3Dから2Dに変わった場合</div>
@@ -1554,7 +1765,7 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
             </div>
             <div><strong>g_PrevMode を更新</strong>3Dへ戻るときは2曲の役割を逆にします。</div>
           </figure>
-          <p>同じモードが続く間はフェードを再指示しないため、毎フレーム音量変化が最初から始まるのを防げます。</p>
+          <p>たとえば影の中で立ち止まっても、音量の調整は途中でリセットされず、2秒かけて影の曲に切り替わります。</p>
           <small>game.cpp · CROSSFADE_DURATION / FadeInAudio / FadeOutAudio</small>
         </article>
         <div data-view="tech" hidden>
@@ -1566,7 +1777,6 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
                   <img src="./assets/work-gamma/gamma-1.webp" alt="壁面の影に入ったプレイヤー" loading="lazy" />
                 </button>
                 <figcaption>壁面の影に入ったプレイヤー</figcaption>
-                <small>仮置き｜影の境界を往復する音声付き映像を追加予定</small>
               </figure>
               <div class="scene-diagram">
               <div class="decision">影に入るときの音量（模式図）</div>
@@ -1580,13 +1790,11 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
               </div>
             </div>
             <div class="scene-reason">
-              <section><h5>採用した理由</h5><p>影の内外でBGMを急に切り替えると、探索の流れが途切れて聞こえます。片方の音量を下げながらもう片方を上げ、二つの曲をつなぎます。</p></section>
-              <section><h5>表現へのねらい</h5><p>壁の影へ入ると音の印象も移り変わります。プレイヤーが足場に目を向けていても、空間が切り替わる感覚を耳で追えるようにします。</p></section>
+              <section><h5>2曲を重ねて空間の変化を表す</h5><p>壁の影に入る瞬間に曲を止めると、探索の流れまで途切れたように聞こえます。そこで、画面の変化に合わせて2曲の音量を少しずつ入れ替えるクロスフェードを採用しました。</p></section>
+              <section><h5>足場を見たまま、耳でも変化を追える</h5><p>影から出るときは、入ったときとは逆に通常の曲が戻ってきます。次の足場に視線を向けたままでも、音の変化からどちらの空間にいるかが伝わるようにしました。</p></section>
             </div>
-            <ul>
-              <li>XAudioでBGMと効果音の再生を管理。影への出入りに合わせ、通常時と影の中の曲を重ねて音量を変えます。</li>
-              <li>担当者が表を開かなくても作業の追加や変更に気付けるよう、GASで作成したタスク管理表とDiscord Webhookを連携しました。</li>
-            </ul>
+            <h5>タスクの変更をDiscordに自動通知</h5>
+            <p>タスク管理表とDiscordをWebhookで連携しました。作業の追加や変更をDiscordに通知することで、メンバーがその都度管理表を開かなくても更新に気づけるようにしました。</p>
           </div>
         </div>
       </section>
@@ -1619,11 +1827,11 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
         </div>
         <div class="hobby-detail">
           <p>
-            小さい頃から父とよく船釣りに出かけていて、<br />それが釣りを好きになった原点です。
-            最近は地元・湘南で堤防釣りをすることが多く、<br />海を見ながらぼーっと過ごす時間がちょうどいい癒しになっています。
+            釣りが好きになったきっかけは、子どもの頃に父とよく出かけた船釣りです。
+            最近は地元の湘南で堤防釣りをしています。海を眺めながら、のんびりとアタリを待つ時間が好きです。
           </p>
           <p>
-            小学3年生の頃には、父と一緒に釣果が記事に掲載されたこともあり、今でも印象に残っている思い出の一つです。
+            小学3年生のときには、父と私の釣果が記事に載りました。今でも印象に残っている思い出です。
           </p>
         </div>
       </section>
@@ -1654,8 +1862,8 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
         <div class="hobby-detail">
           <p>
             謎解きゲームやリアル脱出イベントなど、頭と体を使うアクティビティが好きです。
-            謎を解くだけでなく、自分で謎を作ることもしています。
-            今年は新潟のイベントに参加するため、夜行バスで日帰りの弾丸旅行を決行したこともあります。
+            自分で謎を作ることもあります。
+            新潟のイベントに参加するために、夜行バスに乗って日帰りの旅をしたこともあります。
           </p>
         </div>
       </section>
@@ -1685,12 +1893,12 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
         </div>
         <div class="hobby-detail">
           <p>
-            国内旅行が好きで、特に寺社仏閣や伝統的な建造物を巡るのが好きです。
-            その土地ならではの景色を見たり、<br />地域のご飯を食べ歩いたりする時間も楽しんでいます。
+            国内を旅行するときは、神社やお寺、伝統的な建物をよく巡ります。
+            その土地ならではの景色を眺めたり、地元の料理を食べ歩いたりするのも旅の楽しみです。
           </p>
           <p>
-            ちょっとした自慢として、北朝鮮を訪れたことがあります。
-            3枚目の写真は旧38度線付近で撮影したもので、<br />今でも強く印象に残っている旅の一つです。
+            特に印象に残っているのは、北朝鮮を訪れたときのことです。
+            3枚目の写真は、その旅で旧38度線付近を訪れたときに撮りました。
           </p>
         </div>
       </section>
@@ -1717,13 +1925,13 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
         <div class="hobby-detail">
           <p>
             休日や学校帰りに体を動かすのが好きです。
-            元々野球をやっていた影響で、球技が特に好きです。
-            他にもインドアスポーツやウィンタースポーツなど幅広い運動をしており、地元では友人と草野球を行ったりしています。
+            野球を続けてきたこともあり、特に球技が好きです。地元では友人と草野球をしています。
+            ほかにも、ビリヤードやバスケットボール、ウィンタースポーツを楽しんでいます。
           </p>
         </div>
       </section>
     </div>
 
-    <script src="./script.js?v=20261219"></script>
+    <script src="./script.js?v=20261219-alpha"></script>
   </body>
 </html>

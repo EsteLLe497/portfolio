@@ -167,6 +167,15 @@ const setupWorkModal = (workModal) => {
 
   const panel = workModal.querySelector(".work-modal-panel");
   const tabs = panel.querySelectorAll("[data-page]");
+  for (const demo of panel.querySelectorAll(".editor-demo")) {
+    const video = demo.querySelector("video");
+    for (const cue of demo.querySelectorAll("[data-cue]")) {
+      cue.addEventListener("click", () => {
+        video.currentTime = Number(cue.dataset.cue);
+        video.play().catch(() => video.focus());
+      });
+    }
+  }
   const examples = [...panel.querySelectorAll(".implementation")];
   if (examples.length) {
     const view = document.createElement("div");
@@ -188,7 +197,11 @@ const setupWorkModal = (workModal) => {
       openImageLightbox(shot.querySelector("img"));
     });
   }
-  panel.querySelectorAll(".read-source").forEach((button, index) => {
+  panel.querySelector("[data-fish-tech]")?.addEventListener("click", () => {
+    changePage("tech");
+    panel.querySelector('[data-page="tech"]').focus({ preventScroll: true });
+  });
+  panel.querySelectorAll('[data-view="tech"] .read-source').forEach((button, index) => {
     button.addEventListener("click", () => {
       changePage("code");
       examples.forEach((example, i) => example.open = i === index);
