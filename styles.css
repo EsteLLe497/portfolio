@@ -1745,20 +1745,37 @@ html { scroll-padding-top: 68px; }
 .hobby-photo-grid {
   display: grid;
   gap: 14px;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: minmax(0,1fr);
   align-items: center;
   align-self: center;
 }
 .hobby-photo-grid figure { min-width: 0; }
-.hobby-photo-grid figure img { display: block; aspect-ratio: auto; height: auto; border: 0; border-radius: 6px; }
+.hobby-photo-grid figure img { display: block; width: 100%; height: min(46dvh, 460px); object-fit: contain; background: var(--paper); border: 0; border-radius: 6px; }
 .hobby-photo-grid figure:hover img { transform: none; filter: none; }
 .hobby-photo-grid figcaption { font-size: .84rem; letter-spacing: .04em; }
-.travel-photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
-.travel-photo-grid figure:nth-child(3) { grid-column: 1/-1; }
-.travel-photo-grid figure img { height: clamp(145px,25vh,270px); object-fit: cover; }
-#travel-modal figure:nth-child(3) img { object-position: 50% 30%; }
-#sports-modal .hobby-photo-grid { grid-template-columns: 1fr; }
-#sports-modal figure img { max-height: 29vh; object-fit: contain; object-position: left; }
+.hobby-thumbs { display: flex; gap: 10px; }
+.hobby-thumbs button {
+  flex: 1;
+  min-width: 0;
+  max-width: 128px;
+  position: relative;
+  padding: 0 0 4px 7px;
+  display: flex;
+  align-items: end;
+  aspect-ratio: 3/2;
+  border: 0;
+  border-radius: 6px;
+  color: white;
+  font: 13px/1.5 var(--body-font);
+  isolation: isolate;
+  cursor: pointer;
+}
+.hobby-thumbs img, .hobby-thumbs button::before {
+  position: absolute; inset: 0; width: 100%; height: 100%; border-radius: inherit; object-fit: cover; z-index: -2;
+}
+.hobby-thumbs button::before { content: ""; background: linear-gradient(30deg,#000b,transparent 60%); z-index: -1; }
+.hobby-thumbs button[aria-pressed="true"] { outline: 2px solid #333; outline-offset: 2px; }
+.hobby-thumbs button:is(:focus-visible,:hover) { outline: 2px dashed #333; outline-offset: 2px; }
 .hobby-detail { align-self: center; font: 1rem/2 var(--body-font); }
 .hobby-detail p { margin: 0; }
 .hobby-detail p + p { margin-top: 1em; }
@@ -1770,7 +1787,5 @@ html { scroll-padding-top: 68px; }
   .hobby-photo-grid { gap: 10px; }
   .hobby-head { gap: 10px; padding: 10px 0; }
   .hobby-photo-grid figcaption { font-size: .76rem; letter-spacing: 0; }
-  .travel-photo-grid figure img { height: auto; aspect-ratio: 4/5; }
-  .travel-photo-grid figure:nth-child(3) img { aspect-ratio: 4/3; }
-  #sports-modal figure img { max-height: none; }
+  .hobby-photo-grid figure img { height: min(43dvh, 95vw); }
 }

@@ -45,6 +45,32 @@ const hobbyOpenButtons = document.querySelectorAll("[data-hobby-open]");
 let hobbyOpener;
 const hobbyModals = [...document.querySelectorAll("#fishing-modal, #nazotoki-modal, #travel-modal, #sports-modal")];
 
+for (const modal of hobbyModals) {
+  const album = modal.querySelector(".hobby-photo-grid");
+  const photos = [...album.querySelectorAll("figure")];
+  const thumbs = document.createElement("div");
+  thumbs.className = "hobby-thumbs";
+  thumbs.setAttribute("role", "group");
+  thumbs.setAttribute("aria-label", "写真を選択");
+  photos.forEach((photo, index) => {
+    const image = photo.querySelector("img");
+    const button = document.createElement("button");
+    button.type = "button";
+    button.setAttribute("aria-label", `${index + 1}枚目　${image.alt}`);
+    button.setAttribute("aria-pressed", String(index === 0));
+    button.append(image.cloneNode(), String(index + 1).padStart(2, "0"));
+    photo.hidden = index !== 0;
+    button.addEventListener("click", () => {
+      photos.forEach((item, i) => {
+        item.hidden = i !== index;
+        thumbs.children[i].setAttribute("aria-pressed", String(i === index));
+      });
+    });
+    thumbs.append(button);
+  });
+  album.append(thumbs);
+}
+
 const closeHobbyModals = () => {
   for (const modal of hobbyModals) {
     modal.classList.remove("is-open");
