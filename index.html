@@ -3,33 +3,37 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Portfolio Kinetic Site</title>
-    <link rel="stylesheet" href="./styles.css?v=mobile-1" />
+    <title>田中 雅虎 ｜ ゲームプログラマー</title>
+    <link rel="stylesheet" href="./styles.css?v=20261219" />
   </head>
   <body>
     <nav class="global-nav" aria-label="サイト内ナビゲーション">
-      <a href="#top">TOP</a>
-      <a href="#character">CHARACTER</a>
-      <a href="#spec">SPEC</a>
-      <a href="#story">STORY</a>
-      <a href="#gallery">HOBBY</a>
-      <a href="#works">WORK</a>
-      <a href="#contact">CONTACT</a>
+      <a href="#top" class="brand">Masatora's Portfolio</a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="nav-items">メニュー</button>
+      <div id="nav-items">
+        <a href="#works">作品</a>
+        <a href="#character">自己紹介</a>
+        <a href="#skills">スキル</a>
+        <a href="#story">経歴</a>
+        <a href="#gallery">趣味</a>
+        <a href="#contact">連絡先</a>
+      </div>
     </nav>
 
-    <main id="top">
-      <section class="hero panel hero-assembled">
-        <div class="shards" aria-hidden="true">
-          <span></span><span></span><span></span><span></span><span></span>
-        </div>
-        <div class="hero-copy">
-          <p class="series">Kinetic Portfolio Project</p>
-          <h1>STELLA<br />PORTFOLIO</h1>
-          <p class="catch">終わりの先へ、作品を運ぶ。</p>
-          <p class="lead">
-            立ち絵、物語、スチル、制作作品だけを見せる仮組みLPです。
-            画像や動画はあとから差し替えられるよう、すべて仮素材で置いています。
-          </p>
+    <main>
+      <section id="top" class="hero panel hero-assembled">
+        <div class="intro">
+          <p>ゲームプログラマー</p>
+          <h1>田中 雅虎</h1>
+          <p lang="en">Masatora Tanaka</p>
+          <div class="intro-actions">
+            <a href="#works">作品を見る ↓</a>
+            <a href="https://github.com/EsteLLe497" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+          <h2>代表作品</h2>
+          <button data-work-open="dolly">Dolly Frame</button>
+          <button data-work-open="akatuki">約束は暁の海で</button>
+          <button data-work-open="kaktos">Kaktos Engine</button>
         </div>
         <div class="key-visual hero-assembly" aria-label="Masatora's Portfolio main visual">
           <img class="hero-bg" src="./assets/portfolio-main-visual-bg.png" alt="" aria-hidden="true" />
@@ -51,9 +55,177 @@
         </div>
       </section>
 
+      <section class="panel" id="works">
+        <header class="section-title">
+          <p>制作作品</p>
+          <h2>WORK</h2>
+        </header>
+        <div class="filters" role="group" aria-label="制作作品を絞り込み">
+          <button aria-pressed="true" data-year="all">すべて</button>
+          <button aria-pressed="false" data-year="3">三年次</button>
+          <button aria-pressed="false" data-year="2">二年次</button>
+          <button aria-pressed="false" data-year="1">一年次</button>
+          <button aria-pressed="false" data-year="other">その他</button>
+        </div>
+        <div class="works-by-year">
+          <section class="work-year" data-grade="3">
+            <div class="work-year-head">
+              <p>Year 03</p>
+              <h3>三年次</h3>
+            </div>
+            <div class="work-year-grid">
+              <button class="work-card work-card-button" type="button" data-work-open="dolly">
+                <img src="./assets/work-dolly/dolly-cover.png?v=20260917" alt="Dolly Frameのキービジュアル" />
+                <div>
+                  <p>Work 01</p>
+                  <h3>Dolly Frame</h3>
+                  <span class="work-card-genre">2Dパズルアクション</span>
+                  <span class="work-award nominee">GAME PRIZE OF JAPAN<br />アマチュア部門　一次ノミネート</span>
+                  <span class="work-card-summary">ファインダーで切り取った景色を配置し、道を作って進む2Dパズルアクション。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>チーム制作</span>
+                    <span>DirectX</span>
+                  </div>
+                </div>
+              </button>
+              <button class="work-card work-card-button" type="button" data-work-open="kaktos">
+                <img src="./assets/work-kaktos/kaktos-editor.png" alt="Kaktos Engineのエディタ画面" />
+                <div>
+                  <p>Work 02</p>
+                  <h3>Kaktos Engine</h3>
+                  <span class="work-card-summary">C++で制作中のノベルゲーム向けエディタ。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>個人制作</span>
+                    <span>制作中</span>
+                    <span>C++</span>
+                  </div>
+                </div>
+              </button>
+              <button class="work-card work-card-button" type="button" data-work-open="akatuki">
+                <img src="./assets/work-akatuki/akatuki-cover.jpg" alt="約束は暁の海でのタイトル画面" />
+                <div>
+                  <p>Work 03</p>
+                  <h3>約束は暁の海で</h3>
+                  <span class="work-card-genre">3DホラーADV</span>
+                  <span class="work-award bronze">3Dゲーム学内コンテスト　銅賞</span>
+                  <span class="work-card-summary">水族館を舞台にした3DホラーADV。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>個人課題</span>
+                    <span>DirectX</span>
+                    <span>HLSL</span>
+                    <span>自作ツール</span>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </section>
+          <section class="work-year" data-grade="2">
+            <div class="work-year-head">
+              <p>Year 02</p>
+              <h3>二年次</h3>
+            </div>
+            <div class="work-year-grid">
+              <button class="work-card work-card-button" type="button" data-work-open="ponkotsu">
+                <img src="./assets/work-ponkotsu/ponkotsu-cover.jpg" alt="ポンコツ魔女は生きてたい！のタイトル画面" />
+                <div>
+                  <p>Work 01</p>
+                  <h3>ポンコツ魔女は生きてたい！</h3>
+                  <span class="work-card-genre">2Dシューティング</span>
+                  <span class="work-award merit">Switch2Dゲーム学内コンテスト　意欲賞</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>個人制作</span>
+                    <span>DirectX</span>
+                  </div>
+                </div>
+              </button>
+              <button class="work-card work-card-button" type="button" data-work-open="gamma">
+                <img src="./assets/work-gamma/gamma-1.webp" alt="GAMMAの制作画面" />
+                <div>
+                  <p>Work 02</p>
+                  <h3>GAMMA</h3>
+                  <span class="work-card-genre">3Dパズルアクション</span>
+                  <span class="work-card-summary">二年次のチーム制作作品。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>チーム制作</span>
+                    <span>DirectX</span>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </section>
+          <section class="work-year" data-grade="1">
+            <div class="work-year-head">
+              <p>Year 01</p>
+              <h3>一年次</h3>
+            </div>
+            <div class="work-year-grid">
+              <button class="work-card work-card-button" type="button" data-work-open="sky">
+                <img src="./assets/work-sky/sky-cover.png" alt="Sky of Steelのタイトル画面" />
+                <div>
+                  <p>Work 01</p>
+                  <h3>Sky of Steel</h3>
+                  <span class="work-card-genre">2Dシューティングゲーム</span>
+                  <span class="work-card-summary">入学後初めての個人制作。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>個人制作</span>
+                    <span>Unity</span>
+                  </div>
+                </div>
+              </button>
+              <button class="work-card work-card-button" type="button" data-work-open="santa">
+                <img src="./assets/work-santa/santa-cover.png" alt="赤っ恥のサンタクロースのタイトル画面" />
+                <div>
+                  <p>Work 02</p>
+                  <h3>赤っ恥のサンタクロース</h3>
+                  <span class="work-card-genre">3D探索収集ゲーム</span>
+                  <span class="work-card-summary">Unity/C#で制作した個人制作課題。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>個人制作</span>
+                    <span>Unity</span>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </section>
+          <section class="work-year" data-grade="other">
+            <div class="work-year-head">
+              <p>Other Works</p>
+              <h3>その他</h3>
+            </div>
+            <div class="work-year-grid">
+              <button class="work-card work-card-button" type="button" data-work-open="let-me-outside">
+                <img src="./assets/work-let-me-outside/cover.png" alt="Let me outsideのキービジュアル" loading="lazy" />
+                <div>
+                  <h3>Let me outside</h3>
+                  <span class="work-card-genre">ホラーノベル</span>
+                  <span class="work-card-summary">画面の中の少女を外に出すか。あなたの選択が、彼女の結末を左右します。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>ティラノビルダー</span>
+                    <span>700ダウンロード突破</span>
+                  </div>
+                </div>
+              </button>
+              <button class="work-card work-card-button" type="button" data-work-open="whats-your-answer">
+                <img src="./assets/work-whats-your-answer/broadcast.png" alt="宇宙の生配信でゲストと対談する司会者" loading="lazy" />
+                <div>
+                  <h3>What's Your Answer?</h3>
+                  <span class="work-card-genre">トークシミュレーション</span>
+                  <span class="work-card-summary">宇宙の生配信で、ゲストを怒らせずにトークを盛り上げるゲーム。</span>
+                  <div class="work-tags" aria-label="作品タグ">
+                    <span>チーム制作</span>
+                    <span>Unity</span>
+                    <span>Unity1Week</span>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </section>
+        </div>
+      </section>
+
       <section class="panel" id="character">
         <header class="section-title">
-          <p>Masatora's Portfolio</p>
+          <p>自己紹介</p>
           <h2>CHARACTER</h2>
         </header>
         <div class="character-layout">
@@ -67,95 +239,34 @@
               <strong>ROLE: プログラマー</strong>
             </div>
             <p class="role">HAL東京　ゲーム四年制学科　ゲーム制作コース</p>
-            <div class="character-carousel" aria-label="プロフィール詳細">
-              <button class="character-arrow character-arrow-left" type="button" data-character-prev aria-label="前のプロフィール">‹</button>
-              <div class="character-slide-frame">
-                <article class="character-slide is-active">
-                  <p class="slide-index">Profile 01</p>
-                  <dl class="profile-grid">
-                    <div>
-                      <dt>Tools</dt>
-                      <dd>
-                        <span class="skill-level">主に使用</span>
-                        <ul class="tool-tags" aria-label="使用ツール">
-                          <li>Visual Studio</li>
-                          <li>Unity</li>
-                          <li>Git</li>
-                          <li>Codex</li>
-                        </ul>
-                        <span class="skill-level">経験あり</span>
-                        <ul class="tool-tags" aria-label="経験のあるツール">
-                          <li>Unreal Engine</li>
-                          <li>Maya</li>
-                          <li>SourceTree</li>
-                          <li>Godot Engine</li>
-                          <li>RPGツクールMV</li>
-                        </ul>
-                      </dd>
-                    </div>
-                    <div>
-                      <dt>Language</dt>
-                      <dd>
-                        <span class="skill-level">主に使用</span>
-                        <ul class="tool-tags" aria-label="使用言語">
-                          <li>C++</li>
-                          <li>C#</li>
-                        </ul>
-                        <span class="skill-level">経験あり</span>
-                        <ul class="tool-tags" aria-label="経験のある言語">
-                          <li>HTML</li>
-                          <li>Python</li>
-                          <li>JavaScript</li>
-                        </ul>
-                      </dd>
-                    </div>
-                  </dl>
-                </article>
-                <article class="character-slide">
-                  <p class="slide-index">Profile 02</p>
-                  <h3>Qualification</h3>
-                  <ul class="info-list">
-                    <li>情報検定　基本スキル</li>
-                    <li>基本情報技術者</li>
-                  </ul>
-                </article>
-                <article class="character-slide">
-                  <p class="slide-index">Profile 03</p>
-                  <h3>Award</h3>
-                  <ul class="info-list">
-                    <li>TPS学内コンテスト：構成力賞</li>
-                    <li>Switch2Dゲーム学内コンテスト：意欲賞</li>
-                    <li>神ゲー創造主レボリューション：一次ノミネート</li>
-                    <li>3Dゲーム学内コンテスト：銅賞</li>
-                    <li>一カ年精・皆勤賞</li>
-                  </ul>
-                </article>
-                <article class="character-slide">
-                  <p class="slide-index">Profile 04</p>
-                  <h3>About Me</h3>
                   <p class="about-me-text">
                     ゲーム制作では、実装を通してアイデアを形にすることを大切にしています。
                     また、進行管理や情報共有も意識し、メンバーが作業しやすい環境づくりに取り組んできました。
                     読みやすく、改善しやすいコードを目指しながら、技術面とチーム開発の両方で貢献できるゲームプログラマーを目指しています。
                   </p>
-                </article>
-              </div>
-              <button class="character-arrow character-arrow-right" type="button" data-character-next aria-label="次のプロフィール">›</button>
+            <div class="credentials">
+              <section>
+                  <h3>Qualification</h3>
+                  <ul class="info-list">
+                    <li>情報検定　基本スキル</li>
+                    <li>基本情報技術者</li>
+                  </ul>
+              </section>
+              <section>
+                  <h3>Award</h3>
+                  <ul class="info-list awards">
+                    <li class="nominee"><span>GAME PRIZE OF JAPAN<br />アマチュア部門</span> <strong>一次ノミネート</strong></li>
+                    <li class="bronze">3Dゲーム学内コンテスト <strong>銅賞</strong></li>
+                    <li class="merit">Switch2Dゲーム学内コンテスト <strong>意欲賞</strong></li>
+                    <li>TPS学内コンテスト <strong>構成力賞</strong></li>
+                    <li>一カ年精・皆勤賞</li>
+                  </ul>
+              </section>
             </div>
           </div>
         </div>
-      </section>
-
-      <section class="panel spec" id="spec">
-        <header class="section-title">
-          <p>Masatora's Portfolio</p>
-          <h2>SPEC</h2>
-        </header>
-        <div class="spec-layout">
-          <div class="spec-lead">
-            <p class="work-index">Personal Data</p>
-            <h3>Masatora Tanaka</h3>
-          </div>
+        <section id="spec" aria-labelledby="spec-title">
+          <h3 id="spec-title">SPEC　プロフィール詳細</h3>
           <div class="spec-board" aria-label="詳細プロフィール">
             <dl class="spec-table">
               <div>
@@ -196,12 +307,55 @@
               </div>
             </dl>
           </div>
-        </div>
+        </section>
+      </section>
+
+      <section class="panel" id="skills">
+        <header class="section-title"><p>開発スキル</p><h2>SKILL</h2></header>
+        <dl class="profile-grid">
+          <div>
+            <dt>Tools</dt>
+            <dd>
+              <span class="skill-level">主に使用</span>
+              <ul class="tool-tags" aria-label="使用ツール">
+                <li><img src="./assets/skills/visualstudio.svg" width="22" height="22" alt="" />Visual Studio</li>
+                <li><img src="./assets/skills/unity.svg" width="22" height="22" alt="" />Unity</li>
+                <li><img src="./assets/skills/blender.svg" width="22" height="22" alt="" />Blender</li>
+                <li><img src="./assets/skills/git.svg" width="22" height="22" alt="" />Git</li>
+                <li><img src="./assets/skills/codex.svg" width="22" height="22" alt="" />Codex</li>
+              </ul>
+              <span class="skill-level">経験あり</span>
+              <ul class="tool-tags" aria-label="経験のあるツール">
+                <li><img src="./assets/skills/unrealengine.svg" width="22" height="22" alt="" />Unreal Engine</li>
+                <li><img src="./assets/skills/maya.svg" width="22" height="22" alt="" />Maya</li>
+                <li><img src="./assets/skills/sourcetree.svg" width="22" height="22" alt="" />SourceTree</li>
+                <li><img src="./assets/skills/godot.svg" width="22" height="22" alt="" />Godot Engine</li>
+                <li><img src="./assets/skills/rpg.svg" width="22" height="22" alt="" />RPGツクールMV</li>
+              </ul>
+            </dd>
+          </div>
+          <div>
+            <dt>Language</dt>
+            <dd>
+              <span class="skill-level">主に使用</span>
+              <ul class="tool-tags" aria-label="使用言語">
+                <li><img src="./assets/skills/cpp.svg" width="22" height="22" alt="" />C++</li>
+                <li><img src="./assets/skills/csharp.svg" width="22" height="22" alt="" />C#</li>
+              </ul>
+              <span class="skill-level">経験あり</span>
+              <ul class="tool-tags" aria-label="経験のある言語">
+                <li><img src="./assets/skills/html5.svg" width="22" height="22" alt="" />HTML</li>
+                <li><img src="./assets/skills/python.svg" width="22" height="22" alt="" />Python</li>
+                <li><img src="./assets/skills/javascript.svg" width="22" height="22" alt="" />JavaScript</li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
       </section>
 
       <section class="story panel" id="story">
         <header class="section-title">
-          <p>Masatora's Portfolio</p>
+          <p>これまでの歩み</p>
           <h2>STORY</h2>
         </header>
         <div class="life-chart" aria-label="ライフラインチャート">
@@ -210,37 +364,32 @@
             <span>Personal timeline</span>
           </div>
           <div class="life-chart-board">
-            <div class="chart-grid" aria-hidden="true">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
             <ol class="chart-points">
-              <li style="--level: 46%;">
+              <li>
                 <span class="point-dot"></span>
                 <time>Childhood</time>
                 <strong>ゲーム体験の原点</strong>
                 <p>3DSやWiiを通じて、ゲームの面白さに触れる。<br />友人や家族と遊ぶ時間の中で、ゲームが人とのつながりを生むものだと感じ更に惹かれるようになる。</p>
               </li>
-              <li style="--level: 34%;">
+              <li>
                 <span class="point-dot"></span>
                 <time>Junior High</time>
                 <strong>チーム経験とゲームに対する考え</strong>
                 <p>野球のクラブチームに所属し、副キャプテンを務める。<br />日々の練習やチーム活動を通して、継続力、責任感、周囲と協力して目標に向かう姿勢を身につける。<br />過酷な練習環境の中で、ゲームはただ遊ぶものではなく、日々の疲れを癒し、自分を支えてくれる娯楽として大きな存在になっていく。</p>
               </li>
-              <li style="--level: 58%;">
+              <li>
                 <span class="point-dot"></span>
                 <time>High School</time>
                 <strong>制作への興味と効率化の意識</strong>
                 <p>PCを購入したことで、より多くのゲームに触れるようになる。<br />特にフリーゲームに強く惹かれ、自分でも制作を始めたことをきっかけに、ゲーム制作を将来の進路として意識する。<br />また、3年間生徒会に所属し、会計・副会長を担当。ExcelやWordを用いた資料作成、データ管理、マクロによる作業効率化を経験し、仕組みで作業を改善する意識を学ぶ。</p>
               </li>
-              <li style="--level: 24%;">
+              <li>
                 <span class="point-dot"></span>
                 <time>HAL Tokyo</time>
                 <strong>ゲーム制作を専門的に学ぶ</strong>
                 <p>HAL東京で本格的にゲーム制作を学び、プログラミング、チーム制作、企画、実装の経験を積む。<br />授業制作やチーム制作を通して、個人の実装力だけでなく、チーム内で情報を共有しながら開発を進める重要性を学ぶ。</p>
               </li>
-              <li style="--level: 16%;">
+              <li>
                 <span class="point-dot"></span>
                 <time>Now</time>
                 <strong>読みやすく、改善しやすい実装へ</strong>
@@ -253,7 +402,7 @@
 
       <section class="panel" id="gallery">
         <header class="section-title">
-          <p>Masatora's Portfolio</p>
+          <p>趣味</p>
           <h2>HOBBY</h2>
         </header>
         <div class="gallery-grid">
@@ -276,281 +425,50 @@
         </div>
       </section>
 
-      <section class="panel" id="works">
-        <header class="section-title">
-          <p>Masatora's Portfolio</p>
-          <h2>WORK</h2>
-        </header>
-        <div class="works-by-year">
-          <section class="work-year">
-            <div class="work-year-head">
-              <p>Year 01</p>
-              <h3>一年次</h3>
-            </div>
-            <div class="work-year-grid">
-              <button class="work-card work-card-button" type="button" data-work-open="sky">
-                <img src="./assets/work-sky/sky-cover.png" alt="Sky of Steelのタイトル画面" />
-                <div>
-                  <p>Work 01</p>
-                  <h3>Sky of Steel</h3>
-                  <span class="work-card-genre">2Dシューティングゲーム</span>
-                  <span class="work-card-summary">入学後初めての個人制作。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>個人制作</span>
-                    <span>Unity</span>
-                  </div>
-                </div>
-              </button>
-              <button class="work-card work-card-button" type="button" data-work-open="santa">
-                <img src="./assets/work-santa/santa-cover.png" alt="赤っ恥のサンタクロースのタイトル画面" />
-                <div>
-                  <p>Work 02</p>
-                  <h3>赤っ恥のサンタクロース</h3>
-                  <span class="work-card-genre">3D探索収集ゲーム</span>
-                  <span class="work-card-summary">Unity/C#で制作した個人制作課題。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>個人制作</span>
-                    <span>Unity</span>
-                  </div>
-                </div>
-              </button>
-            </div>
-          </section>
-          <section class="work-year">
-            <div class="work-year-head">
-              <p>Year 02</p>
-              <h3>二年次</h3>
-            </div>
-            <div class="work-year-grid">
-              <button class="work-card work-card-button" type="button" data-work-open="ponkotsu">
-                <img src="./assets/work-ponkotsu/ponkotsu-cover.jpg" alt="ポンコツ魔女は生きてたい！のタイトル画面" />
-                <div>
-                  <p>Work 01</p>
-                  <h3>ポンコツ魔女は生きてたい！</h3>
-                  <span class="work-card-genre">2Dシューティング</span>
-                  <span class="work-card-summary">コンテスト受賞作品。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>個人制作</span>
-                    <span>受賞作品</span>
-                    <span>DirectX</span>
-                  </div>
-                </div>
-              </button>
-              <button class="work-card work-card-button" type="button" data-work-open="gamma">
-                <img src="./assets/work-gamma/gamma-1.webp" alt="GAMMAの制作画面" />
-                <div>
-                  <p>Work 02</p>
-                  <h3>GAMMA</h3>
-                  <span class="work-card-genre">3Dパズルアクション</span>
-                  <span class="work-card-summary">二年次のチーム制作作品。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>チーム制作</span>
-                    <span>DirectX</span>
-                  </div>
-                </div>
-              </button>
-            </div>
-          </section>
-          <section class="work-year">
-            <div class="work-year-head">
-              <p>Year 03</p>
-              <h3>三年次</h3>
-            </div>
-            <div class="work-year-grid">
-              <button class="work-card work-card-button" type="button" data-work-open="dolly">
-                <img src="./assets/work-dolly/dolly-cover.png?v=20260917" alt="Dolly Frameのキービジュアル" />
-                <div>
-                  <p>Work 01</p>
-                  <h3>Dolly Frame</h3>
-                  <span class="work-card-genre">2Dパズルアクション</span>
-                  <span class="work-card-summary">ファインダーで切り取った景色を配置し、道を作って進む2Dパズルアクション。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>チーム制作</span>
-                    <span>DirectX</span>
-                    <span>神エボ一次審査通過</span>
-                  </div>
-                </div>
-              </button>
-              <button class="work-card work-card-button" type="button" data-work-open="kaktos">
-                <img src="./assets/work-kaktos/kaktos-editor.png" alt="Kaktos Engineのエディタ画面" />
-                <div>
-                  <p>Work 02</p>
-                  <h3>Kaktos Engine</h3>
-                  <span class="work-card-summary">C++で制作中のノベルゲーム向けエディタ。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>個人制作</span>
-                    <span>制作中</span>
-                    <span>C++</span>
-                  </div>
-                </div>
-              </button>
-              <button class="work-card work-card-button" type="button" data-work-open="akatuki">
-                <img src="./assets/work-akatuki/akatuki-cover.jpg" alt="約束は暁の海でのタイトル画面" />
-                <div>
-                  <p>Work 03</p>
-                  <h3>約束は暁の海で</h3>
-                  <span class="work-card-genre">3DホラーADV</span>
-                  <span class="work-card-summary">水族館を舞台にした3DホラーADV。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>個人課題</span>
-                    <span>DirectX</span>
-                    <span>HLSL</span>
-                    <span>自作ツール</span>
-                    <span>受賞作品</span>
-                  </div>
-                </div>
-              </button>
-            </div>
-          </section>
-          <section class="work-year">
-            <div class="work-year-head">
-              <h3>その他</h3>
-            </div>
-            <div class="work-year-grid">
-              <button class="work-card work-card-button" type="button" data-work-open="let-me-outside">
-                <img src="./assets/work-let-me-outside/cover.png" alt="Let me outsideのキービジュアル" loading="lazy" />
-                <div>
-                  <h3>Let me outside</h3>
-                  <span class="work-card-genre">ホラーノベル</span>
-                  <span class="work-card-summary">画面の中の少女を外に出すか。あなたの選択が、彼女の結末を左右します。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>ティラノビルダー</span>
-                    <span>700ダウンロード突破</span>
-                  </div>
-                </div>
-              </button>
-              <button class="work-card work-card-button" type="button" data-work-open="whats-your-answer">
-                <img src="./assets/work-whats-your-answer/cover.gif" alt="What's Your Answer?の作品画像" loading="lazy" />
-                <div>
-                  <h3>What's Your Answer?</h3>
-                  <span class="work-card-summary">宇宙の生配信で、ゲストを怒らせずにトークを盛り上げるゲーム。</span>
-                  <div class="work-tags" aria-label="作品タグ">
-                    <span>チーム制作</span>
-                    <span>Unity</span>
-                    <span>Unity1Week</span>
-                  </div>
-                </div>
-              </button>
-            </div>
-          </section>
-        </div>
-      </section>
-
       <section class="panel contact" id="contact">
         <header class="section-title">
-          <p>Masatora's Portfolio</p>
+          <p>連絡先</p>
           <h2>CONTACT</h2>
         </header>
         <div class="contact-layout">
           <p>
             制作や作品についてのご連絡は、メールまたはGitHubからお願いします。
           </p>
-          <dl class="contact-list">
-            <div>
-              <dt>Mail</dt>
-              <dd><a href="mailto:abiz68.2727@gmail.com">abiz68.2727@gmail.com</a></dd>
-            </div>
-            <div>
-              <dt>GitHub</dt>
-              <dd><a href="https://github.com/EsteLLe497" target="_blank" rel="noopener noreferrer">github.com/EsteLLe497</a></dd>
-            </div>
-          </dl>
+          <div class="contact-list">
+            <a href="mailto:abiz68.2727@gmail.com">
+              <span>Mail</span><span>abiz68.2727@gmail.com</span>
+            </a>
+            <a href="https://github.com/EsteLLe497" target="_blank" rel="noopener noreferrer">
+              <span>GitHub</span><span>github.com/EsteLLe497</span>
+            </a>
+          </div>
         </div>
       </section>
     </main>
 
-    <div class="work-modal" id="whats-your-answer-modal" aria-hidden="true">
-      <div class="work-modal-backdrop" data-work-close></div>
-      <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="whats-your-answer-title">
-        <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
-        <div class="work-viewer">
-          <div class="viewer-media">
-            <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前の写真">‹</button>
-            <div class="viewer-stage" data-slide-stage>
-              <img class="work-slide is-active" src="./assets/work-whats-your-answer/cover.gif" alt="What's Your Answer?の作品画像" loading="lazy" />
-              <img class="work-slide" src="./assets/work-whats-your-answer/broadcast.png" alt="ライブ配信の会話画面" loading="lazy" />
-              <img class="work-slide" src="./assets/work-whats-your-answer/choices.png" alt="会話の選択肢" loading="lazy" />
-              <img class="work-slide" src="./assets/work-whats-your-answer/result.png" alt="ゲームオーバー時のリザルト画面" loading="lazy" />
-              <img class="work-slide" src="./assets/work-whats-your-answer/talk-editor.png" alt="Unityの会話シーケンス編集画面" loading="lazy" />
-              <img class="work-slide" src="./assets/work-whats-your-answer/result-settings.png" alt="Unityのリザルト設定画面" loading="lazy" />
-            </div>
-            <button class="viewer-arrow viewer-arrow-right" type="button" data-slide-next aria-label="次の写真">›</button>
-          </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>会話の進行をシングルトンの Talk Game Manager にまとめ、ライターが会話の順番や選択肢ごとの分岐を直感的に編集できるようにしました。</li>
-              <li>リザルトは専用クラスに分けて一括管理し、達成条件やボーナスを会話の進行処理から独立して調整できる、汎用性の高い設計にしました。</li>
-            </ul>
-          </div>
-        </div>
-        <div class="work-detail">
-          <h3 id="whats-your-answer-title">What's Your Answer?</h3>
-          <p>宇宙の生配信の司会者・Mr.ドゥーンになり、ゲストの機嫌をうかがいながら番組を盛り上げるゲームです。</p>
-          <dl>
-            <div><dt>制作環境</dt><dd>Unity</dd></div>
-            <div><dt>参加イベント</dt><dd>Unity1Week お題「しろ」</dd></div>
-            <div><dt>プレイ時間</dt><dd>約10分</dd></div>
-            <div><dt>配布ページ</dt><dd><a class="work-repo-link" href="https://unityroom.com/games/whatsyouranswer" target="_blank" rel="noopener noreferrer">unityroomで遊ぶ</a></dd></div>
-          </dl>
-        </div>
-      </section>
-    </div>
-
-    <div class="work-modal" id="let-me-outside-modal" aria-hidden="true">
-      <div class="work-modal-backdrop" data-work-close></div>
-      <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="let-me-outside-title">
-        <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
-        <div class="work-viewer">
-          <div class="viewer-media">
-            <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前の写真">‹</button>
-            <div class="viewer-stage" data-slide-stage>
-              <img class="work-slide is-active" src="./assets/work-let-me-outside/cover.png" alt="Let me outsideのキービジュアル" />
-              <img class="work-slide" src="./assets/work-let-me-outside/screen-1.png" alt="Let me outsideのゲーム画面 1" loading="lazy" />
-              <img class="work-slide" src="./assets/work-let-me-outside/screen-2.png" alt="Let me outsideのゲーム画面 2" loading="lazy" />
-              <img class="work-slide" src="./assets/work-let-me-outside/screen-3.png" alt="Let me outsideのゲーム画面 3" loading="lazy" />
-              <img class="work-slide" src="./assets/work-let-me-outside/screen-4.png" alt="Let me outsideのゲーム画面 4" loading="lazy" />
-            </div>
-            <button class="viewer-arrow viewer-arrow-right" type="button" data-slide-next aria-label="次の写真">›</button>
-          </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>ティラノスクリプトでゲーム画面のサイズを突然変え、視覚的な違和感を演出しました。また、プレイヤーのPCのスクリーンサイズやユーザー名、現在時刻を作中に表示し、画面の中の少女がこちらの世界を知っているような不気味さを出しました。</li>
-            </ul>
-          </div>
-        </div>
-        <div class="work-detail">
-          <h3 id="let-me-outside-title">Let me outside</h3>
-          <p>1,2分ほどでクリアできる短編ホラーゲームです。<br />2つのルートが存在します。</p>
-          <p>画面の中の少女は、ただ一つの願いを口にします。</p>
-          <p>「私を、ここから出してください。」</p>
-          <p>あなたの選択が、彼女の結末を変えるかもしれません。</p>
-          <dl>
-            <div><dt>制作環境</dt><dd>ティラノビルダー / ティラノスクリプト</dd></div>
-            <div><dt>プレイ時間</dt><dd>約1〜2分</dd></div>
-            <div><dt>配布実績</dt><dd>700ダウンロード突破</dd></div>
-            <div><dt>配布ページ</dt><dd><a class="work-repo-link" href="https://novelgame.jp/games/show/14218" target="_blank" rel="noopener noreferrer">ノベルゲームコレクションで遊ぶ</a></dd></div>
-          </dl>
-        </div>
-      </section>
-    </div>
-
     <div class="work-modal" id="dolly-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-work-close></div>
       <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="dolly-title">
+        <header class="reader-head">
+          <h3 id="dolly-title">Dolly Frame</h3>
         <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+          <button aria-pressed="false" data-page="design">課題・設計</button>
+          <button aria-pressed="false" data-page="code">コード</button>
+        </div>
+        <div class="overview" data-view="overview">
         <div class="work-viewer">
           <div class="viewer-media">
             <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前のメディア">‹</button>
             <div class="viewer-stage" data-slide-stage>
-              <video class="work-slide is-active" src="./assets/work-dolly/dolly-demo.mp4?v=20260917" controls playsinline preload="metadata"></video>
+              <video poster="./assets/work-dolly/dolly-cover.png?v=20260917" class="work-slide is-active" src="./assets/work-dolly/dolly-demo.mp4?v=20260917" controls playsinline preload="metadata"></video>
               <img class="work-slide" src="./assets/work-dolly/dolly-cover.png?v=20260917" alt="Dolly Frame キービジュアル" />
-              <img class="work-slide" src="./assets/work-dolly/dolly-1.png" alt="Dolly Frame プレイ画面 1" />
-              <img class="work-slide" src="./assets/work-dolly/dolly-2.png" alt="Dolly Frame プレイ画面 2" />
-              <img class="work-slide" src="./assets/work-dolly/dolly-3.png" alt="Dolly Frame プレイ画面 3" />
-              <img class="work-slide" src="./assets/work-dolly/dolly-4.png" alt="Dolly Frame プレイ画面 4" />
-              <img class="work-slide" src="./assets/work-dolly/dolly-final-stage.png" alt="Dolly Frame 完成版のステージ画面" />
+              <img class="work-slide" src="./assets/work-dolly/dolly-1.png?v=20261219" alt="霧に光が差し込む森で足場を撮影する場面" />
+              <img class="work-slide" src="./assets/work-dolly/dolly-2.png?v=20261219" alt="森を走りながら空中の足場に撮影枠を合わせる場面" />
+              <img class="work-slide" src="./assets/work-dolly/dolly-3.png?v=20261219" alt="地下の暗闇でプレイヤーと撮影対象の周囲を照らすライティング" />
             </div>
             <button class="viewer-arrow viewer-arrow-right" type="button" data-slide-next aria-label="次のメディア">›</button>
           </div>
@@ -561,32 +479,22 @@
                 <img src="./assets/work-dolly/dolly-cover.png?v=20260917" alt="キービジュアルのサムネイル" />
                 <span>Key Visual</span>
               </button>
-              <button type="button" data-slide-jump="6">
-                <img src="./assets/work-dolly/dolly-final-stage.png" alt="完成版ステージのサムネイル" />
-                <span>Final Stage</span>
+              <button type="button" data-slide-jump="2">
+                <img src="./assets/work-dolly/dolly-1.png?v=20261219" alt="森の霧のサムネイル" />
+                <span>Fog</span>
               </button>
               <button type="button" data-slide-jump="4">
-                <img src="./assets/work-dolly/dolly-3.png" alt="暗闇ステージのサムネイル" />
+                <img src="./assets/work-dolly/dolly-3.png?v=20261219" alt="地下のライティングのサムネイル" />
                 <span>Lighting</span>
               </button>
             </div>
             <span class="work-media-caption">動画、キービジュアル、プレイ画面をスライドで確認できます。</span>
           </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>撮影できる対象にエフェクトを出し、シャッターを切る前に撮影可否が分かるようにしました。</li>
-              <li>切り取った画像の透明部分まで足場になると見た目と操作がずれるため、アルファ情報から当たり判定を生成しました。</li>
-              <li>各マップのポストプロセスとライティングを担当し、地下マップでは暗闇の演出とプレイヤーの視認性を両立させました。</li>
-              <li>地下マップの巨大テクスチャを分割して管理し、未使用アセットの削除、エフェクトの寿命管理、必要時の生成を実施。描画・メモリ・Entity数の増加を抑えました。</li>
-            </ul>
-          </div>
         </div>
         <div class="work-detail">
-          <p class="work-index">Work 01</p>
-          <h3 id="dolly-title">Dolly Frame</h3>
           <p>三年次 チーム制作作品</p>
           <dl>
+            <div><dt>選考実績</dt><dd>GAME PRIZE OF JAPAN<br />アマチュア部門　一次ノミネート</dd></div>
             <div><dt>制作期間</dt><dd>3か月</dd></div>
             <div><dt>制作環境</dt><dd>DirectX</dd></div>
             <div><dt>制作人数</dt><dd>10人</dd></div>
@@ -595,6 +503,7 @@
           <p>
             ファインダーで切り取った景色をステージに配置し、地形を変えながら進む2Dパズルアクションです。10人のチームで制作し、リーダー・PMとして進行管理を行いながら、プレイヤー操作や当たり判定、各マップの描画演出を実装しました。
           </p>
+        </div>
           <div class="work-pr-block">
             <section>
               <h4>担当範囲</h4>
@@ -609,17 +518,141 @@
                 <li>透過画像を基にした当たり判定の生成</li>
                 <li>プレイヤー操作と撮影可能対象の表示</li>
                 <li>各マップのポストプロセス・ライティング、地下マップの暗闇シェーディング</li>
+                <li>森の霧だけを画面の1/8の画素数で描画し、拡大して背景に合成</li>
               </ul>
             </section>
           </div>
         </div>
+        <article data-view="design" class="case-study" hidden>
+          <h4>森の奥行きを残して、霧の描画を軽くする</h4>
+          <div class="scene-pair fog-comparison">
+            <figure class="scene-shot">
+              <button type="button" aria-label="霧なしの開発画面を拡大">
+                <img loading="lazy" src="./assets/work-dolly/dolly-fog-off.png" alt="霧なしの森。奥の木々と葉の輪郭がはっきり見える" />
+              </button>
+              <figcaption>霧なし</figcaption>
+            </figure>
+            <figure class="scene-shot">
+              <button type="button" aria-label="霧ありの開発画面を拡大">
+                <img loading="lazy" src="./assets/work-dolly/dolly-fog-on.png" alt="霧ありの森。光が差し込む場所で奥の木々がかすむ" />
+              </button>
+              <figcaption>霧あり</figcaption>
+            </figure>
+          </div>
+          <p>森の奥に踏み込んだ感覚を出すために霧を加えると、FPSが低下しました。画像を加算合成する方法も試しました。最終的に、輪郭の細かさが目立ちにくい霧だけを小さな描画先に分けました。</p>
+          <figure class="system-flow">
+            <figcaption>描画の流れ　／　森と霧を別々に描く</figcaption>
+            <div><strong>GameScene::drawForestVolumetricFog()</strong>森の場面で霧の色や濃さを指定</div>
+            <div class="flow-pair">
+              <div><strong>背景とキャラクター</strong>元の解像度で輪郭を保つ</div>
+              <div><strong>霧のシェーダー</strong>幅 1/4 × 高さ 1/2 ＝ 画素数 1/8</div>
+            </div>
+            <div><strong>バイリニア補間 → アルファ合成</strong>周囲の画素を補間しながら霧を画面いっぱいに拡大し、森に重ねます。</div>
+          </figure>
+          <p>霧の計算対象をフル解像度の12.5%に抑えた結果、開発時の確認ではFPSが霧を加える前と同程度まで戻りました。</p>
+          <small>game_scene_volumetric_fog.cpp · forest_fog.cpp ／ kFogBufferWidth・kFogBufferHeight</small>
+          <h4>保存演出の途中でも、写真をつかめるようにする</h4>
+          <p>撮影直後、写真が保存欄へ飛んでいる間はドラッグできませんでした。次の操作ができる時刻を、演出の長さが決めていました。</p>
+          <p>撮影を確定した時点で保存先を決め、操作用の写真と演出用の状態を分けました。</p>
+          <figure class="system-flow">
+            <figcaption>アーキテクチャ　／　写真の保存と演出</figcaption>
+            <div><strong>GameScene::StoreCapturedPhoto()</strong>写真と保存先を確定</div>
+            <div class="flow-pair">
+              <div><strong>savedCaptures</strong>すぐに選択・配置できる</div>
+              <div><strong>pendingStore</strong>保存欄への移動を表示</div>
+            </div>
+            <div><strong>CommitPendingCapturedPhoto()</strong>即時保存した写真は commitOnComplete が false。演出終了時には演出用の状態だけを消し、写真を書き戻しません。</div>
+          </figure>
+          <p>撮影直後に写真を移動しても、演出の終了を待たずに次の配置へ進めます。</p>
+          <small>game_scene_gameplay_state_domain.cpp · StoreCapturedPhoto / CommitPendingCapturedPhoto</small>
+        </article>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity">
+            <h4>透明な余白を足場にしない</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <video controls playsinline preload="none" poster="./assets/work-dolly/dolly-collision.jpg" aria-label="星を撮影して配置し、当たり判定の輪郭を確認するデモ">
+                  <source src="./assets/work-dolly/dolly-collision.mp4" type="video/mp4" />
+                  <a href="./assets/work-dolly/dolly-collision.mp4">動画を開く</a>
+                </video>
+                <figcaption>星を撮影して足場にする（約8秒）</figcaption>
+                <small>4秒付近で、黄色い線が星の先端やくぼみに沿っている様子を確認できます。</small>
+              </figure>
+              <div class="scene-diagram">
+              <svg viewBox="0 0 360 70" role="img" aria-label="星形の画像をアルファ値で二値化し、隣が空の辺をつないで外周を取り出す模式図">
+                <defs>
+                  <path id="collision-star" d="M45 1 L55 21 L77 24 L61 39 L65 59 L45 49 L25 59 L29 39 L13 24 L35 21 Z"/>
+                  <pattern id="pixels" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10V0H10" fill="none" stroke="white"/></pattern>
+                </defs>
+                <g transform="translate(10 5)">
+                  <rect width="90" height="60" fill="none" stroke="#aaa" stroke-dasharray="3 3"/>
+                  <use href="#collision-star" fill="#aaa"/>
+                  <use href="#collision-star" x="125" fill="#444"/>
+                  <rect x="125" width="90" height="60" fill="url(#pixels)"/>
+                  <use href="#collision-star" x="250" fill="none" stroke="#444" stroke-width="2"/>
+                  <path d="M99 30h17l-5 -5m5 5l-5 5 M224 30h17l-5 -5m5 5l-5 5" stroke="#444" fill="none"/>
+                </g>
+              </svg>
+              <div class="diagram-labels"><span>元画像</span><span>α値で判定</span><span>外周を抽出</span></div>
+              <p>上下左右の隣が空の辺だけをつなぎ、面積が最大の輪郭を採用します。頂点を画像の幅・高さで割って保存し、配置時の大きさに合わせてBox2Dの静的な当たり判定に変換します。</p>
+              <small>この方式では、離れた小島や内側の穴は判定に含めません。</small>
+              </div>
+            </div>
+            <div class="scene-reason">
+              <section><h5>採用した理由</h5><p>矩形のまま判定すると、絵のない場所にも着地できてしまいます。見える段差からジャンプの距離を読めるよう、画像の輪郭を使います。</p></section>
+              <section><h5>遊びへのねらい</h5><p>写真を置く位置を少しずらせば、次の足場に届くか。見た目を頼りに予想し、配置を試せることが狙いです。</p></section>
+            </div>
+            <button type="button" class="read-source">実装コードと解説を読む →</button>
+              <details class="implementation">
+                <summary>実装を読む　足場の輪郭を選ぶ</summary>
+                <p>外周の辺を始点ごとにまとめ、終点から次の辺をたどります。一直線に並ぶ余分な頂点を除き、指定した間隔で頂点を間引きます。点が3つ未満では面を作れないので候補から外します。</p>
+                <p class="source-file">image_outline.cpp · BuildOutlineFromAlpha（C++ 抜粋）</p>
+                <pre><code>RemoveCollinearPoints(loop);
+ApplyStride(loop, vertexStride);
+if (loop.size() &lt; 3)
+{
+    continue;
+}
+
+const float area = std::fabs(ComputeSignedArea(loop));
+if (area &gt; bestArea)
+{
+    bestArea = area;
+    bestLoop = std::move(loop);
+}</code></pre>
+                <p>頂点の並びが逆だと符号付き面積の正負も逆になります。絶対値で比べれば向きに左右されません。間引きの幅を広げるほど頂点数は減りますが、細かな段差は失われます。</p>
+              </details>
+            <h5>撮影対象の見分けやすさと描画負荷</h5>
+            <ul>
+              <li>撮影できる対象にエフェクトを付け、暗い地下でも次にカメラを向ける場所を判断できるようにしました。</li>
+              <li>地下マップの大きなテクスチャを分割し、エフェクトは必要なときに生成して寿命を管理。表示が終わった後もオブジェクトが増え続けるのを防ぎました。</li>
+            </ul>
+          </div>
+        </div>
       </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
     </div>
 
     <div class="work-modal" id="kaktos-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-work-close></div>
       <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="kaktos-title">
+        <header class="reader-head">
+          <h3 id="kaktos-title">Kaktos Engine</h3>
         <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+          <button aria-pressed="false" data-page="design">課題・設計</button>
+          <button aria-pressed="false" data-page="code">コード</button>
+        </div>
+        <div class="overview" data-view="overview">
         <div class="work-viewer">
           <div class="viewer-media">
             <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前のメディア">‹</button>
@@ -630,18 +663,8 @@
             </div>
             <button class="viewer-arrow viewer-arrow-right" type="button" data-slide-next aria-label="次のメディア">›</button>
           </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>C++ / Win32 APIベースで、独自のゲームエディタとランタイムを実装しています。</li>
-              <li>C++でシナリオコマンドのデータを共通化し、インスペクタで編集した内容をプレビューと分岐グラフでも使えるようにしました。画面ごとに同じ設定を入力する手間がありません。</li>
-              <li>変数、分岐、選択肢、キャラクター表示など、ノベルゲームに必要な基本システムをエディタ上から編集できる形にしました。</li>
-            </ul>
-          </div>
         </div>
         <div class="work-detail">
-          <p class="work-index">Work 02</p>
-          <h3 id="kaktos-title">Kaktos Engine</h3>
           <p>三年次 制作中作品</p>
           <dl>
             <div><dt>制作期間</dt><dd>3か月</dd></div>
@@ -650,18 +673,107 @@
             <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/EsteLLe497/KaktosEngine" target="_blank" rel="noopener noreferrer">github.com/EsteLLe497/KaktosEngine</a></dd></div>
           </dl>
           <p>
-            C++で制作しているノベルゲーム向けエディタです。
-            ティラノビルダーやNolaを参考に、シナリオ編集、プレビュー、素材管理、変数管理、分岐のフローグラフ表示、作品設計機能を実装しています。
-            制作中に必要な情報を一画面で扱えるようにし、イベント編集や変数操作をインスペクタから直感的に行える点を重視しました。
+            C++とWin32 APIで、ノベルゲームの編集と実行を支えるエディタとランタイムを制作しています。ティラノビルダーやNolaを参考に、台詞を直し、分岐先を確認し、そのまま再生できる作業の流れを設計しました。
           </p>
         </div>
+
+        </div>
+        <article data-view="design" class="case-study" hidden>
+          <h4>書き留めた設定を、作品のデータとして使う</h4>
+          <p>Nolaのメモ機能をヒントに、執筆中に書いた設定をエディタから直接参照できるようにしました。難しかったのは、複数の設定を保存し、次に開いたときも画像と説明を正しい項目に戻すことでした。</p>
+          <figure class="system-flow">
+            <figcaption>データの流れ　／　メモと世界観の保存・復元</figcaption>
+            <div><strong>作品設計画面</strong>自由記述と項目別の設定を分けて管理</div>
+            <div class="flow-pair">
+              <div><strong>story_memo</strong>メモ本文をひとつの値として保存</div>
+              <div><strong>story_world_entry.0.image</strong>項目番号とフィールド名で画像の参照先を記録</div>
+            </div>
+            <div><strong>プロジェクトファイル → 編集画面</strong>読み込み時にキーを分解し、同じ番号のタイトル・画像・説明をひとつの設定に戻します。</div>
+          </figure>
+          <p>画像の参照先はプロジェクトからの相対パスに変換します。フォルダ内の配置を保てば、別の場所に作品を移しても設定と画像の対応を維持できます。</p>
+          <small>NovelRuntime.cpp · StoryWorldEntry / MakeProjectRelativeAssetPath / EscapeSaveValue</small>
+          <h4>画像を表示したあと、終了時に起きたアクセス違反</h4>
+          <p>画面を閉じるときに、GDI+ の終了後まで残った画像の破棄でアクセス違反が発生しました。</p>
+          <p>画面から画像を消しても、キャッシュに参照が残れば画像の寿命は続きます。終了処理で、参照を持つ場所を順に解放しました。</p>
+          <figure class="system-flow">
+            <figcaption>アーキテクチャ　／　終了時の解放順</figcaption>
+            <div><strong>NovelRuntime::Shutdown()</strong>GDI+ を使うリソースを先に破棄</div>
+            <div class="flow-pair">
+              <div><strong>① scaledImageCache_</strong>拡縮済みの画像を解放</div>
+              <div><strong>② 背景・立ち絵・UI</strong>画面側の参照を解除</div>
+            </div>
+            <div><strong>imageCache_ → fontCache_ → GdiplusShutdown()</strong>画像の共有キャッシュとフォントを解放してから GDI+ を終了します。</div>
+          </figure>
+          <p>当時の終了試験では画像描画後に16回、エディタとランチャーで計8回、すべて終了コード0を確認しました。</p>
+          <small>NovelRuntime.cpp · Shutdown（解放順の要点）</small>
+        </article>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity">
+            <h4>台詞を送るたびに背景を拡縮しない</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="シナリオを組み立てるエディタ画面を拡大">
+                  <img src="./assets/work-kaktos/kaktos-editor.png" alt="シナリオを組み立てるエディタ画面" loading="lazy" />
+                </button>
+                <figcaption>シナリオを組み立てるエディタ画面</figcaption>
+                <small>仮置き｜同じ背景で台詞を送るプレビューに差し替え予定</small>
+              </figure>
+              <div class="scene-diagram">
+              <div class="decision">画像IDと描画サイズで検索<br/>元画像の参照も同じか？</div>
+              <div class="branches"><span>一致<br/><b>保存済みの画像を描画</b></span><span>未登録・参照が違う<br/><b>拡縮して保存・描画</b></span></div>
+              <p>同じIDでも素材を差し替えたら、古い画像を使い回せません。元画像の参照まで照合し、一致したときだけ高品質な拡縮処理を省きます。</p>
+              <small>拡縮済み画像の保存は最大12件。画像サイズによってメモリ使用量は変わります。</small>
+              </div>
+            </div>
+            <div class="scene-reason">
+              <section><h5>採用した理由</h5><p>同じ背景で台詞だけが変わる場面では、背景を描き直すたびに同じ拡縮処理が発生します。拡縮後の画像を保存し、再利用できるかを判定します。</p></section>
+              <section><h5>読み心地へのねらい</h5><p>次の一言を読みたい瞬間に、背景の処理で間が空くのを避けたい。保存済みの背景を再利用して、読み手が決めた会話のテンポを守ります。</p></section>
+            </div>
+            <button type="button" class="read-source">実装コードと解説を読む →</button>
+              <details class="implementation">
+                <summary>実装を読む　拡縮済み画像を再利用する条件</summary>
+                <p>例えば同じ背景でも、プレビューと本番で描画サイズが違えば必要な画像も変わります。IDに幅と高さを連結してキーを作り、サイズごとに別の画像を保持します。</p>
+                <p class="source-file">NovelRuntime.cpp · GetScaledImage（C++ 抜粋）</p>
+                <pre><code>const std::wstring key = id + L"|" + std::to_wstring(width) + L"x" + std::to_wstring(height);
+auto found = scaledImageCache_.find(key);
+if (found != scaledImageCache_.end() &amp;&amp; found-&gt;second.source.get() == source.get())
+{
+    return found-&gt;second.bitmap.get();
+}</code></pre>
+                <p>キーが一致しても、元画像のオブジェクトが別なら再生成します。同じオブジェクトの画素だけを書き換えた場合は検出できません。再生成時は高品質バイキュービック補間を使い、保存数が12件に達していれば1件を取り除きます。</p>
+              </details>
+            <h4>編集・分岐表示・再生で同じデータを使う</h4>
+            <p>選択肢を変更したとき、編集画面と実行結果の食い違いを避けるため、シナリオをコマンド単位で構造化しました。</p>
+            <ul>
+              <li>インスペクタでは変数や選択肢、キャラクター表示の設定を編集します。</li>
+              <li>フローグラフでは同じコマンドから分岐先をたどり、プレビューではその内容を実行します。</li>
+            </ul>
+          </div>
+        </div>
       </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
     </div>
 
     <div class="work-modal" id="akatuki-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-work-close></div>
       <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="akatuki-title">
+        <header class="reader-head">
+          <h3 id="akatuki-title">約束は暁の海で</h3>
         <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+          <button aria-pressed="false" data-page="design">課題・設計</button>
+          <button aria-pressed="false" data-page="code">コード</button>
+        </div>
+        <div class="overview" data-view="overview">
         <div class="work-viewer">
           <div class="viewer-media">
             <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前のメディア">‹</button>
@@ -696,18 +808,8 @@
             </div>
             <span class="work-media-caption">ゲーム画面と、制作効率を上げるために開発したシナリオツールです。</span>
           </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>HLSLでコースティクス、体積散乱、屈折、フレネル反射を組み合わせ、水槽越しの光や水中の濁りを表現しました。水槽・水中トンネル・海岸でパラメータを分け、場面ごとの空気感を作っています。</li>
-              <li>Boidsで魚群の動きを作り、GPUインスタンシングで最大440体を個体ごとのドローコールなしでまとめて描画しました。近傍探索を3D空間グリッドで絞り、視錐台カリングと遠距離LODで描画負荷を抑えました。</li>
-              <li>シャドウマップで魚の影を砂底に落とし、ボリュームライトで水中の光の筋を表現しました。前フレームの描画結果を再投影し、光のちらつきを抑えました。</li>
-            </ul>
-          </div>
         </div>
         <div class="work-detail">
-          <p class="work-index">Work 03</p>
-          <h3 id="akatuki-title">約束は暁の海で</h3>
           <p>三年次 個人課題作品</p>
           <dl>
             <div><dt>制作期間</dt><dd>2か月</dd></div>
@@ -715,13 +817,15 @@
             <div><dt>制作人数</dt><dd>1人</dd></div>
             <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/EsteLLe497/Aquallium_Game" target="_blank" rel="noopener noreferrer">github.com/EsteLLe497/Aquallium_Game</a></dd></div>
           </dl>
-          <p>水族館を舞台に、探索と会話を通して真相を追う3DホラーADVです。三年次の個人課題としてDirectX 11とHLSLで制作しました。水中表現・照明・ホラー演出に加え、シナリオを安全に編集するための制作支援ツールも自作しています。</p>
+          <p>水族館を舞台に、探索と会話を通して真相を追う3DホラーADVです。三年次の個人課題としてDirectX 11とHLSLで制作しました。四国水族館のレイアウトを参考に、海の中を歩いているような感覚を目指して水中の光と通路を設計しました。シナリオを安全に編集するための制作支援ツールも自作しています。</p>
+        </div>
           <div class="work-pr-block">
             <section>
-              <h4>ゲーム実装</h4>
+              <h4>DirectX 11 / HLSL による水中描画</h4>
               <ul>
-                <li>魚・クラゲ・水槽・海岸を個別の描画パスで構成し、水辺表現とホラー演出を両立。</li>
-                <li>水槽の照明を切り替える操作を探索に組み込み、光が当たると見える文字を手がかりにしました。</li>
+                <li>水中トンネルでは背景の屈折、RGB別の光の減衰、散乱光を合成。曲面ガラスの色補正は背景参照を3回から1回に削減。</li>
+                <li>魚・クラゲ・水槽・海岸の描画パスを分け、水槽前でのフレーム時間を平滑化し、描画解像度を100%から55%までの7段階で調整。</li>
+                <li>探索用の移動・ダッシュ・選択操作、ミニマップ、セーブ／ロード、会話イベントを実装。</li>
                 <li>停電、魚の衝突、追跡などのイベントを状態遷移として管理し、演出・音・会話を同期。</li>
               </ul>
             </section>
@@ -729,19 +833,374 @@
               <h4>Story Flow Editor</h4>
               <ul>
                 <li>Dialogue、Event、Flag、Condition、Transitionのノードを編集し、分岐をフローチャートで可視化。</li>
-                <li>会話ファイルを手で書き換える手間を減らすため、ImGuiで話者・表情・本文を編集できるようにしました。Direct3D 11の描画結果をプレビューに使い、背景に立ち絵と台詞を重ねて確認できます。</li>
+                <li>話者・表情・イベント・テキストをツール上で編集し、ゲームのレンダーターゲットをそのままシーンプレビューとして表示。</li>
                 <li>ノードIDの重複、遷移先の欠落、参照スクリプトの不在を検証し、シナリオの記述ミスを早期に検出。</li>
               </ul>
             </section>
           </div>
         </div>
+        <article data-view="design" class="case-study" hidden>
+          <h4>大水槽の前で、歩きながら画質が揺れるのを抑える</h4>
+          <p>大水槽が視界を埋める場面では、解像度を70%まで下げても目標の100 FPSに必要な1フレーム10 msに収まりませんでした。そこで重い場面用に62%と55%を追加し、余裕のある通路では高い解像度を保てるようにしました。</p>
+          <figure class="system-flow">
+            <figcaption>適応解像度　／　目標100 FPSの場合</figcaption>
+            <div><strong>フレーム時間を指数平滑化</strong>一時的な変化に反応しすぎないよう、約0.8秒ごとに判定</div>
+            <div class="flow-pair">
+              <div><strong>10.5 ms を超える</strong>描画解像度を1段階下げる</div>
+              <div><strong>7.2 ms 未満</strong>描画解像度を1段階上げる</div>
+            </div>
+            <div><strong>100 → 90 → 82 → 76 → 70 → 62 → 55%</strong>7.2〜10.5 msの間は現在の解像度を維持します。</div>
+          </figure>
+          <p>90%から100%へ戻すと、描く画素は約1.23倍に増えます。画質を戻す条件を厳しくして、戻した直後にまた解像度が下がるのを防ぎます。曲面ガラスも屈折後の背景を一度だけ読み取り、縁の色を近似して、画素ごとの読み取りを3回から1回に減らしました。</p>
+          <small>AdaptiveResolution.h · Update / AquariumRenderer.cpp ／ 「工夫・実装」に判定コードとガラスの図解を掲載</small>
+          <h4>歩き続けても始まらない無限通路</h4>
+          <p>水中アーチを進んでも通路が伸びず、一度後退しないと演出が始まらないことがありました。</p>
+          <p>開始直後は延長距離がまだゼロです。距離が増える前から専用の移動処理に入れるよう、演出の状態も判定に使います。</p>
+          <figure class="system-flow">
+            <figcaption>アーキテクチャ　／　移動と描画の連携</figcaption>
+            <div><strong>ArchChase::UsesExtendedPath()</strong>どちらか一方が成立すれば専用経路へ</div>
+            <div class="flow-pair">
+              <div><strong>Stagnation</strong>無限区間に入った直後</div>
+              <div><strong>extension_ > 0</strong>すでに通路が伸びている</div>
+            </div>
+            <div><strong>AquariumScene → PlayerManager::UpdateExtendedArch()</strong>移動に合わせて ArchChase が延長距離を更新し、AquariumRenderer が通路とロビーの表示に反映します。</div>
+          </figure>
+          <p>確認の基準は、前進を続けたまま通路が自然に伸び、奥のロビーの位置が急に飛ばないことです。修正後は一歩目から専用の移動処理に入り、後退せずに演出を開始できます。</p>
+          <small>ArchChase.h / ArchChase.cpp · AquariumScene.cpp · AquariumRenderer.cpp</small>
+        </article>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity">
+            <h4>水中トンネルの奥ほど、赤い光が届きにくくなる</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="水中トンネルの画面を拡大">
+                  <img src="./assets/work-akatuki/akatuki-tunnel.png" alt="水中トンネルの探索画面" loading="lazy" />
+                </button>
+                <figcaption>手前のアーチと奥の水の色を見比べてください。</figcaption>
+              </figure>
+              <div class="scene-diagram">
+                <div class="decision">水を通った後に残る光の割合</div>
+                <div class="transmission">
+                  <span>赤</span><meter min="0" max="1" value="0.44932896411722156" aria-label="赤の透過率"></meter><b>45%</b>
+                  <span>緑</span><meter min="0" max="1" value="0.7557837414557255" aria-label="緑の透過率"></meter><b>76%</b>
+                  <span>青</span><meter min="0" max="1" value="0.9157608767233256" aria-label="青の透過率"></meter><b>92%</b>
+                </div>
+                <small>計算例　入口側の吸収係数で水中距離を4と仮定。背景光の透過率だけを示し、散乱光は含みません。</small>
+              </div>
+            </div>
+            <p>水深と視線の角度から光が水を通る距離を近似し、RGB別に透過率を計算しました。赤を強く吸収させ、青い散乱光を加えることで、遠くの輪郭が水の中に溶け込むようにしています。奥の正体を確かめるには、もう一歩近づく必要がある。その距離感を狙いました。</p>
+            <button type="button" class="read-source">透過率と散乱光の合成を見る →</button>
+            <details class="implementation">
+              <summary>水中の減衰と散乱光の合成｜HLSL</summary>
+              <p>透過率は exp(−吸収係数 × 距離)。斜めに見るほど水中距離が伸びるため、角度による項を4.20で制限しています。背景に透過率を掛けた後、散乱光、視線角による反射成分、浮遊物の光を加算します。</p>
+              <p class="source-file">Stage.hlsl　1300–1308行（抜粋）</p>
+              <pre><code>const float waterDistance = min(
+    (0.24 + depthBelowSurface * 0.16) / facing,
+    4.20) + viewWaterDistance;
+const float3 absorptionCoefficient = lerp(
+    float3(0.20, 0.070, 0.022),
+    float3(0.31, 0.110, 0.035),
+    depthProgress);
+const float3 transmittance = exp(
+    -absorptionCoefficient * waterDistance);</code></pre>
+              <p class="source-file">Stage.hlsl　1396–1409行（抜粋）</p>
+              <pre><code>const float3 inScattering =
+    (1.0 - transmittance) * waterScatterColor *
+        (0.56 + forwardScatter * 0.28) +
+    float3(0.006, 0.105, 0.410) *
+        canopyHeight * surfaceTransmission *
+        (0.18 + slowWaterA * 0.075) +
+    moonlightColor *
+        (moonlightPatch * 0.145 + fallingMoonlight * 0.060);
+
+finalColor =
+    backgroundColor * transmittance +
+    inScattering +
+    float3(0.004, 0.032, 0.140) * fresnel +
+    float3(0.075, 0.310, 0.720) * suspendedParticles;</code></pre>
+            </details>
+            <h4>曲面ガラスの色ずれを、背景の読み取り1回で近似</h4>
+            <div class="scene-pair">
+              <div class="scene-diagram">
+                <div class="decision">以前の処理　RGBごとに背景を参照</div>
+                <div class="diagram-labels"><span>赤のUV</span><span>緑のUV</span><span>青のUV</span></div>
+                <div class="scene-row">別々の位置から色を取得<b>3回</b></div>
+              </div>
+              <div class="scene-diagram">
+                <div class="decision">現在の処理　屈折後の位置を共有</div>
+                <div class="diagram-labels"><span>屈折方向</span><span>→ 背景色</span><span>→ 色補正</span></div>
+                <div class="scene-row">視線角とずれ幅で赤・青を補正<b>1回</b></div>
+              </div>
+            </div>
+            <p>曲面を斜めに見たときの色の変化を残しつつ、ガラスが画面を大きく覆う場面の負荷を抑えるため、屈折後の背景を一度だけ読み取ります。異なる位置の像を色別にずらす効果は再現できませんが、ガラスの縁に色味を残せます。</p>
+            <small>比較対象はガラスの背景色を取得する処理だけです。フレーム全体の速度比ではありません。</small>
+            <button type="button" class="read-source">屈折と色補正のコードを見る →</button>
+            <details class="implementation">
+              <summary>ガラスの屈折と色ずれの近似｜HLSL</summary>
+              <p>屈折率を1.52として光の進む方向を求め、画面上の参照位置に変換します。正面では facing が1に近づくため色補正は弱まり、斜めから見たときに強まります。</p>
+              <p class="source-file">Stage.hlsl　1424–1433行（抜粋）</p>
+              <pre><code>const float facing =
+    saturate(dot(-viewDirection, interfaceNormal));
+const float fresnel =
+    0.04 + 0.96 * pow(1.0 - facing, 5.0);
+
+const float2 currentUv = ClipToUv(input.currentClip);
+const float3 glassRay = refract(
+    viewDirection,
+    interfaceNormal,
+    1.0 / 1.52);</code></pre>
+              <p class="source-file">Stage.hlsl　1468–1469行（抜粋）</p>
+              <pre><code>const float3 refractedSample = gStageRefractionScene.Sample(
+    gStageRefractionSampler, greenUv).rgb;</code></pre>
+              <p class="source-file">Stage.hlsl　1473–1476行（抜粋）</p>
+              <pre><code>const float dispersion = saturate(
+    length(refractionOffset) * 42.0) * (1.0 - facing);
+const float3 refractedColor = refractedSample *
+    (1.0 + float3(0.032, 0.0, -0.032) * dispersion);</code></pre>
+            </details>
+            <h4>水槽の光の網目を3層の波で描く</h4>
+            <p>水槽に映る光の筋には、動く波形から明るい帯を作る手法を使いました。層ごとに位相の進み方を変え、座標を回転・拡大して重ねると、同じ模様が一方向に流れて見えるのを抑えられます。光線の集まりを直接追跡せずに、水の動きを表現する近似です。</p>
+            <button type="button" class="read-source">コースティクスの生成処理を見る →</button>
+            <details class="implementation">
+              <summary>コースティクスの生成｜HLSL</summary>
+              <p>絶対値を取った波形のゼロ付近を明るい筋に変換します。3層を足した後に3で割り、模様の強さを平均します。</p>
+              <p class="source-file">Stage.hlsl　619–642行（抜粋）</p>
+              <pre><code>float StageTankCaustics(
+    float2 position,
+    float time,
+    float ridgeWidth)
+{
+    float2 p = position * 3.10;
+    float pattern = 0.0;
+    [unroll]
+    for (int layer = 0; layer &lt; 3; ++layer)
+    {
+        const float phase = time * (0.34 + layer * 0.07);
+        p += float2(
+            sin(p.y * 1.7 + phase),
+            cos(p.x * 1.45 - phase * 0.83)) * 0.24;
+        const float ridge = abs(
+            sin(p.x * 2.05 + sin(p.y * 1.55 + phase)));
+        pattern += smoothstep(
+            ridgeWidth,
+            ridgeWidth * 0.12,
+            ridge);
+        p = mul(float2x2(0.82, -0.57, 0.57, 0.82), p) * 1.16;
+    }
+    return pattern / 3.0;
+}</code></pre>
+            </details>
+            <h4>水槽前で画質が揺れ続けるのを防ぐ</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="大水槽の奥を魚が横切る探索画面を拡大">
+                  <img src="./assets/work-akatuki/akatuki-aquarium.png" alt="大水槽の奥を魚が横切る探索画面" loading="lazy" />
+                </button>
+                <figcaption>大水槽の奥を魚が横切る探索画面</figcaption>
+                <small>仮置き｜描画倍率とフレーム時間を表示した比較映像を追加予定</small>
+              </figure>
+              <div class="scene-diagram">
+              <div class="decision">平滑化したフレーム時間を目標時間と比較</div>
+              <div class="thresholds"><span>72%未満<br/><b>1段上げる</b></span><span>72〜105%<br/><b>維持</b></span><span>105%超<br/><b>1段下げる</b></span></div>
+              <p>解像度を上げると描画する画素が増えます。そこで、負荷が少し下がってもすぐには戻さず、十分な余裕ができるまで待ちます。判定の間隔は約0.8秒です。</p>
+              <small>例　目標100 fpsなら1フレームは10 ms。9 msでは維持、11 msでは下限に達するまで1段ずつ下げます。</small>
+              </div>
+            </div>
+            <div class="scene-reason">
+              <section><h5>採用した理由</h5><p>水槽が視界を占めると描画負荷が増えます。わずかな負荷の変化で解像度が行き来しないよう、画質を戻すときに大きめの余裕を求めます。</p></section>
+              <section><h5>表現へのねらい</h5><p>カメラを振ったとき、遠くの魚影と暗がりの動きに集中してほしい。鮮明さの回復に時間がかかる代わりに、短い間隔で画質が変わるのを抑えます。</p></section>
+            </div>
+            <button type="button" class="read-source">実装コードと解説を読む →</button>
+              <details class="implementation">
+                <summary>実装を読む　解像度を切り替える境界</summary>
+                <p>0秒以下と50 msを超えるサンプルは除外します。残りを指数平滑化し、直近のフレームほど重く反映します。重みは 1 − exp(−3.5 × 経過秒数)。有効な時間が0.8秒以上たまると判定します。</p>
+                <p class="source-file">AdaptiveResolution.h · Update（C++ 抜粋）</p>
+                <pre><code>if (smoothedFrameTime_ &gt; targetFrameTime * 1.05f &amp;&amp;
+    tier_ + 1 &lt; kScales.size())
+{
+    ++tier_;
+}
+else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
+         tier_ &gt; 0)
+{
+    --tier_;
+}</code></pre>
+                <p>段階は 100 → 90 → 82 → 76 → 70 → 62 → 55%。添字が大きいほど低解像度です。例えば90%から100%に戻すと、縦横ともに画素が増え、描画画素数は約1.23倍になります。余裕を持たせる分、負荷が下がっても画質の回復は遅くなります。</p>
+              </details>
+            <h5>照明を探索の手がかりにする</h5>
+            <ul>
+              <li>ポイントライトとスポットライトを合計8灯まで扱えるようにし、ImGui上で位置・色・強度・照射角を調整できるようにしました。</li>
+              <li>懐中電灯を向けた範囲に応じて壁の手形を見せることで、プレイヤー自身が暗がりを照らす操作を恐怖演出に組み込みました。</li>
+            </ul>
+          </div>
+        </div>
       </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <div class="work-modal" id="let-me-outside-modal" aria-hidden="true">
+      <div class="work-modal-backdrop" data-work-close></div>
+      <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="let-me-outside-title">
+        <header class="reader-head">
+          <h3 id="let-me-outside-title">Let me outside</h3>
+        <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+        </div>
+        <div class="overview" data-view="overview">
+        <div class="work-viewer">
+          <div class="viewer-media">
+            <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前の写真">‹</button>
+            <div class="viewer-stage" data-slide-stage>
+              <img class="work-slide is-active" src="./assets/work-let-me-outside/cover.png" alt="Let me outsideのキービジュアル" />
+              <img class="work-slide" src="./assets/work-let-me-outside/screen-1.png" alt="Let me outsideのゲーム画面 1" loading="lazy" />
+              <img class="work-slide" src="./assets/work-let-me-outside/screen-2.png" alt="Let me outsideのゲーム画面 2" loading="lazy" />
+              <img class="work-slide" src="./assets/work-let-me-outside/screen-3.png" alt="Let me outsideのゲーム画面 3" loading="lazy" />
+              <img class="work-slide" src="./assets/work-let-me-outside/screen-4.png" alt="Let me outsideのゲーム画面 4" loading="lazy" />
+            </div>
+            <button class="viewer-arrow viewer-arrow-right" type="button" data-slide-next aria-label="次の写真">›</button>
+          </div>
+        </div>
+        <div class="work-detail">
+          <p class="outside-quote">「私を、ここから出してください。」</p>
+          <p>画面の中の少女の願いを聞き入れるか。あなたの選択で結末が変わる、2つのルートを持つ短編ホラーノベルです。</p>
+          <dl>
+            <div><dt>制作環境</dt><dd>ティラノビルダー ／ ティラノスクリプト</dd></div>
+            <div><dt>プレイ時間</dt><dd>約1〜2分</dd></div>
+            <div><dt>配布実績</dt><dd>700ダウンロード突破</dd></div>
+          </dl>
+          <a class="play-work" href="https://novelgame.jp/games/show/14218" target="_blank" rel="noopener noreferrer">ノベルゲームコレクションで遊ぶ ↗</a>
+        </div>
+        </div>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity short-feature">
+            <h4>少女はなぜ、こちらの世界を知っているのか</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="少女が画面の外に向かって語りかける場面を拡大"><img src="./assets/work-let-me-outside/screen-1.png" alt="少女が画面の外に向かって語りかける場面" loading="lazy" /></button>
+                <figcaption>少女が画面の外に向かって語りかける場面</figcaption>
+              </figure>
+              <section>
+                <h5>ゲーム画面の大きさを突然変える</h5>
+                <p>ティラノスクリプトでゲーム画面のサイズを変えました。普段は動かない画面の枠まで変化することで、少女の言葉がプレイヤーのいる側に届いたような違和感を狙いました。</p>
+              </section>
+            </div>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="プレイ中のPCの情報が表示される場面を拡大"><img src="./assets/work-let-me-outside/screen-2.png" alt="プレイ中のPCの情報が表示される場面" loading="lazy" /></button>
+                <figcaption>PCの情報を表示する場面（左上を拡大）</figcaption>
+              </figure>
+              <section>
+                <h5>プレイヤーのPC情報を作中に表示する</h5>
+                <p>プレイしているPCのユーザー名や画面サイズ、現在時刻を作中に表示します。自分の環境と一致する文字を見つけたとき、少女が話しかけている相手は自分だと気づく仕掛けです。</p>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <div class="work-modal" id="whats-your-answer-modal" aria-hidden="true">
+      <div class="work-modal-backdrop" data-work-close></div>
+      <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="whats-your-answer-title">
+        <header class="reader-head">
+          <h3 id="whats-your-answer-title">What's Your Answer?</h3>
+        <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+        </div>
+        <div class="overview" data-view="overview">
+        <div class="work-viewer">
+          <div class="viewer-media">
+            <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前の写真">‹</button>
+            <div class="viewer-stage" data-slide-stage>
+              <img class="work-slide is-active" src="./assets/work-whats-your-answer/cover.gif" alt="What's Your Answer?の作品画像" loading="lazy" />
+              <img class="work-slide" src="./assets/work-whats-your-answer/broadcast.png" alt="ライブ配信の会話画面" loading="lazy" />
+              <img class="work-slide" src="./assets/work-whats-your-answer/choices.png" alt="会話の選択肢" loading="lazy" />
+              <img class="work-slide" src="./assets/work-whats-your-answer/result.png" alt="ゲームオーバー時のリザルト画面" loading="lazy" />
+              <img class="work-slide" src="./assets/work-whats-your-answer/talk-editor.png" alt="Unityの会話シーケンス編集画面" loading="lazy" />
+              <img class="work-slide" src="./assets/work-whats-your-answer/result-settings.png" alt="Unityのリザルト設定画面" loading="lazy" />
+            </div>
+            <button class="viewer-arrow viewer-arrow-right" type="button" data-slide-next aria-label="次の写真">›</button>
+          </div>
+        </div>
+        <div class="work-detail">
+          <p>宇宙の生配信で司会を務めるのは、あなた。ゲストの機嫌を読みながら、番組が盛り上がる返答を選びます。</p>
+          <dl>
+            <div><dt>制作環境</dt><dd>Unity ／ チーム制作</dd></div>
+            <div><dt>参加イベント</dt><dd>Unity1Week お題「しろ」</dd></div>
+            <div><dt>プレイ時間</dt><dd>約10分</dd></div>
+          </dl>
+          <a class="play-work" href="https://unityroom.com/games/whatsyouranswer" target="_blank" rel="noopener noreferrer">unityroomで遊ぶ ↗</a>
+        </div>
+        </div>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity short-feature">
+            <h4>会話の分岐とスコアの計算を分ける</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="プレイヤーが司会者の返答を選ぶ場面を拡大"><img src="./assets/work-whats-your-answer/choices.png" alt="プレイヤーが司会者の返答を選ぶ場面" loading="lazy" /></button>
+                <figcaption>プレイヤーが司会者の返答を選ぶ場面</figcaption>
+              </figure>
+              <section>
+                <h5>会話の順番と分岐を編集する</h5>
+                <p>ゲストにどう切り返すかで、その後の会話が変わります。会話の進行はシングルトンの Talk Game Manager に集約し、ライターがUnity上で台詞の順番と選択肢ごとの分岐を編集できるようにしました。</p>
+                <button type="button" data-slide-jump="4">Unityの会話編集画面を拡大</button>
+              </section>
+            </div>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="配信終了後のリザルト画面を拡大"><img src="./assets/work-whats-your-answer/result.png" alt="配信終了後のリザルト画面" loading="lazy" /></button>
+                <figcaption>配信終了後のリザルト画面</figcaption>
+              </figure>
+              <section>
+                <h5>会話の流れを変えずに採点を調整する</h5>
+                <p>達成条件とボーナスはリザルト専用のクラスで管理します。台詞や分岐をそのままに、どの条件で得点を伸ばせるかを調整できます。</p>
+                <p class="score-example">視聴者数 285 × ボーナス 1 ＝ 285点</p>
+                <button type="button" data-slide-jump="5">Unityのリザルト設定を拡大</button>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
     </div>
 
     <div class="work-modal" id="sky-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-work-close></div>
       <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="sky-title">
+        <header class="reader-head">
+          <h3 id="sky-title">Sky of Steel</h3>
         <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+        </div>
+        <div class="overview" data-view="overview">
         <div class="work-viewer">
           <div class="viewer-media">
             <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前のメディア">‹</button>
@@ -756,16 +1215,8 @@
             </div>
             <button class="viewer-arrow viewer-arrow-right" type="button" data-slide-next aria-label="次のメディア">›</button>
           </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>機体を3種類用意し、それぞれ違う役割を持たせることで、遊び方の幅を広げました。</li>
-            </ul>
-          </div>
         </div>
         <div class="work-detail">
-          <p class="work-index">Work 01</p>
-          <h3 id="sky-title">Sky of Steel</h3>
           <p>入学後初めての個人制作</p>
           <dl>
             <div><dt>制作期間</dt><dd>1か月</dd></div>
@@ -774,22 +1225,64 @@
             <div><dt>Repository</dt><dd><span class="work-repo-soon">なし</span></dd></div>
           </dl>
           <p>
-            入学後初めての個人制作として、Unityのノードスクリプトを使用して作成しました。
-            ゲームとしての完成度は粗い部分もありますが、この制作をきっかけにゲームが形になっていく嬉しさを感じ、ゲーム制作の楽しさを実感するようになりました。
+            Unityのビジュアルスクリプトで制作した初の個人作品です。機体ごとに移動性能と攻撃方法を変え、同じステージに異なる戦い方で挑めるようにしました。
           </p>
         </div>
+
+        </div>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity">
+            <h4>出撃前の選択で、戦い方を変える</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="機体選択画面でフェニックスの特性を確認を拡大">
+                  <img src="./assets/work-sky/sky-2.png" alt="機体選択画面でフェニックスの特性を確認" loading="lazy" />
+                </button>
+                <figcaption>機体選択画面でフェニックスの特性を確認</figcaption>
+              </figure>
+              <div class="scene-diagram">
+              <div class="decision">機体選択と役割</div>
+              <div class="scene-row"><span>スカイホーク</span><b>高速・レーザー</b></div>
+              <div class="scene-row"><span>フェニックス</span><b>火炎耐性・炎のブレス</b></div>
+              <div class="scene-row"><span>オウル・シールド</span><b>低速・弾幕</b></div>
+              </div>
+            </div>
+            <div class="scene-reason">
+              <section><h5>採用した理由</h5><p>同じ敵配置でも、移動と攻撃のどちらを重視するかで立ち回りが変わります。機体ごとの得意分野を選択画面で伝えます。</p></section>
+              <section><h5>遊びへのねらい</h5><p>高速機なら攻撃をかわす位置取り、低速機なら弾幕を張る位置。失敗した後に別の機体で再挑戦する理由を作ります。</p></section>
+            </div>
+            <ul>
+              <li>機体選択画面では武器と移動性能を一緒に説明。オウル・シールドには、弾幕を張れる代わりに移動が遅いという弱点も明記しました。</li>
+            </ul>
+          </div>
+        </div>
       </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
     </div>
 
     <div class="work-modal" id="santa-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-work-close></div>
       <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="santa-title">
+        <header class="reader-head">
+          <h3 id="santa-title">赤っ恥のサンタクロース</h3>
         <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+        </div>
+        <div class="overview" data-view="overview">
         <div class="work-viewer">
           <div class="viewer-media">
             <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前のメディア">‹</button>
             <div class="viewer-stage" data-slide-stage>
-              <video class="work-slide is-active" src="./assets/work-santa/santa-demo.mp4" controls playsinline preload="metadata"></video>
+              <video poster="./assets/work-santa/santa-cover.png" class="work-slide is-active" src="./assets/work-santa/santa-demo.mp4" controls playsinline preload="metadata"></video>
               <img class="work-slide" src="./assets/work-santa/santa-cover.png" alt="赤っ恥のサンタクロース タイトル画面" />
               <img class="work-slide" src="./assets/work-santa/santa-1.png" alt="赤っ恥のサンタクロース プレイ画面 1" />
               <img class="work-slide" src="./assets/work-santa/santa-2.png" alt="赤っ恥のサンタクロース プレイ画面 2" />
@@ -798,17 +1291,8 @@
             </div>
             <button class="viewer-arrow viewer-arrow-right" type="button" data-slide-next aria-label="次のメディア">›</button>
           </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>雪パーティクルを制作し、冬の空気感と没入感が伝わるように演出しました。</li>
-              <li>クリア条件である板の回収は遊びやすく、サブ要素であるプレゼント回収は難度を上げ、やりごたえのあるゲーム体験を目指しました。</li>
-            </ul>
-          </div>
         </div>
         <div class="work-detail">
-          <p class="work-index">Work 02</p>
-          <h3 id="santa-title">赤っ恥のサンタクロース</h3>
           <p>一年次 個人課題作品</p>
           <dl>
             <div><dt>制作期間</dt><dd>3日</dd></div>
@@ -817,21 +1301,65 @@
             <div><dt>Repository</dt><dd><span class="work-repo-soon">なし</span></dd></div>
           </dl>
           <p>
-            ハイパーカジュアルゲームらしい直感的な遊びやすさを意識しつつ、3D表現の強みを活かした画面づくりと程よい難易度調整に注力しました。
+            UnityとC#で制作した3D探索ゲームです。板を5枚集めるクリア条件と、プレゼントを10個探す任意の目標を別々に管理しました。
           </p>
         </div>
+
+        </div>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity">
+            <h4>クリアを目指す人にも、探し尽くしたい人にも</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="左上の板とプレゼントの回収数に注目を拡大">
+                  <img src="./assets/work-santa/santa-2.png" alt="左上の板とプレゼントの回収数に注目" loading="lazy" />
+                </button>
+                <figcaption>左上の板とプレゼントの回収数に注目</figcaption>
+              </figure>
+              <div class="scene-diagram">
+              <div class="decision">回収するものによる目的の違い</div>
+              <div class="scene-row"><span>板 5枚</span><b>クリアに必要</b></div>
+              <div class="scene-row"><span>プレゼント 10個</span><b>任意の収集目標</b></div>
+              </div>
+            </div>
+            <div class="scene-reason">
+              <section><h5>採用した理由</h5><p>すべての収集物を必須にすると、見つけにくい一つで進行が止まります。クリアに必要な板と、追加の挑戦になるプレゼントを分けました。</p></section>
+              <section><h5>遊びへのねらい</h5><p>板を探す途中にプレゼントが見えたら、寄り道するか先に進むかを自分で決められます。</p></section>
+            </div>
+            <ul>
+              <li>画面左上に板とプレゼントの回収数を別々に表示し、クリアまでの残り枚数と寄り道の成果を同時に確認できるようにしました。</li>
+              <li>雪のパーティクルを加え、移動中も雪が降り続ける冬の屋外を表現しました。</li>
+            </ul>
+          </div>
+        </div>
       </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
     </div>
 
     <div class="work-modal" id="ponkotsu-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-work-close></div>
       <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="ponkotsu-title">
+        <header class="reader-head">
+          <h3 id="ponkotsu-title">ポンコツ魔女は生きてたい！</h3>
         <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+          <button aria-pressed="false" data-page="design">設計図</button>
+        </div>
+        <div class="overview" data-view="overview">
         <div class="work-viewer">
           <div class="viewer-media">
             <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前のメディア">‹</button>
             <div class="viewer-stage" data-slide-stage>
-              <video class="work-slide is-active" src="./assets/work-ponkotsu/ponkotsu-demo.mp4" controls playsinline preload="metadata"></video>
+              <video poster="./assets/work-ponkotsu/ponkotsu-cover.jpg" class="work-slide is-active" src="./assets/work-ponkotsu/ponkotsu-demo.mp4" controls playsinline preload="metadata"></video>
               <img class="work-slide" src="./assets/work-ponkotsu/ponkotsu-cover.jpg" alt="ポンコツ魔女は生きてたい！ タイトル画面" />
               <img class="work-slide" src="./assets/work-ponkotsu/ponkotsu-1.png" alt="ポンコツ魔女は生きてたい！ プレイ画面 1" />
               <img class="work-slide" src="./assets/work-ponkotsu/ponkotsu-2.png" alt="ポンコツ魔女は生きてたい！ プレイ画面 2" />
@@ -855,18 +1383,9 @@
             </div>
             <span class="work-media-caption">簡易的な仕様や工数管理を行い、制作をより効率的に進めました。</span>
           </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>短い制作期間の中で、印象に残るギミックや演出を作ることを心がけながら制作しました。</li>
-              <li>積極的に友人や先生にプレイしていただき、プレイ感の向上を目指しました。</li>
-            </ul>
-          </div>
         </div>
         <div class="work-detail">
-          <p class="work-index">Work 01</p>
-          <h3 id="ponkotsu-title">ポンコツ魔女は生きてたい！</h3>
-          <p>二年次に制作したコンテスト受賞作品です。</p>
+          <p>二年次に制作し、Switch2Dゲーム学内コンテストで意欲賞を受賞しました。</p>
           <dl>
             <div><dt>制作期間</dt><dd>1か月</dd></div>
             <div><dt>制作環境</dt><dd>OpenGL → DirectXに移植</dd></div>
@@ -877,18 +1396,79 @@
             元はSwitchゲームコンテスト用にOpenGLで作成した作品で、後にPCでもプレイできるようにDirectXに移植しました。
           </p>
         </div>
+
+        </div>
+        <article data-view="design" class="case-study" hidden>
+          <h4>攻撃の重さを、止まる時間で伝える</h4>
+          <p>弾・斬撃・爆発の命中処理から、ヒットストップと画面の揺れの調整までを担当しました。攻撃の重さは、命中した瞬間に動きが止まる長さで表現しています。</p>
+          <p>攻撃側から渡す値を0〜1200に制限し、120で割った整数部分に3を加えて停止フレーム数を決めます。</p>
+          <figure class="system-flow">
+            <figcaption>アーキテクチャ　／　命中時の更新処理</figcaption>
+            <div><strong>AddHitImpact(damage)</strong>弾 100 → 3フレーム ／ 斬撃 300 → 5フレーム ／ 爆発 1000 → 11フレーム</div>
+            <div class="flow-pair">
+              <div><strong>hitStopFrame</strong>残り時間と新しい停止時間の長い方を採用</div>
+              <div><strong>StartScreenShake</strong>停止時間より6フレーム長く揺らす</div>
+            </div>
+            <div><strong>UpdateGame()</strong>停止中は残りフレームを減らし、画面の揺れを更新してから通常のゲーム更新を抜けます。</div>
+          </figure>
+          <p>短い攻撃が重なっても、先に始まった長いヒットストップを途中で短くしない構成です。</p>
+          <small>projectile.cpp / slash.cpp / explosion.cpp → game.cpp · AddHitImpact / UpdateGame</small>
+        </article>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity">
+            <h4>魔法陣と弾が重なる場面をどう読むか</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="魔法陣の輪郭と赤い弾が重なるプレイ画面を拡大">
+                  <img src="./assets/work-ponkotsu/ponkotsu-2.png" alt="魔法陣の輪郭と赤い弾が重なるプレイ画面" loading="lazy" />
+                </button>
+                <figcaption>魔法陣の輪郭と赤い弾が重なるプレイ画面</figcaption>
+                <small>仮置き｜調整前後の同じ攻撃を比較する映像を追加予定</small>
+              </figure>
+              <div class="scene-diagram">
+              <div class="decision">画面の見方（配色の模式図）</div>
+              <div class="scene-row"><span>水色の輪</span><b>魔法陣の範囲</b></div>
+              <div class="scene-row"><span>赤い点</span><b>弾の位置</b></div>
+              </div>
+            </div>
+            <div class="scene-reason">
+              <section><h5>採用した理由</h5><p>派手な魔法陣と小さな弾が同時に出る場面です。暗い森を背景に、水色の輪と赤い弾がどこで交差するかを見比べられます。</p></section>
+              <section><h5>遊びへのねらい</h5><p>次の移動先を考えるには、迫ってくる弾をすぐに見つけられることが大切です。友人や先生にも操作してもらい、プレイ感を確かめました。</p></section>
+            </div>
+            <ul>
+              <li>Switch向けにOpenGLで制作した作品を、PCでも遊べるようDirectXへ移植しました。</li>
+              <li>制作期間は1か月。仕様と工数を事前に整理し、友人や教員に試遊を依頼しました。制作時の資料は「作品概要」から確認できます。</li>
+            </ul>
+          </div>
+        </div>
       </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
     </div>
 
     <div class="work-modal" id="gamma-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-work-close></div>
       <section class="work-modal-panel" role="dialog" aria-modal="true" aria-labelledby="gamma-title">
+        <header class="reader-head">
+          <h3 id="gamma-title">GAMMA</h3>
         <button class="modal-close" type="button" data-work-close aria-label="閉じる">×</button>
+        </header>
+        <div class="reader-tabs" role="group" aria-label="作品の内容">
+          <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="tech">工夫・実装</button>
+          <button aria-pressed="false" data-page="design">設計図</button>
+        </div>
+        <div class="overview" data-view="overview">
         <div class="work-viewer">
           <div class="viewer-media">
             <button class="viewer-arrow viewer-arrow-left" type="button" data-slide-prev aria-label="前のメディア">‹</button>
             <div class="viewer-stage" data-slide-stage>
-              <video class="work-slide is-active" src="./assets/work-gamma/gamma-demo.mp4" controls playsinline preload="metadata"></video>
+              <video poster="./assets/work-gamma/gamma-1.webp" class="work-slide is-active" src="./assets/work-gamma/gamma-demo.mp4" controls playsinline preload="metadata"></video>
               <img class="work-slide" src="./assets/work-gamma/gamma-1.webp" alt="GAMMA スクリーンショット 1" />
               <img class="work-slide" src="./assets/work-gamma/gamma-2.webp" alt="GAMMA スクリーンショット 2" />
               <img class="work-slide" src="./assets/work-gamma/gamma-3.webp" alt="GAMMA スクリーンショット 3" />
@@ -916,17 +1496,8 @@
               </button>
             </div>
           </div>
-          <div class="work-ingenuity">
-            <p>工夫点</p>
-            <ul>
-              <li>影に入ったときの没入感を高めるため、通常のBGMからリバーブをかけた同じ曲へ、XAudioでクロスフェードするようにしました。</li>
-              <li>GASでタスク表とガントチャートを作成。進捗の確認先を一つにまとめ、更新はDiscord Webhookでチームに通知しました。</li>
-            </ul>
-          </div>
         </div>
         <div class="work-detail">
-          <p class="work-index">Work 02</p>
-          <h3 id="gamma-title">GAMMA</h3>
           <p>二年次のチーム制作作品。</p>
           <dl>
             <div><dt>制作期間</dt><dd>4か月</dd></div>
@@ -935,9 +1506,9 @@
             <div><dt>Repository</dt><dd><a class="work-repo-link" href="https://github.com/retsu-hal/HEW-gamma" target="_blank" rel="noopener noreferrer">github.com/retsu-hal/HEW-gamma</a></dd></div>
           </dl>
           <p>
-            初めてのチーム制作作品として、リーダー兼PMを担当しました。
-            技術実装だけでなく、制作計画の整理や情報共有の仕組みづくりにも取り組み、<br />チーム全体が状況を把握しながら開発を進められる環境づくりを意識しました。
+            リーダー兼PMとして制作進行を管理し、XAudioによる音声再生とAssimpによる3Dモデル・モーションの読み込みを担当しました。影への出入りを耳でも感じ取れるように、BGMの切り替えにクロスフェードを取り入れました。
           </p>
+        </div>
           <div class="work-pr-block">
             <section>
               <h4>担当範囲</h4>
@@ -956,13 +1527,86 @@
             </section>
           </div>
         </div>
+        <article data-view="design" class="case-study" hidden>
+          <h4>Assimpで読み込んだモーションを、キャラクターの動きに変える</h4>
+          <p>3Dモデルとアニメーションの読み込みを担当しました。モーションの各キーには特定の時刻の姿勢が記録されています。キーとキーの間の姿勢は、再生時刻に合わせて計算します。</p>
+          <figure class="system-flow">
+            <figcaption>アニメーションの流れ　／　Assimp と DirectXMath</figcaption>
+            <div><strong>ModelUpdateAnimation()</strong>経過時間をアニメーションの時間単位に変換し、ノード名で対応する動きを検索</div>
+            <div class="flow-pair">
+              <div><strong>位置・スケール</strong>XMVectorLerp で前後の値を線形補間</div>
+              <div><strong>回転</strong>XMQuaternionSlerp で向きを球面線形補間</div>
+            </div>
+            <div><strong>ノードの変換 × 親の変換</strong>親から子へ順に変換を渡し、各ボーンの姿勢を求めます。</div>
+          </figure>
+          <p>たとえば肩を回すと、肘や手首にも肩の回転が伝わります。その上に各関節の動きを重ねることで、腕全体がつながって動きます。</p>
+          <small>model.cpp · ModelUpdateAnimation / FindNodeAnim / InterpolateRotation</small>
+          <h4>影の内外で、2曲の音量を入れ替える</h4>
+          <p>影の中に入った感覚を耳でも味わえるように、切り替えエフェクトの長さと次の切り替えまでの間隔に合わせて、2曲が入れ替わる時間を2秒に設定しました。</p>
+          <p>3D空間と影の中の2D空間を行き来する操作に、音の切り替えを連動させます。</p>
+          <p>初期化時に通常曲と影の曲をループ再生し、影の曲は音量ゼロで待機。現在と前回のモードが異なるときだけ音量変更を指示します。</p>
+          <figure class="system-flow">
+            <figcaption>アーキテクチャ　／　音声の切り替え</figcaption>
+            <div><strong>PlayerModeSwitchManager_GetMode()</strong>3Dから2Dに変わった場合</div>
+            <div class="flow-pair">
+              <div><strong>stage.wav</strong>通常曲を2秒でフェードアウト</div>
+              <div><strong>stageR.wav</strong>影の曲を2秒でフェードイン</div>
+            </div>
+            <div><strong>g_PrevMode を更新</strong>3Dへ戻るときは2曲の役割を逆にします。</div>
+          </figure>
+          <p>同じモードが続く間はフェードを再指示しないため、毎フレーム音量変化が最初から始まるのを防げます。</p>
+          <small>game.cpp · CROSSFADE_DURATION / FadeInAudio / FadeOutAudio</small>
+        </article>
+        <div data-view="tech" hidden>
+          <div class="work-ingenuity">
+            <h4>影に入ったことを音でも伝える</h4>
+            <div class="scene-pair">
+              <figure class="scene-shot">
+                <button type="button" aria-label="壁面の影に入ったプレイヤーを拡大">
+                  <img src="./assets/work-gamma/gamma-1.webp" alt="壁面の影に入ったプレイヤー" loading="lazy" />
+                </button>
+                <figcaption>壁面の影に入ったプレイヤー</figcaption>
+                <small>仮置き｜影の境界を往復する音声付き映像を追加予定</small>
+              </figure>
+              <div class="scene-diagram">
+              <div class="decision">影に入るときの音量（模式図）</div>
+              <svg viewBox="0 0 320 110" role="img" aria-label="通常の曲が小さくなり、影の曲が大きくなる。出るときは逆方向">
+                <path d="M12 15 L308 95" stroke="#333" stroke-width="3"/>
+                <path d="M12 95 L308 15" stroke="#555" stroke-width="3" stroke-dasharray="7 4"/>
+                <text x="16" y="61" font-size="14">通常の曲</text><text x="250" y="61" font-size="14">影の曲</text>
+              </svg>
+              <div class="diagram-labels"><span>影の外</span><span>移行中</span><span>影の中</span></div>
+              <small>影から出るときは逆方向。線は音量の変化を示す概念図です。</small>
+              </div>
+            </div>
+            <div class="scene-reason">
+              <section><h5>採用した理由</h5><p>影の内外でBGMを急に切り替えると、探索の流れが途切れて聞こえます。片方の音量を下げながらもう片方を上げ、二つの曲をつなぎます。</p></section>
+              <section><h5>表現へのねらい</h5><p>壁の影へ入ると音の印象も移り変わります。プレイヤーが足場に目を向けていても、空間が切り替わる感覚を耳で追えるようにします。</p></section>
+            </div>
+            <ul>
+              <li>XAudioでBGMと効果音の再生を管理。影への出入りに合わせ、通常時と影の中の曲を重ねて音量を変えます。</li>
+              <li>担当者が表を開かなくても作業の追加や変更に気付けるよう、GASで作成したタスク管理表とDiscord Webhookを連携しました。</li>
+            </ul>
+          </div>
+        </div>
       </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img src="" alt="" />
+        </div>
+      </div>
     </div>
 
     <div class="work-modal" id="fishing-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-hobby-close></div>
       <section class="work-modal-panel hobby-modal-panel" role="dialog" aria-modal="true" aria-labelledby="fishing-title">
-        <button class="modal-close" type="button" data-hobby-close aria-label="閉じる">×</button>
+        <header class="hobby-head">
+          <p class="work-index">Hobby 01</p>
+          <h3 id="fishing-title">釣り</h3>
+          <button class="modal-close" type="button" data-hobby-close aria-label="閉じる">×</button>
+        </header>
         <div class="hobby-photo-grid">
           <figure>
             <img src="./assets/hobby-fishing-childhood.jpg" alt="子どもの頃の船釣りの写真" />
@@ -974,8 +1618,6 @@
           </figure>
         </div>
         <div class="hobby-detail">
-          <p class="work-index">Hobby 01</p>
-          <h3 id="fishing-title">釣り</h3>
           <p>
             小さい頃から父とよく船釣りに出かけていて、<br />それが釣りを好きになった原点です。
             最近は地元・湘南で堤防釣りをすることが多く、<br />海を見ながらぼーっと過ごす時間がちょうどいい癒しになっています。
@@ -990,7 +1632,11 @@
     <div class="work-modal" id="nazotoki-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-hobby-close></div>
       <section class="work-modal-panel hobby-modal-panel travel-modal-panel" role="dialog" aria-modal="true" aria-labelledby="nazotoki-title">
-        <button class="modal-close" type="button" data-hobby-close aria-label="閉じる">×</button>
+        <header class="hobby-head">
+          <p class="work-index">Hobby 02</p>
+          <h3 id="nazotoki-title">謎解き</h3>
+          <button class="modal-close" type="button" data-hobby-close aria-label="閉じる">×</button>
+        </header>
         <div class="hobby-photo-grid travel-photo-grid">
           <figure>
             <img src="./assets/hobby-nazotoki-sheet.jpg" alt="謎解きシートの写真" />
@@ -1006,8 +1652,6 @@
           </figure>
         </div>
         <div class="hobby-detail">
-          <p class="work-index">Hobby 02</p>
-          <h3 id="nazotoki-title">謎解き</h3>
           <p>
             謎解きゲームやリアル脱出イベントなど、頭と体を使うアクティビティが好きです。
             謎を解くだけでなく、自分で謎を作ることもしています。
@@ -1020,7 +1664,11 @@
     <div class="work-modal" id="travel-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-hobby-close></div>
       <section class="work-modal-panel hobby-modal-panel travel-modal-panel" role="dialog" aria-modal="true" aria-labelledby="travel-title">
-        <button class="modal-close" type="button" data-hobby-close aria-label="閉じる">×</button>
+        <header class="hobby-head">
+          <p class="work-index">Hobby 03</p>
+          <h3 id="travel-title">旅行</h3>
+          <button class="modal-close" type="button" data-hobby-close aria-label="閉じる">×</button>
+        </header>
         <div class="hobby-photo-grid travel-photo-grid">
           <figure>
             <img src="./assets/hobby-travel-itsukushima.jpg" alt="厳島神社の大鳥居の写真" />
@@ -1036,8 +1684,6 @@
           </figure>
         </div>
         <div class="hobby-detail">
-          <p class="work-index">Hobby 03</p>
-          <h3 id="travel-title">旅行</h3>
           <p>
             国内旅行が好きで、特に寺社仏閣や伝統的な建造物を巡るのが好きです。
             その土地ならではの景色を見たり、<br />地域のご飯を食べ歩いたりする時間も楽しんでいます。
@@ -1053,7 +1699,11 @@
     <div class="work-modal" id="sports-modal" aria-hidden="true">
       <div class="work-modal-backdrop" data-hobby-close></div>
       <section class="work-modal-panel hobby-modal-panel" role="dialog" aria-modal="true" aria-labelledby="sports-title">
-        <button class="modal-close" type="button" data-hobby-close aria-label="閉じる">×</button>
+        <header class="hobby-head">
+          <p class="work-index">Hobby 04</p>
+          <h3 id="sports-title">スポーツ</h3>
+          <button class="modal-close" type="button" data-hobby-close aria-label="閉じる">×</button>
+        </header>
         <div class="hobby-photo-grid">
           <figure>
             <img src="./assets/hobby-sports-billiards.png" alt="ビリヤードをしている写真" />
@@ -1065,8 +1715,6 @@
           </figure>
         </div>
         <div class="hobby-detail">
-          <p class="work-index">Hobby 04</p>
-          <h3 id="sports-title">スポーツ</h3>
           <p>
             休日や学校帰りに体を動かすのが好きです。
             元々野球をやっていた影響で、球技が特に好きです。
@@ -1076,14 +1724,6 @@
       </section>
     </div>
 
-    <dialog id="photo-viewer" aria-label="写真ギャラリー">
-      <form method="dialog">
-        <button type="submit" aria-label="拡大画像を閉じる" autofocus>×</button>
-      </form>
-      <div class="photo-track" tabindex="0" aria-label="拡大画像"></div>
-      <button type="button" data-photo-prev aria-label="前の写真">‹</button>
-      <button type="button" data-photo-next aria-label="次の写真">›</button>
-    </dialog>
-    <script src="./script.js?v=mobile-1"></script>
+    <script src="./script.js?v=20261219"></script>
   </body>
 </html>
