@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>田中 雅虎 ｜ ゲームプログラマー / テクニカルアーティスト</title>
-    <link rel="stylesheet" href="./styles.css?v=20261219-role" />
+    <link rel="stylesheet" href="./styles.css?v=cloth-compare" />
   </head>
   <body>
     <nav class="global-nav" aria-label="サイト内ナビゲーション">
@@ -468,6 +468,7 @@
         </header>
         <div class="reader-tabs" role="group" aria-label="作品の内容">
           <button aria-pressed="true" data-page="overview">作品概要</button>
+          <button aria-pressed="false" data-page="cloth">布の物理</button>
           <button aria-pressed="false" data-page="tech">動きと表情</button>
           <button aria-pressed="false" data-page="design">AI会話</button>
           <button aria-pressed="false" data-page="editor">制作ツール</button>
@@ -508,6 +509,91 @@
             </section>
           </div>
         </div>
+        <article class="case-study" data-view="cloth" hidden>
+          <h4>列車の座席に合わせて、スカートの裾を整える</h4>
+          <p>紀香が座るポーズを作っても、座席の高さが変わると布が座面に入り込むことがあります。そこで、アニメーションで作ったシルエットを基準に、脚や座席に触れた部分を物理演算で補正しました。</p>
+          <div class="cloth-study">
+            <figure class="scene-shot">
+              <button type="button" aria-label="補正前後の比較を拡大">
+                <span class="cloth-comparison">
+                  <span class="cloth-pair">
+                    <span><b>補正前</b>アニメーションのみ</span>
+                    <span><b>補正後</b>XPBD＋衝突補正</span>
+                  </span>
+                  <span class="cloth-views"><img loading="lazy" src="./assets/work-summer/cloth-test.png" alt="座面判定を4cm上げた試験。左の赤い点は補正後にすべて解消" /></span>
+                  <span class="cloth-pair"><span>貫通箇所 <b>41点</b></span><span>貫通箇所 <b>0点</b></span></span>
+                  <span class="cloth-cpu"><b>布のCPU処理時間</b><span>平均 <b>0.228 ms</b></span><span>最大 0.782 ms</span><span>現在 0.250 ms</span></span>
+                </span>
+              </button>
+              <figcaption>左はアニメーションのみ、右は布の物理演算と衝突補正を適用。同じ瞬間を同じ視点で比較しています。</figcaption>
+            </figure>
+            <div>
+              <h5>座面の判定を4cm上げた試験</h5>
+              <p>布が座面にどれだけめり込むかを確かめるため、比較画面を作りました。深さが1mmを超えた頂点を赤く示し、その数を左右で比較できます。</p>
+              <dl>
+                <dt>貫通箇所</dt><dd>41 → 0 点</dd>
+                <dt>布の更新にかかったCPU時間</dt><dd>平均 0.228 <small>ms</small></dd>
+              </dl>
+            </div>
+          </div>
+          <details class="cloth-baseline">
+            <summary>標準の座面位置でも確認する（貫通箇所は補正前・補正後ともに0点）</summary>
+            <figure class="scene-shot">
+              <button type="button" aria-label="標準設定の比較を拡大">
+                <span class="cloth-comparison">
+                  <span class="cloth-pair">
+                    <span><b>補正前</b>アニメーションのみ</span>
+                    <span><b>補正後</b>XPBD＋衝突補正</span>
+                  </span>
+                  <span class="cloth-views"><img loading="lazy" src="./assets/work-summer/cloth-default.png" alt="標準位置での比較。左右ともに貫通箇所は0点" /></span>
+                  <span class="cloth-pair"><span>貫通箇所 <b>0点</b></span><span>貫通箇所 <b>0点</b></span></span>
+                  <span class="cloth-cpu"><b>布のCPU処理時間</b><span>平均 <b>0.198 ms</b></span><span>最大 0.782 ms</span><span>現在 0.118 ms</span></span>
+                </span>
+              </button>
+              <figcaption>標準位置では差が出なかったため、上の試験では意図的に座面の判定を上げました。</figcaption>
+            </figure>
+          </details>
+          <h4>腰は固定し、裾には動く余地を残す</h4>
+          <p>布全体を自由に動かすと腰までずれてしまいます。自作エディタで頂点ごとに動きやすさを塗り分け、ゲーム内では列車の座席に合わせて当たり判定を調整できるようにしました。</p>
+          <div class="cloth-steps">
+            <figure class="scene-shot">
+              <button type="button" aria-label="揺れウェイトを拡大"><img loading="lazy" src="./assets/work-summer/cloth-weight.jpg" alt="スカートの腰から裾を青、緑、赤で塗り分けた画面" /></button>
+              <figcaption><strong>01　揺れる範囲を塗る</strong>青は腰の動きに固定。赤に近いほど、重力や風で大きく動けます。</figcaption>
+            </figure>
+            <figure class="scene-shot">
+              <button type="button" aria-label="脚の衝突判定を拡大"><img loading="lazy" src="./assets/work-summer/cloth-leg.jpg" alt="着座テストで脚と座面の当たり判定を表示" /></button>
+              <figcaption><strong>02　脚との接触を確認する</strong>脚をカプセル形状で近似し、内側に入った頂点を表面まで押し戻します。</figcaption>
+            </figure>
+            <figure class="scene-shot">
+              <button type="button" aria-label="列車の座席の判定を拡大"><img loading="lazy" src="./assets/work-summer/cloth-seat.png" alt="タイトル画面で列車の座席に水色の判定を重ねた様子" /></button>
+              <figcaption><strong>03　実際の座席に合わせる</strong>車内に判定を重ねて表示し、座面の高さや前端の位置を合わせます。</figcaption>
+            </figure>
+          </div>
+          <h4>布を押し戻したときの伸びを抑える</h4>
+          <p>接触した頂点だけを押し戻すと、隣の頂点との間隔が広がり、布が不自然に伸びます。そこで、布の柔らかさを指定できるXPBDを採用しました。立ち姿の形に戻ろうとしないよう、辺の基準長はその時点のポーズから求めます。</p>
+          <figure class="system-flow">
+            <figcaption>布の更新手順　／　1ステップは1/60秒</figcaption>
+            <div><strong>220頂点の位置を予測</strong>重力・横風・元のポーズに戻る力を反映</div>
+            <div class="flow-pair">
+              <div><strong>① XPBDで589辺の長さを補正</strong>隣り合う頂点の間隔を基準長に近づける</div>
+              <div><strong>② 脚と座面への衝突を補正</strong>動ける範囲を制限してから、めり込みを解消する</div>
+            </div>
+            <div><strong>① → ② の順に6回繰り返し、速度を更新</strong>最後に衝突を解決し、長さの補正で再び座面に引き込まれるのを防ぎます。</div>
+          </figure>
+          <button type="button" class="read-source">XPBDの距離拘束をコードで見る →</button>
+          <details class="implementation">
+            <summary>XPBDで布の伸びを抑える｜C++</summary>
+            <p>error は現在の長さと基準長の差です。各ステップの開始時に lambda をゼロに戻し、6回の反復中は補正量を蓄積します。両端の頂点にそれぞれの重みを掛けるので、重みがゼロの腰は動きません。</p>
+            <p class="source-file">SkirtCloth.cpp · SkirtCloth::fixLength（抜粋）</p>
+            <pre><code>const float alpha = settings.softness * .0001f / (dt*dt);
+const float error = distance-edge.length;
+const float change = (-error-alpha*edge.lambda)/(a.weight+b.weight+alpha);
+edge.lambda += change;
+const auto correction = delta * (change/distance);
+a.position -= correction * a.weight;
+b.position += correction * b.weight;</code></pre>
+          </details>
+        </article>
         <article class="case-study" data-view="design" hidden>
           <h4>話題に合わせて、紀香の記憶を選ぶ</h4>
           <p>幼馴染としての距離感を保つために、紀香の性格や主人公との思い出をJSONにまとめました。すべてを毎回AIに渡すと、設定だけで多くのトークンを使います。そこで、ふたりの関係など会話の前提は毎回渡し、細かな設定は話題に応じて選ぶようにしました。</p>
@@ -550,6 +636,16 @@
             <div><strong>自作エディタ ｜ 表情の選択</strong>シェイプキーを名前で指定し、変形の強さを変えながらプレビューで確認します。</div>
             <div><strong>タイムライン ｜ 動きの調整</strong>キーフレームの位置や補間曲線を編集し、同じ区間を再生して動きの違いを見比べます。</div>
           </figure>
+          <div class="scene-pair">
+            <figure class="scene-shot">
+              <button type="button" aria-label="演技の合成画面を拡大"><img loading="lazy" src="./assets/work-summer/motion-layers.jpg" alt="音声波形と紀香の表情、右側に各動作の合成割合を表示したエディタ" /></button>
+              <figcaption><strong>演技を重ねて確認する</strong>台詞の波形と顔の動きを見比べながら、視線や表情、口の動きがどの程度重なっているかを右側のバーで確認できます。</figcaption>
+            </figure>
+            <figure class="scene-shot">
+              <button type="button" aria-label="部位マスクの編集画面を拡大"><img loading="lazy" src="./assets/work-summer/mask-brush.jpg" alt="モデル上の編集対象を水色で可視化した部位マスク" /></button>
+              <figcaption><strong>モデルに直接描いて範囲を直す</strong>材質名だけでは分けきれない箇所をブラシで修正できます。手前の服を塗ったときに背中まで選ばないよう、画面上の奥行きも判定に使いました。</figcaption>
+            </figure>
+          </div>
           <small>export_to_preview.py ／ PartEditor.cpp ／ CurveEditor</small>
         </article>
         <div data-view="tech" hidden>
@@ -621,6 +717,13 @@ limitEyes(m_eyeYaw, m_eyePitch, eyeYawLimit, eyePitchLimit);</code></pre>
           </div>
         </div>
       </section>
+      <div class="image-lightbox" aria-hidden="true">
+        <button class="image-lightbox-backdrop" type="button" data-lightbox-close aria-label="拡大画像を閉じる"></button>
+        <div class="image-lightbox-panel" role="dialog" aria-modal="true" aria-label="拡大画像">
+          <button class="image-lightbox-close" type="button" data-lightbox-close aria-label="拡大画像を閉じる">×</button>
+          <img alt="" />
+        </div>
+      </div>
     </div>
 
     <div class="work-modal" id="dolly-modal" aria-hidden="true">
@@ -1948,6 +2051,6 @@ else if (smoothedFrameTime_ &lt; targetFrameTime * 0.72f &amp;&amp;
       </section>
     </div>
 
-    <script src="./script.js?v=20261219-album"></script>
+    <script src="./script.js?v=cloth-compare"></script>
   </body>
 </html>

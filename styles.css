@@ -1441,7 +1441,72 @@ html { scroll-padding-top: 68px; }
 .summer-card > img { width: 100%; aspect-ratio: 16/9; object-fit: cover; }
 #summer-modal .reader-tabs { height: auto; min-height: 62px; flex-wrap: wrap; padding-block: 6px; }
 #summer-modal .case-study p { line-height: 1.9; }
-#summer-modal [data-view="editor"] { max-width: 1060px; }
+#summer-modal :is([data-view="editor"], [data-view="cloth"]) { max-width: 1060px; }
+#summer-modal .scene-shot img { display: block; width: 100%; transform: none; filter: none; }
+#summer-modal .scene-shot button { border-radius: 8px; overflow: hidden; }
+#summer-modal .scene-shot figcaption { line-height: 1.8; color: #505050; font-size: .91rem; }
+#summer-modal .scene-shot strong { display: block; color: #222; font-size: 1rem; margin: 12px 0 4px; }
+.cloth-study, .cloth-steps { display: grid; gap: 22px; margin: 22px 0; grid-template-columns: repeat(3,minmax(0,1fr)); }
+.cloth-study { grid-template-columns: 2fr 1fr; gap: 3%; align-items: center; }
+.cloth-study h5 { font-size: 1.06rem; margin: 0; }
+.cloth-study p { font-size: .94rem; margin: 6px 0; }
+.cloth-study dl { margin: 12px 0; }
+.cloth-study dt { padding-top: 8px; border-top: 1px solid #ddd; font-size: .84rem; }
+.cloth-study dd { margin: 0 0 10px; font: 700 1.5rem/1.55 "Yu Gothic", sans-serif; color: black; }
+.cloth-study dd small { font-size: 1rem; }
+#summer-modal .scene-shot button:has(.cloth-comparison) { background: white; border-radius: 0; }
+#summer-modal .scene-shot button:has(.cloth-comparison)::after { top: 50%; bottom: auto; }
+.cloth-comparison {
+  container-type: inline-size;
+  display: block;
+  background: white;
+  color: black;
+  font: 400 1rem/1.5 "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif;
+  text-align: left;
+  letter-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.cloth-comparison b { font-weight: 700; }
+.cloth-pair, .cloth-cpu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.42%;
+  padding-block: 1.4cqw;
+  font-size: clamp(12px, 2cqw, 19px);
+}
+.cloth-pair > span { display: flex; align-items: baseline; gap: 1.5cqw; }
+.cloth-pair b { font-size: clamp(16px, 3cqw, 30px); }
+.cloth-cpu { grid-template-columns: repeat(4,auto); justify-content: space-between; border-top: 1px solid #ccc; }
+/* Original 1280×720 capture: two 610×496 views, starting at (20,110) and (660,110). */
+.cloth-views { display: block; position: relative; overflow: hidden; aspect-ratio: 1240 / 496; }
+#summer-modal .cloth-views img {
+  position: absolute;
+  inset: -22.17742% auto auto -1.6129%;
+  width: 103.225806%;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  border-radius: 0;
+}
+.cloth-views::after { content: ""; position: absolute; inset: 0 calc(48.387% - 1px) 0 calc(49.1935% - 1px); background: white; }
+.image-lightbox-panel:has(.cloth-comparison) { background: white; }
+.image-lightbox-panel:has(.cloth-comparison) > img { display: none; }
+.image-lightbox-panel .cloth-comparison { width: min(1120px, calc(96vw - 36px), 126dvh); }
+@container (max-width: 500px) {
+  .cloth-pair:first-child > span { display: grid; gap: 0; }
+  .cloth-cpu { grid-template-columns: 1fr 1fr; row-gap: 4px; }
+}
+.cloth-baseline { padding: 14px 0; border-block: 1px solid #ddd; font-size: .92rem; }
+.cloth-baseline summary { cursor: pointer; }
+.cloth-baseline figure { max-width: 740px; margin: 16px auto; }
+#summer-modal :is(.cloth-baseline,.cloth-steps) + h4 { margin-top: 40px; }
+@media (max-width: 880px) {
+  .cloth-study, .cloth-steps { grid-template-columns: minmax(0,1fr); gap: 18px; }
+}
+@media (max-width: 540px) {
+  #summer-modal .reader-tabs { display: grid; grid-template-columns: repeat(3,1fr); }
+  #summer-modal .reader-tabs button { min-height: 34px; font-size: 13px; }
+}
 .editor-demo {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 286px;
@@ -1475,7 +1540,7 @@ html { scroll-padding-top: 68px; }
   margin-bottom: 8px;
 }
 @media (max-width: 520px) {
-  #summer-modal .reader-tabs button { padding-inline: 2px; font-size: clamp(11px, 3vw, 13px); }
+  #summer-modal .reader-tabs button { padding-inline: 2px; }
 }
 .summer-status {
   width: fit-content;

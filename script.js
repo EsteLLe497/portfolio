@@ -170,8 +170,13 @@ const setupWorkModal = (workModal) => {
 
   const openImageLightbox = (image) => {
     if (!imageLightbox || !imageLightboxImage || !image) return;
-    imageLightboxImage.src = image.currentSrc || image.src;
-    imageLightboxImage.alt = image.alt;
+    const comparison = image.closest(".cloth-comparison");
+    if (comparison) {
+      imageLightboxImage.after(comparison.cloneNode(true));
+    } else {
+      imageLightboxImage.src = image.currentSrc || image.src;
+      imageLightboxImage.alt = image.alt;
+    }
     imageLightbox.classList.add("is-open");
     imageLightbox.setAttribute("aria-hidden", "false");
     panel.inert = true;
@@ -187,6 +192,7 @@ const setupWorkModal = (workModal) => {
     }
     imageLightbox.classList.remove("is-open");
     imageLightbox.setAttribute("aria-hidden", "true");
+    imageLightbox.querySelector(".cloth-comparison")?.remove();
     imageLightboxImage.removeAttribute("src");
     imageLightboxImage.alt = "";
   };
@@ -227,7 +233,7 @@ const setupWorkModal = (workModal) => {
     changePage("tech");
     panel.querySelector('[data-page="tech"]').focus({ preventScroll: true });
   });
-  panel.querySelectorAll('[data-view="tech"] .read-source').forEach((button, index) => {
+  panel.querySelectorAll(':is([data-view="cloth"], [data-view="tech"]) .read-source').forEach((button, index) => {
     button.addEventListener("click", () => {
       changePage("code");
       examples.forEach((example, i) => example.open = i === index);
